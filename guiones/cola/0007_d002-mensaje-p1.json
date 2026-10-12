@@ -1,6 +1,6 @@
 {
- "id": "d002-depa-p1",
- "serie": "El depa",
+ "id": "d002-mensaje-p1",
+ "serie": "El mensaje equivocado",
  "parte": 1,
  "de_partes": 2,
  "genero": "drama",
@@ -21,11 +21,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Llego en 20 al depa. Ponle hielo a las chelas 😏"
+   "texto": "Llego en 20 al departamento. Pon las cervezas a enfriar 😏"
   },
   {
    "de": "yo",
-   "texto": "¿Cuál depa, Beto?"
+   "texto": "¿Cuál departamento, Beto?"
   },
   {
    "de": "yo",
@@ -46,7 +46,7 @@
   },
   {
    "de": "yo",
-   "texto": "¿Desde cuándo tu oficina tiene depa?"
+   "texto": "¿Desde cuándo tu oficina tiene departamento?"
   },
   {
    "de": "ellos",
@@ -54,7 +54,7 @@
   },
   {
    "de": "yo",
-   "texto": "Toño está en Mazatlán"
+   "texto": "Toño está en la playa"
   },
   {
    "de": "yo",
@@ -62,7 +62,7 @@
   },
   {
    "de": "ellos",
-   "texto": "Amor, no empieces. Ahorita te marco"
+   "texto": "Amor, no empieces. Ahora te llamo"
   },
   {
    "de": "sistema",
@@ -74,7 +74,7 @@
   },
   {
    "de": "yo",
-   "texto": "Calle Pino Suárez 410. Ese no es tu trabajo"
+   "texto": "Calle Los Pinos 410. Ese no es tu trabajo"
   },
   {
    "de": "ellos",
@@ -94,10 +94,10 @@
   }
  ],
  "final": {
-  "pregunta": "¿Quién está en el depa?",
+  "pregunta": "¿Quién está con él?",
   "siguiente": "Mañana: quién abrió la puerta"
  },
- "descripcion": "Un mensaje equivocado, un depa que no existía y una ubicación que él olvidó apagar…",
+ "descripcion": "Un mensaje equivocado, un departamento que no existía y una ubicación que él olvidó apagar…",
  "hashtags": [
   "#historias",
   "#drama",

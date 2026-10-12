@@ -9,7 +9,7 @@ import csv, datetime as dt, glob, json, os, shutil, sys, traceback
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, RAIZ)
-from motor import facebook, producir  # noqa: E402
+from motor import facebook, producir, telegram, tiktok  # noqa: E402
 
 COLA = os.path.join(RAIZ, "guiones", "cola")
 PUB = os.path.join(RAIZ, "guiones", "publicados")
@@ -17,7 +17,7 @@ FALLO = os.path.join(RAIZ, "guiones", "fallidos")
 REG = os.path.join(RAIZ, "registro", "publicaciones.csv")
 MET = os.path.join(RAIZ, "registro", "metricas.csv")
 SAL = os.path.join(RAIZ, "salida")
-CAMPOS = ["fecha_utc", "archivo", "id", "serie", "parte", "genero", "duracion_s", "video_id", "url", "estado"]
+CAMPOS = ["fecha_utc", "archivo", "id", "serie", "parte", "genero", "duracion_s", "video_id", "url", "estado", "tiktok", "telegram"]
 
 
 def log(*a):
@@ -59,7 +59,7 @@ def corrida(prueba=False):
     publicar = cfg.get("modo", "publicar") == "publicar" and not prueba
     if publicar:
         hace24 = dt.datetime.utcnow() - dt.timedelta(hours=24)
-        recientes = [r for r in registros() if r["estado"] == "publicado" and dt.datetime.fromisoformat(r["fecha_utc"]) > hace24]
+        recientes = [r for r in registros() if r["estado"] in ("publicado", "sin facebook") and dt.datetime.fromisoformat(r["fecha_utc"]) > hace24]
         if len(recientes) >= cfg.get("max_por_dia", 2):
             resumen(f"Ya hay {len(recientes)} publicaciones en las últimas 24 h; tope {cfg.get('max_por_dia', 2)}. Se omite.")
             return 0
@@ -74,17 +74,42 @@ def corrida(prueba=False):
             if not publicar:
                 resumen(f"🎬 Producido (sin publicar): {nombre} · {meta['duracion']} s")
                 return 0
-            vid, url, est = facebook.publicar_reel(mp4, meta["descripcion"], avisar=log)
             g = json.load(open(ruta, encoding="utf-8"))
-            g["_publicacion"] = dict(video_id=vid, url=url, fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"),
+            # destinos: cada uno se usa si tiene sus secretos; el guion se consume si al menos uno funcionó
+            vid = url = ""
+            fb_ok = tt = tg = None
+            if os.environ.get("FB_PAGE_ID") and os.environ.get("FB_PAGE_TOKEN"):
+                try:
+                    vid, url, est = facebook.publicar_reel(mp4, meta["descripcion"], avisar=log)
+                    fb_ok = True
+                except facebook.ErrorFacebook as e:
+                    fb_ok = False
+                    resumen(f"❌ Facebook respondió con error en {nombre}: {e}")
+            if tiktok.configurado():
+                try:
+                    tt = tiktok.subir_borrador(mp4, avisar=log)
+                except Exception as e:
+                    resumen(f"⚠️ TikTok no recibió {nombre}: {e}")
+            if telegram.configurado():
+                try:
+                    telegram.enviar(mp4, producir.texto_tiktok(g) + (f"\n\nFacebook: {url}" if url else ""))
+                    tg = "enviado"
+                except Exception as e:
+                    resumen(f"⚠️ Telegram no recibió {nombre}: {e}")
+            if not (fb_ok or tt or tg):
+                if fb_ok is None and not tiktok.configurado() and not telegram.configurado():
+                    resumen("⚠️ No hay ningún destino configurado (Facebook, TikTok o Telegram). Revisa los secretos.")
+                return 2
+            g["_publicacion"] = dict(video_id=vid, url=url, tiktok=tt, fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"),
                                      voces=meta["voces"], fondo=meta["fondo"], tema=meta["tema"])
             os.makedirs(PUB, exist_ok=True)
             json.dump(g, open(os.path.join(PUB, nombre), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             os.remove(ruta)
             anotar(dict(fecha_utc=g["_publicacion"]["fecha_utc"], archivo=nombre, id=meta["id"], serie=meta["serie"],
                         parte=meta["parte"], genero=meta["genero"], duracion_s=meta["duracion"], video_id=vid, url=url,
-                        estado="publicado"))
-            resumen(f"✅ Publicado: **{meta['serie']}** parte {meta['parte']} · {meta['duracion']} s · {url or vid}")
+                        estado="publicado" if fb_ok else "sin facebook", tiktok=tt or "", telegram=tg or ""))
+            destinos = ", ".join(x for x, ok in (("Facebook", fb_ok), ("TikTok (borradores)", tt), ("Telegram", tg)) if ok)
+            resumen(f"✅ **{meta['serie']}** parte {meta['parte']} · {meta['duracion']} s → {destinos} {url}")
             return 0
         except facebook.ErrorFacebook as e:
             # problema de cuenta/token: no tiene caso quemar más guiones

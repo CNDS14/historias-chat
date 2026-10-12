@@ -7,7 +7,7 @@
  "gancho": "Se abrieron las puertas del piso 13. Esto vi 😶",
  "hora": "22:58",
  "contacto": {
-  "nombre": "Don Chuy (vigilancia)",
+  "nombre": "Don Julio (vigilancia)",
   "voz": "m",
   "estado": "en línea"
  },
@@ -41,11 +41,11 @@
   },
   {
    "de": "yo",
-   "texto": "\"Jesús Ramírez, vigilancia, 1998\""
+   "texto": "\"Julio Ramírez, vigilancia, 1998\""
   },
   {
    "de": "ellos",
-   "texto": "Licenciada, apriete planta baja. Ahora"
+   "texto": "Señorita, apriete planta baja. Ahora"
   },
   {
    "de": "yo",
@@ -65,7 +65,7 @@
   },
   {
    "de": "yo",
-   "texto": "Don Chuy, ¿dónde está? La caseta está apagada"
+   "texto": "Don Julio, ¿dónde está? La caseta está apagada"
   },
   {
    "de": "sistema",
@@ -77,7 +77,7 @@
   },
   {
    "de": "yo",
-   "texto": "Dice que Don Chuy se jubiló hace 5 años"
+   "texto": "Dice que Don Julio se jubiló hace 5 años"
   },
   {
    "de": "yo",
@@ -90,7 +90,7 @@
   },
   {
    "de": "ellos",
-   "texto": "Ya está bien, licenciada. Ya se puede ir a su casa"
+   "texto": "Ya está bien, señorita. Ya se puede ir a su casa"
   },
   {
    "de": "ellos",

@@ -8,7 +8,7 @@
  "gancho_voz": "Un número desconocido me escribió a las tres doce de la mañana.",
  "hora": "03:12",
  "contacto": {
-  "nombre": "+52 618 ••• ••07",
+  "nombre": "Desconocido ••07",
   "voz": "m",
   "estado": "últ. vez hace 1 min"
  },
@@ -46,15 +46,15 @@
   },
   {
    "de": "ellos",
-   "texto": "Pero antes ve al refri"
+   "texto": "Pero antes ve a la cocina"
   },
   {
    "de": "yo",
-   "texto": "¿Qué tiene el refri?"
+   "texto": "¿Qué hay en la cocina?"
   },
   {
    "de": "ellos",
-   "texto": "La nota amarilla"
+   "texto": "La nota amarilla en el refrigerador"
   },
   {
    "de": "ellos",

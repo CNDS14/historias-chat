@@ -4,7 +4,7 @@ python -m motor.producir guiones/cola/xxx.json salida/
 """
 import hashlib, json, os, random, subprocess, sys, time
 from PIL import Image
-from . import audio, chat, fondo, voz
+from . import audio, chat, fondo, marca, voz
 
 FPS = 30
 MAX_DUR = 88.0           # la API de reels acepta hasta 90 s
@@ -50,7 +50,9 @@ def construir(g, velocidad=1.12):
     horas = _horas(g.get("hora", "21:15"), len(msgs), r)
     pistas = []                     # (t, señal, vol)
     items, typing_iv, entradas, finales = [], [], [], []
-    t = 0.25
+    # sonido de marca: tres notas que abren cada video (se aprende a reconocer el canal de oído)
+    pistas.append((0.0, marca.sonido(), 0.42))
+    t = 0.5
     # gancho narrado
     a = voz.nivelar(voz.sintetizar(g.get("gancho_voz", g["gancho"]), vy, velocidad))
     pistas.append((t, a, 1.0))
@@ -150,8 +152,8 @@ def texto_publicacion(g):
     if c["accion"] == "comentar" and len(c["opciones"]) >= 2:
         partes.append(f"👇 Comenta 1 si: {c['opciones'][0]} · 2 si: {c['opciones'][1]}")
     elif c["continua"]:
-        partes.append(f"👉 La parte {c['parte'] + 1} sale mañana a esta misma hora. Sigue la página para no perdértela.")
-    tags = " ".join(g.get("hashtags", []))
+        partes.append(f"👉 La parte {c['parte'] + 1} sale mañana a esta misma hora. Sigue a {marca.usuario()} para no perdértela.")
+    tags = " ".join([marca.hashtag()] + [h for h in g.get("hashtags", []) if h.lower() != marca.hashtag().lower()][:5])
     return "\n\n".join(partes + ([tags] if tags else []))
 
 
@@ -224,3 +226,18 @@ def producir(ruta_guion, salida, avisar=print):
 
 if __name__ == "__main__":
     producir(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "salida")
+
+
+def texto_tiktok(g):
+    """Texto para TikTok: corto, con la pregunta del cierre y hashtags de búsqueda del formato."""
+    c = cierre_de(g)
+    lineas = [g["gancho"]]
+    if c["total"] > 1:
+        lineas.append(f"Parte {c['parte']}/{c['total']} · {g.get('serie', '')}")
+    if c["accion"] == "comentar" and len(c["opciones"]) >= 2:
+        lineas.append(f"{c['pregunta']} 1: {c['opciones'][0]} · 2: {c['opciones'][1]}")
+    else:
+        lineas.append(f"{c['pregunta']} La parte {c['parte'] + 1} sale mañana.")
+    genero = "#suspenso #terror" if g.get("genero") == "suspenso" else "#drama #chisme"
+    lineas.append(f"{marca.hashtag()} #historiasdechat #historias {genero} #storytime")
+    return "\n".join(lineas)

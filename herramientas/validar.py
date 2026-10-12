@@ -10,6 +10,13 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLA = os.path.join(RAIZ, "guiones", "cola")
 PUB = os.path.join(RAIZ, "guiones", "publicados")
 NOMBRE_RE = re.compile(r"^\d{4}_[a-z0-9-]+\.json$")
+# regionalismos que no se entienden igual en todo el mundo hispano (la marca es internacional)
+REGIONAL = re.compile(r"\b(neta|carnal|chelas?|g[üu]ey|wey|depa|refri|bur[óo]|ahorita|la libre|raspados?|licenciad[ao]|chamba|"
+                      r"padr[íi]simo|no manches|chido|che|boludo|pibe|guay|mola|t[íi]o\b(?! [A-ZÁÉÍÓÚ])|vale,|parce|parcero|chimba|"
+                      r"pesos|d[óo]lares|euros|soles|bol[íi]vares|enganche|quincena)\b", re.I)
+CIUDADES = re.compile(r"\b(Durango|Monterrey|Guadalajara|CDMX|Torre[óo]n|Mazatl[áa]n|Bogot[áa]|Medell[íi]n|Lima|Madrid|"
+                      r"Buenos Aires|Santiago|Caracas|Miami|Canc[úu]n|Puebla)\b")
+LADA = re.compile(r"\+\d{1,3}\s?\d")
 PROHIBIDO = re.compile(r"\b(whatsapp|messenger|instagram|tiktok|telegram|iphone|samsung|coca[- ]?cola|oxxo|bimbo)\b", re.I)
 
 
@@ -55,8 +62,17 @@ def revisar(ruta, ids_usados):
             e.append(f"mensaje {i + 1}: {len(m['texto'])} caracteres (máx 140)")
         if PROHIBIDO.search(m.get("texto", "")):
             e.append(f"mensaje {i + 1}: menciona una marca o app real")
+        for rx, que in ((REGIONAL, "regionalismo o moneda"), (CIUDADES, "ciudad real"), (LADA, "lada de país")):
+            hallado = rx.search(m.get("texto", ""))
+            if hallado:
+                e.append(f"mensaje {i + 1}: {que} '{hallado.group(0)}' (la marca es para todo el mundo hispano)")
     if msgs and msgs[0]["de"] == "sistema":
         e.append("el primer mensaje no puede ser de sistema")
+    textos = " ".join([g["gancho"], g["descripcion"], g["contacto"].get("nombre", "")])
+    for rx, que in ((REGIONAL, "regionalismo o moneda"), (CIUDADES, "ciudad real"), (LADA, "lada de país")):
+        hallado = rx.search(textos)
+        if hallado:
+            e.append(f"gancho, descripción o contacto: {que} '{hallado.group(0)}'")
     if PROHIBIDO.search(g["gancho"] + " " + g["descripcion"]):
         e.append("gancho o descripción mencionan una marca o app real")
     d = estimar_duracion(g)

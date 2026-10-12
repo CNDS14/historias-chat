@@ -4,7 +4,7 @@
  "parte": 2,
  "de_partes": 2,
  "genero": "suspenso",
- "gancho": "Le hice caso al mensaje de mi papá. Esto pasó en la carretera 😶",
+ "gancho": "Le hice caso al mensaje de papá. Esto pasó en la carretera 😶",
  "hora": "11:15",
  "contacto": {
   "nombre": "Papá 🕊️",
@@ -17,7 +17,7 @@
  "mensajes": [
   {
    "de": "yo",
-   "texto": "Me fui por la libre"
+   "texto": "Me fui por el camino viejo"
   },
   {
    "de": "yo",
@@ -25,7 +25,7 @@
   },
   {
    "de": "yo",
-   "texto": "En el radio dicen que cerraron la autopista por un deslave"
+   "texto": "En la radio dicen que cerraron la autopista por un derrumbe"
   },
   {
    "de": "yo",

@@ -1,13 +1,19 @@
-# Biblia de Historias de Chat
+# Biblia de Noctexto
+
+**Noctexto** (@noctexto) · "Los mensajes que llegan de madrugada." Mascota: un búho que lee chats ajenos.
+Comunidad: los noctámbulos. Tono: misterio adictivo, nunca morboso. Marca para todo el mundo hispano.
 
 Reglas para quien escribe los guiones (la tarea semanal de Claude). Todo guion entra a `guiones/cola/`
 y tiene que pasar `python herramientas/validar.py` antes de hacer commit.
 
 ## Qué hacemos
-Historias contadas como conversación de chat, en español de México, para reels de Facebook de 45 a 80 s.
+Historias contadas como conversación de chat, en **español neutro latinoamericano**, para reels de Facebook y TikTok de 60 a 80 s
+(en TikTok, más de un minuto cuenta para su programa de pagos).
 Dos géneros, alternados en la cola: **drama** (pareja, familia, amistades, herencias, secretos)
 y **suspenso** (números desconocidos, casas, mensajes imposibles, alguien que sabe demasiado).
-Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook en el celular.
+Público: adultos de 18 a 55 años en todo el mundo hispano (México, Centroamérica, Caribe, Sudamérica, Estados Unidos
+y España) que ven Facebook o TikTok en el celular. Una historia de Noctexto tiene que entenderse igual en
+Guadalajara, Bogotá, Lima, Buenos Aires, Miami o Madrid.
 
 ## Estructura de una serie
 - Cada serie tiene de **2 a 4 partes**. Elige el largo según cuánta historia hay de verdad: 2 para un giro limpio,
@@ -59,13 +65,17 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
 1. **El primer mensaje ya trae conflicto.** Nada de "hola, ¿cómo estás?". Ejemplo: "No abras la puerta del sótano".
 2. **El gancho de arriba promete algo concreto** (quién, cuándo, qué) y se entiende sin audio.
 3. **Un giro cada 4–5 mensajes**: un dato nuevo, una contradicción, un mensaje eliminado, una foto.
-4. **Escribe como se chatea de verdad en México.** Es lo que hace que suene fluido y natural:
-   - **Ráfagas:** una idea se manda en 2 o 3 mensajes cortos seguidos ("Oye" / "¿ya te dijo el licenciado?").
+4. **Escribe como se chatea de verdad, en español que se entienda en todo el mundo hispano.** Es lo que hace que suene fluido y natural:
+   - **Ráfagas:** una idea se manda en 2 o 3 mensajes cortos seguidos ("Oye" / "¿ya te dijo el abogado?").
      El sistema los junta visualmente y los encadena rápido, así que úsalas: en promedio la mitad de los
      mensajes debe ir en ráfaga. Muchos mensajes de 2 a 8 palabras; pocos de más de 15.
-   - **Reacciones cortas** que dan ritmo: "¿Qué?", "Espera", "Nadie", "Ups", "Era ella".
-   - **Registro coloquial, sin caricatura:** "neta", "oye", "ahorita", "porfa", "carnal", "qué raro", "ni modo",
-     "¿mande?". Una o dos por video, según el personaje (la suegra no habla como el cuñado).
+   - **Reacciones cortas** que dan ritmo: "¿Qué?", "Espera", "Nadie", "Ups", "Era ella", "En serio", "Ay no".
+   - **Coloquial pero neutro:** "oye", "en serio", "obvio", "por favor", "ya", "ay no", "qué raro", "ni modo",
+     "jajaja". Prohibidos los regionalismos que no viajan: neta, carnal, chela, güey, depa, refri, ahorita, chamba,
+     che, boludo, pibe, guay, mola, tío (como "amigo"), parce, chimba… El validador rechaza los más comunes.
+   - **Nada local:** sin ciudades reales (di "otra ciudad", "la costa", "la capital"), sin monedas ni cantidades
+     con moneda ("85 mil", no "85 mil pesos"), sin ladas ni números completos, sin trámites de un solo país.
+     Nombres que existen en todos lados: Daniel, Sofía, Andrés, Valeria, Lucía, Mario, Elena, Leo, Marta.
    - **Nada de exposición:** nadie le explica al otro algo que ya sabe ("como sabes, tu abuela murió el martes").
      Los datos salen en la discusión, en una foto, en un mensaje borrado.
    - Mayúsculas solo para gritar, puntos suspensivos para la duda, emojis con medida. Sin faltas de ortografía
@@ -80,8 +90,9 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
      cortas y opuestas (máx 16 caracteres); el público vota 1 o 2 en comentarios, que es lo que más empuja el alcance.
    - `pregunta`: concreta de ESTA historia, máx 36 caracteres. Prohibido "¿Qué harías tú?" y "No vas a creer lo que pasó".
    - Una sola acción por video: seguir (intermedias) o comentar (finales). El sistema la narra en voz y la agrega al post.
-7. Detalles locales de México que den verdad: el licenciado, la tía, la quinceañera, el rancho, Monterrey, la feria,
-   el puesto de tacos. Sin estereotipos que se burlen de un grupo.
+7. Detalles concretos que den verdad y que existan en todo el mundo hispano: la tía, la abuela, el abogado,
+   la herencia, la boda, la terminal de autobuses, el turno de noche, la casa rentada, la foto del grupo
+   familiar. Sin estereotipos que se burlen de un grupo.
 
 ## Lo que nunca va (políticas de Meta y anunciantes)
 - Personas reales, famosos, políticos, marcas o nombres de apps reales (el validador revisa algunas).
@@ -102,3 +113,8 @@ interacciones). Cada semana:
 - Compara drama contra suspenso y parte 1 contra partes siguientes.
 - Repite el tipo de premisa y de gancho de los 3 mejores; deja de usar el de los 3 peores.
 - Anota en `biblia/aprendizajes.md` qué cambiaste y por qué (una línea por semana).
+
+## Marca en cada video (lo pone el sistema, no el guion)
+- Sonido de marca (tres notas) al arrancar, título con la tipografía de marca, ojos del búho en la isla del celular,
+  @noctexto debajo del celular, tarjeta de cierre en ámbar con "Sigue a @noctexto" y #noctexto en el post.
+- Nunca menciones a Noctexto dentro del chat: la marca es quien encontró el chat, no un personaje.

@@ -2,5 +2,10 @@
   "activo": true,
   "modo": "producir",
   "max_por_dia": 2,
-  "cola_minima": 16
+  "cola_minima": 16,
+  "marca": {
+    "nombre": "Noctexto",
+    "usuario": "@noctexto",
+    "hashtag": "#noctexto"
+  }
 }

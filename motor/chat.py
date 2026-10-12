@@ -5,9 +5,10 @@ Todo se dibuja a resolución completa (1080x1920) como capa RGBA que se pone sob
 import hashlib, math
 from PIL import Image, ImageDraw
 from . import texto as tx
+from . import marca
 
 W, H = 1080, 1920
-PX, PY, PW, PH = 92, 300, 896, 1130          # marco del celular
+PX, PY, PW, PH = 92, 330, 896, 1110          # marco del celular (zona segura de TikTok y Reels)
 BISEL = 16
 SX, SY, SW, SH = PX + BISEL, PY + BISEL, PW - 2 * BISEL, PH - 2 * BISEL   # pantalla
 BARRA_ESTADO, ENCAB, ENTRADA = 54, 118, 108
@@ -35,7 +36,7 @@ F_HORA = tx.fuente("Regular", 23)
 F_NOMBRE = tx.fuente("Bold", 38)
 F_SUB = tx.fuente("Regular", 27)
 F_SIS = tx.fuente("Medium", 28)
-F_GANCHO = tx.fuente("Black", 62)
+F_GANCHO = marca.display(47, b"Bold")      # tipografía de marca: se reconoce el canal en el feed
 F_CHIP = tx.fuente("Bold", 30)
 F_FINAL = tx.fuente("Black", 70)
 F_FINAL2 = tx.fuente("SemiBold", 40)
@@ -98,6 +99,11 @@ class Telefono:
             for i in range(4):
                 d.rectangle([bx - 50 + i * 9, SY + 38 - 5 - i * 4, bx - 44 + i * 9, SY + 38], fill=self.t["texto"])
             d.rounded_rectangle([SX + SW // 2 - 70, SY + 12, SX + SW // 2 + 70, SY + 44], 16, fill=(0, 0, 0, 255))
+            # firma de marca: los ojos del búho viven en la isla del celular
+            for ox in (-22, 22):
+                cx, cy = SX + SW // 2 + ox, SY + 28
+                d.ellipse([cx - 9, cy - 9, cx + 9, cy + 9], fill=marca.AMBAR + (255,))
+                d.ellipse([cx - 1, cy - 4, cx + 7, cy + 4], fill=marca.NOCHE + (255,))
             y = SY + BARRA_ESTADO
             d.text((SX + 26, y + ENCAB // 2), "‹", font=tx.fuente("Regular", 70), fill=self.t["acento"], anchor="lm")
             # avatar
@@ -113,17 +119,26 @@ class Telefono:
             d.polygon([(ix - 24, cy - 2), (ix - 8, cy - 12), (ix - 8, cy + 12), (ix - 24, cy + 2)], fill=self.t["acento"])
             # gancho arriba del celular
             self._gancho(im)
+            ma = marca.marca_agua(52)
+            im.alpha_composite(ma, ((W - ma.width) // 2, PY + PH + 22))
             self._base = im
         return self._base
 
     def _gancho(self, im):
-        lineas = tx.partir(self.gancho, F_GANCHO, W - 120)[:3]
-        alto = len(lineas) * 74
-        y = max(40, PY - 28 - alto)
+        # la tipografía de marca es ancha: se busca que quepa en 2 líneas y se encoge un poco si no
+        f = F_GANCHO
+        lineas = tx.partir(self.gancho, f, W - 90)
+        if len(lineas) > 2:
+            f = marca.display(41, b"Bold")
+            lineas = tx.partir(self.gancho, f, W - 80)
+        lineas = lineas[:3]
+        lh = int(f.size * 1.32)
+        alto = len(lineas) * lh
+        y = max(70, PY - 30 - alto)
         for l in lineas:
-            w = tx.ancho(l, F_GANCHO)
-            tx.dibujar(im, ((W - w) / 2, y), l, F_GANCHO, (255, 255, 255), stroke=7, stroke_color=(0, 0, 0))
-            y += 74
+            w = tx.ancho(l, f)
+            tx.dibujar(im, ((W - w) / 2, y), l, f, (255, 255, 255), stroke=7, stroke_color=(0, 0, 0))
+            y += lh
 
     # ---------- burbujas ----------
     def burbuja(self, clave, texto, mio, hora, eliminado=False):
@@ -278,7 +293,7 @@ class Telefono:
         if clave in self._cache_burbuja:
             return self._cache_burbuja[clave]
         ancho = SW - 24
-        amarillo, tinta = (255, 214, 10), (18, 16, 24)
+        amarillo, tinta = marca.AMBAR, marca.NOCHE
         f1, f2, f3 = tx.fuente("Black", 50), tx.fuente("Bold", 35), tx.fuente("SemiBold", 28)
         l1 = tx.partir(c["pregunta"], f1, ancho - 80)[:2]
         alto = 30 + len(l1) * 60 + 14
@@ -315,8 +330,8 @@ class Telefono:
             w = tx.ancho("▶ " + sig, f2)
             tx.dibujar(im, ((ancho - 7 - w) / 2, y), "▶ " + sig, f2, tinta)
             y += 52
-            pie = "Sigue la página para no perdértela"
+            pie = f"Sigue a {marca.usuario()} para no perdértela"
         w = tx.ancho(pie, f3)
-        tx.dibujar(im, ((ancho - 7 - w) / 2, y + 4), pie, f3, (90, 70, 0))
+        tx.dibujar(im, ((ancho - 7 - w) / 2, y + 4), pie, f3, (96, 58, 8))
         self._cache_burbuja[clave] = im
         return im

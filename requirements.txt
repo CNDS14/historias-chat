@@ -2,3 +2,4 @@ piper-tts==1.8.0
 numpy>=1.26
 pillow>=10.4
 requests>=2.31
+cryptography>=42

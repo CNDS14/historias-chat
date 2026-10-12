@@ -7,7 +7,7 @@
  "gancho": "Me quedé sola en la oficina y el guardia me escribió esto 😨",
  "hora": "22:51",
  "contacto": {
-  "nombre": "Don Chuy (vigilancia)",
+  "nombre": "Don Julio (vigilancia)",
   "voz": "m",
   "estado": "en línea"
  },
@@ -17,7 +17,7 @@
  "mensajes": [
   {
    "de": "ellos",
-   "texto": "Licenciada"
+   "texto": "Señorita"
   },
   {
    "de": "ellos",
@@ -25,7 +25,7 @@
   },
   {
    "de": "yo",
-   "texto": "Sí, Don Chuy. Ya casi termino. ¿Por?"
+   "texto": "Sí, Don Julio. Ya casi termino. ¿Por?"
   },
   {
    "de": "ellos",
@@ -65,11 +65,11 @@
   },
   {
    "de": "yo",
-   "texto": "Ya me subí. Le piqué a planta baja"
+   "texto": "Ya me subí. Apreté planta baja"
   },
   {
    "de": "yo",
-   "texto": "Don Chuy, el elevador va para arriba"
+   "texto": "Don Julio, el elevador va para arriba"
   },
   {
    "de": "ellos",

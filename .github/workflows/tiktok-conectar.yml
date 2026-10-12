@@ -1,0 +1,63 @@
+name: Conectar TikTok
+
+# Se corre a mano dos veces:
+#  1) sin código: el resumen muestra el enlace para autorizar a Noctexto en tu cuenta de TikTok.
+#  2) con el código que aparece en la dirección después de autorizar: guarda el permiso cifrado en el repo.
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código que TikTok puso en la dirección (déjalo vacío la primera vez)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  conectar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      TIKTOK_CLAVE: ${{ secrets.TIKTOK_CLAVE }}
+      REDIRECT: https://github.com/CNDS14/historias-chat
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests cryptography
+      - name: Enlace o canje
+        env:
+          CODIGO: ${{ inputs.codigo }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          sys.path.insert(0, ".")
+          from motor import tiktok
+          resumen = open(os.environ["GITHUB_STEP_SUMMARY"], "a")
+          if not os.environ.get("TIKTOK_CLAVE"):
+              from cryptography.fernet import Fernet
+              resumen.write("Falta el secreto **TIKTOK_CLAVE**. Crea uno con este valor y vuelve a correr:\n\n`" + Fernet.generate_key().decode() + "`\n")
+              sys.exit(1)
+          codigo = os.environ.get("CODIGO", "").strip()
+          if not codigo:
+              resumen.write("1. Abre este enlace en el celular o la compu donde tengas sesión en TikTok y autoriza:\n\n")
+              resumen.write(tiktok.url_autorizacion(os.environ["REDIRECT"]) + "\n\n")
+              resumen.write("2. Te va a mandar a GitHub. Copia de la dirección lo que va después de `code=` (hasta el `&`).\n")
+              resumen.write("3. Vuelve a correr este flujo pegando ese código.\n")
+          else:
+              if "code=" in codigo:
+                  codigo = codigo.split("code=")[1].split("&")[0]
+              oid, scope = tiktok.canjear_codigo(codigo, os.environ["REDIRECT"])
+              resumen.write(f"✅ TikTok conectado (permisos: {scope}). Desde la siguiente corrida los videos llegan a tus borradores.\n")
+          PY
+      - name: Guardar el permiso cifrado
+        run: |
+          git config user.name "historias-bot"
+          git config user.email "historias-bot@users.noreply.github.com"
+          git add -A registro
+          git diff --cached --quiet || git commit -m "TikTok conectado"
+          git pull --rebase -q && git push

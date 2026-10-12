@@ -1,10 +1,10 @@
 {
- "id": "d002-depa-p2",
- "serie": "El depa",
+ "id": "d002-mensaje-p2",
+ "serie": "El mensaje equivocado",
  "parte": 2,
  "de_partes": 2,
  "genero": "drama",
- "gancho": "Toqué la puerta del depa y abrió la última persona que esperaba 😳",
+ "gancho": "Toqué la puerta y abrió la última persona que esperaba 😳",
  "hora": "19:58",
  "contacto": {
   "nombre": "Beto ❤️",
@@ -21,7 +21,7 @@
   },
   {
    "de": "yo",
-   "texto": "¿Ella es la del depa?"
+   "texto": "¿Ella es la del departamento?"
   },
   {
    "de": "ellos",
@@ -57,7 +57,7 @@
   },
   {
    "de": "ellos",
-   "texto": "Rentamos el depa para esconder todo"
+   "texto": "Rentamos el departamento para esconder todo"
   },
   {
    "de": "ellos",
@@ -65,7 +65,7 @@
   },
   {
    "de": "yo",
-   "texto": "¿Y lo de las chelas? ¿Y lo de Toño?"
+   "texto": "¿Y lo de las cervezas? ¿Y lo de Toño?"
   },
   {
    "de": "ellos",

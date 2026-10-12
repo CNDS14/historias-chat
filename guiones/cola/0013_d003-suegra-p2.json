@@ -7,7 +7,7 @@
  "gancho": "Mi cuñado me escribió después de que descubrí lo del dinero 😤",
  "hora": "21:40",
  "contacto": {
-  "nombre": "Memo (cuñado)",
+  "nombre": "Leo (cuñado)",
   "voz": "m",
   "estado": "en línea"
  },
@@ -57,11 +57,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Estoy afuera de su casa. Ábreme, porfa"
+   "texto": "Estoy afuera de su casa. Ábreme, por favor"
   },
   {
    "de": "sistema",
-   "texto": "Memo envió una foto"
+   "texto": "Leo envió una foto"
   },
   {
    "de": "yo",
@@ -73,7 +73,7 @@
   },
   {
    "de": "yo",
-   "texto": "No queremos intereses, Memo"
+   "texto": "No queremos intereses, Leo"
   },
   {
    "de": "ellos",

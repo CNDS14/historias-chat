@@ -4,7 +4,7 @@
  "parte": 1,
  "de_partes": 3,
  "genero": "suspenso",
- "gancho": "Rentamos un depa 3 días y alguien más vivía ahí 👀",
+ "gancho": "Rentamos un departamento y alguien más vivía ahí 👀",
  "hora": "23:08",
  "contacto": {
   "nombre": "Anfitrión Mario",
@@ -21,7 +21,7 @@
   },
   {
    "de": "yo",
-   "texto": "¿Alguien más tiene llave del depa?"
+   "texto": "¿Alguien más tiene llave del departamento?"
   },
   {
    "de": "ellos",
@@ -61,7 +61,7 @@
   },
   {
    "de": "ellos",
-   "texto": "No creo. El depa estuvo vacío dos semanas"
+   "texto": "No creo. El departamento estuvo vacío dos semanas"
   },
   {
    "de": "yo",
