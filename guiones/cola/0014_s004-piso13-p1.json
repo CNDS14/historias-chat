@@ -1,0 +1,87 @@
+{
+ "id": "s004-piso13-p1",
+ "serie": "El piso 13",
+ "parte": 1,
+ "genero": "suspenso",
+ "gancho": "Me quedé sola en la oficina y el guardia me escribió esto 😨",
+ "gancho_voz": "Me quedé sola en la oficina y el guardia me escribió esto.",
+ "hora": "22:51",
+ "contacto": {
+  "nombre": "Don Chuy (vigilancia)",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Licenciada, ¿sigue en el piso 9?"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí, Don Chuy. Ya casi termino. ¿Por?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En la cámara se ve que alguien está en su piso. Junto a la copiadora"
+  },
+  {
+   "de": "yo",
+   "texto": "Estoy sola. Acabo de pasar por ahí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no se ve. Baje por las escaleras, por favor"
+  },
+  {
+   "de": "yo",
+   "texto": "Las escaleras están cerradas a esta hora. Voy al elevador"
+  },
+  {
+   "de": "ellos",
+   "texto": "Use el de la izquierda. El derecho anda fallando"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leído 22:55"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya me subí. Le piqué a la planta baja"
+  },
+  {
+   "de": "yo",
+   "texto": "Don Chuy, el elevador va para arriba"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué número marca la pantalla?"
+  },
+  {
+   "de": "yo",
+   "texto": "10... 11... 12..."
+  },
+  {
+   "de": "ellos",
+   "texto": "El edificio solo tiene 12 pisos"
+  },
+  {
+   "de": "yo",
+   "texto": "Se detuvo. La pantalla dice 13. Se están abriendo las puertas"
+  }
+ ],
+ "final": {
+  "titulo": "¿Saldrías del elevador? 👇",
+  "sub": "Parte 2 mañana · Síguenos"
+ },
+ "descripcion": "El edificio tiene 12 pisos. El elevador se detuvo en el 13... ¿Saldrías? 😨",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#oficina",
+  "#parte1"
+ ]
+}

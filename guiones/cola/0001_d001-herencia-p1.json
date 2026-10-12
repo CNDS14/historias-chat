@@ -1,0 +1,33 @@
+{
+  "id": "d001-herencia-p1",
+  "serie": "La herencia de la abuela",
+  "parte": 1,
+  "genero": "drama",
+  "gancho": "Mi hermana me escribió el día que leyeron el testamento 😳",
+  "gancho_voz": "Mi hermana me escribió el día que leyeron el testamento.",
+  "hora": "21:12",
+  "contacto": {"nombre": "Vane 👑", "voz": "f", "estado": "en línea"},
+  "yo": {"voz": "m"},
+  "mensajes": [
+    {"de": "ellos", "texto": "¿Ya te dijo el licenciado lo de la casa?"},
+    {"de": "yo", "texto": "Sí. Me la dejó a mí. No sé por qué, la verdad"},
+    {"de": "ellos", "texto": "Yo sí sé por qué 🙂"},
+    {"de": "ellos", "texto": "Porque tú eras el único que la visitaba los domingos, ¿no?"},
+    {"de": "yo", "texto": "Vane, tú vivías en Monterrey. Nadie te está culpando"},
+    {"de": "ellos", "texto": "Le mandaba dinero cada mes. 3 años. ¿Eso no cuenta?"},
+    {"de": "yo", "texto": "Claro que cuenta. Podemos hablarlo con calma"},
+    {"de": "ellos", "texto": "No hay nada que hablar. Ya contraté abogado", "eliminar": true},
+    {"de": "yo", "texto": "¿Por qué lo borraste?"},
+    {"de": "ellos", "texto": "Por nada. Oye, ¿todavía tienes la llave del cuarto de arriba?"},
+    {"de": "yo", "texto": "¿El que la abuela siempre tenía cerrado? No. Nunca me la dio"},
+    {"de": "ellos", "texto": "Qué raro... porque ella me dijo que te la iba a dar a ti"},
+    {"de": "ellos", "texto": "Y que ahí estaba lo que de verdad importaba"},
+    {"de": "sistema", "texto": "Vane envió una foto"},
+    {"de": "yo", "texto": "¿Esa es la letra de la abuela? 😨"},
+    {"de": "ellos", "texto": "Léela bien. Dice tu nombre... y el de alguien más"}
+  ],
+  "final": {"titulo": "¿Quién crees que es? 👇", "sub": "Parte 2 mañana · Síguenos"},
+  "descripcion": "La abuela le dejó la casa a él... pero el cuarto de arriba guardaba otra cosa. ¿Tú qué harías? 👇",
+  "hashtags": ["#historias", "#chat", "#drama", "#familia", "#herencia", "#parte1"],
+  "visual": {"tema": "rosa", "fondo": "carrera", "paleta": "atardecer"}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "s001-numero-p1",
+  "serie": "El número que sabía todo",
+  "parte": 1,
+  "genero": "suspenso",
+  "gancho": "Un número desconocido me escribió a las 3:12 am 👀",
+  "gancho_voz": "Un número desconocido me escribió a las tres doce de la mañana.",
+  "hora": "03:12",
+  "contacto": {"nombre": "+52 618 ••• ••07", "voz": "m", "estado": "últ. vez hace 1 min"},
+  "yo": {"voz": "f"},
+  "mensajes": [
+    {"de": "ellos", "texto": "No te asustes. Solo apaga la luz de la cocina"},
+    {"de": "yo", "texto": "¿Quién eres? ¿Cómo sabes que está prendida?"},
+    {"de": "ellos", "texto": "Porque desde aquí afuera se ve todo 🙂"},
+    {"de": "yo", "texto": "Voy a llamar a la policía"},
+    {"de": "ellos", "texto": "Hazlo. Pero antes mira el refri"},
+    {"de": "yo", "texto": "¿Qué tiene el refri?"},
+    {"de": "ellos", "texto": "La nota amarilla. La que no pusiste tú"},
+    {"de": "sistema", "texto": "Leído 03:14"},
+    {"de": "yo", "texto": "Dice \"no abras la puerta de atrás\"... ¿la pusiste tú?"},
+    {"de": "ellos", "texto": "No. Yo vine a avisarte"},
+    {"de": "ellos", "texto": "La persona que la escribió sigue adentro", "eliminar": true},
+    {"de": "yo", "texto": "¿Qué borraste? CONTESTA"},
+    {"de": "ellos", "texto": "Sal por la ventana de tu cuarto. Ahora."},
+    {"de": "yo", "texto": "Oigo pasos en el pasillo 😰"},
+    {"de": "ellos", "texto": "Esos pasos no son de él"},
+    {"de": "ellos", "texto": "Son míos."}
+  ],
+  "final": {"titulo": "¿Abrirías la ventana? 👇", "sub": "Parte 2 mañana · Síguenos"},
+  "descripcion": "Un número desconocido sabía exactamente qué pasaba dentro de su casa... 😰 ¿Tú qué harías?",
+  "hashtags": ["#historias", "#suspenso", "#terror", "#chat", "#misterio", "#parte1"],
+  "visual": {"tema": "noche", "fondo": "salto", "paleta": "neon"}
+}

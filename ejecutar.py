@@ -1,0 +1,126 @@
+"""Una corrida del sistema: toma el siguiente guion de la cola, produce el video y lo publica.
+
+Lo llama GitHub Actions dos veces al día. Localmente:
+  python ejecutar.py              # produce y publica (si hay credenciales y config lo permite)
+  python ejecutar.py --prueba     # solo produce, no publica ni mueve nada
+  python ejecutar.py --metricas   # actualiza registro/metricas.csv
+"""
+import csv, datetime as dt, glob, json, os, shutil, sys, traceback
+
+RAIZ = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, RAIZ)
+from motor import facebook, producir  # noqa: E402
+
+COLA = os.path.join(RAIZ, "guiones", "cola")
+PUB = os.path.join(RAIZ, "guiones", "publicados")
+FALLO = os.path.join(RAIZ, "guiones", "fallidos")
+REG = os.path.join(RAIZ, "registro", "publicaciones.csv")
+MET = os.path.join(RAIZ, "registro", "metricas.csv")
+SAL = os.path.join(RAIZ, "salida")
+CAMPOS = ["fecha_utc", "archivo", "id", "serie", "parte", "genero", "duracion_s", "video_id", "url", "estado"]
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def config():
+    return json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8"))
+
+
+def registros():
+    if not os.path.exists(REG):
+        return []
+    return list(csv.DictReader(open(REG, encoding="utf-8")))
+
+
+def anotar(fila):
+    nuevo = not os.path.exists(REG)
+    with open(REG, "a", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=CAMPOS)
+        if nuevo:
+            w.writeheader()
+        w.writerow({k: fila.get(k, "") for k in CAMPOS})
+
+
+def resumen(texto):
+    """Escribe en el resumen visible de la corrida de GitHub Actions."""
+    ruta = os.environ.get("GITHUB_STEP_SUMMARY")
+    log(texto)
+    if ruta:
+        open(ruta, "a", encoding="utf-8").write(texto + "\n")
+
+
+def corrida(prueba=False):
+    cfg = config()
+    if not cfg.get("activo", True):
+        resumen("⏸️ Sistema en pausa (config.json → activo: false). No se hizo nada.")
+        return 0
+    publicar = cfg.get("modo", "publicar") == "publicar" and not prueba
+    if publicar:
+        hace24 = dt.datetime.utcnow() - dt.timedelta(hours=24)
+        recientes = [r for r in registros() if r["estado"] == "publicado" and dt.datetime.fromisoformat(r["fecha_utc"]) > hace24]
+        if len(recientes) >= cfg.get("max_por_dia", 2):
+            resumen(f"Ya hay {len(recientes)} publicaciones en las últimas 24 h; tope {cfg.get('max_por_dia', 2)}. Se omite.")
+            return 0
+    cola = sorted(glob.glob(os.path.join(COLA, "*.json")))
+    if not cola:
+        resumen("⚠️ La cola de guiones está vacía. Falta que corra la escritura semanal.")
+        return 1
+    for ruta in cola[:2]:          # si el primero falla, intenta con el siguiente
+        nombre = os.path.basename(ruta)
+        try:
+            mp4, meta = producir.producir(ruta, SAL, avisar=log)
+            if not publicar:
+                resumen(f"🎬 Producido (sin publicar): {nombre} · {meta['duracion']} s")
+                return 0
+            vid, url, est = facebook.publicar_reel(mp4, meta["descripcion"], avisar=log)
+            g = json.load(open(ruta, encoding="utf-8"))
+            g["_publicacion"] = dict(video_id=vid, url=url, fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"),
+                                     voces=meta["voces"], fondo=meta["fondo"], tema=meta["tema"])
+            os.makedirs(PUB, exist_ok=True)
+            json.dump(g, open(os.path.join(PUB, nombre), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            os.remove(ruta)
+            anotar(dict(fecha_utc=g["_publicacion"]["fecha_utc"], archivo=nombre, id=meta["id"], serie=meta["serie"],
+                        parte=meta["parte"], genero=meta["genero"], duracion_s=meta["duracion"], video_id=vid, url=url,
+                        estado="publicado"))
+            resumen(f"✅ Publicado: **{meta['serie']}** parte {meta['parte']} · {meta['duracion']} s · {url or vid}")
+            return 0
+        except facebook.ErrorFacebook as e:
+            # problema de cuenta/token: no tiene caso quemar más guiones
+            resumen(f"❌ Facebook respondió con error y no se publicó {nombre}: {e}")
+            return 2
+        except Exception as e:
+            os.makedirs(FALLO, exist_ok=True)
+            shutil.move(ruta, os.path.join(FALLO, nombre))
+            open(os.path.join(FALLO, nombre + ".error.txt"), "w").write(traceback.format_exc())
+            anotar(dict(fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"), archivo=nombre, estado=f"fallo: {e}"[:120]))
+            resumen(f"⚠️ {nombre} falló al producirse ({e}); se movió a guiones/fallidos y se intenta el siguiente.")
+    return 1
+
+
+def actualizar_metricas():
+    filas = [r for r in registros() if r["estado"] == "publicado" and r["video_id"]]
+    if not filas:
+        log("Sin publicaciones todavía.")
+        return 0
+    datos, claves = [], set()
+    for r in filas[-120:]:
+        m = facebook.metricas(r["video_id"])
+        fila = {"fecha_utc": r["fecha_utc"], "id": r["id"], "serie": r["serie"], "parte": r["parte"], "genero": r["genero"],
+                "duracion_s": r["duracion_s"], "video_id": r["video_id"], **m}
+        claves.update(m)
+        datos.append(fila)
+    campos = ["fecha_utc", "id", "serie", "parte", "genero", "duracion_s", "video_id"] + sorted(claves)
+    with open(MET, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=campos)
+        w.writeheader()
+        w.writerows(datos)
+    resumen(f"📊 Métricas actualizadas de {len(datos)} reels.")
+    return 0
+
+
+if __name__ == "__main__":
+    if "--metricas" in sys.argv:
+        sys.exit(actualizar_metricas())
+    sys.exit(corrida(prueba="--prueba" in sys.argv))

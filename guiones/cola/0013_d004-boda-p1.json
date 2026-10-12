@@ -1,0 +1,88 @@
+{
+ "id": "d004-boda-p1",
+ "serie": "La boda de Sofi",
+ "parte": 1,
+ "genero": "drama",
+ "gancho": "Mi mejor amiga me escribió una hora antes de su boda 😳",
+ "gancho_voz": "Mi mejor amiga me escribió una hora antes de su boda.",
+ "hora": "17:42",
+ "contacto": {
+  "nombre": "Sofi 💍",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "No voy a llegar a la iglesia"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué? Sofi, faltan 60 minutos. ¿Dónde estás?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En la central de autobuses. Con el vestido puesto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿¿QUÉ PASÓ??"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vi el celular de Andrés mientras me peinaban"
+  },
+  {
+   "de": "ellos",
+   "texto": "\"Ya tengo todo listo para después de la boda. Ella no sospecha nada\""
+  },
+  {
+   "de": "yo",
+   "texto": "¿A quién se lo mandó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "A un número sin nombre. Y le contestaron con un corazón"
+  },
+  {
+   "de": "yo",
+   "texto": "No te subas a nada. Voy para allá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya compré boleto a Mazatlán. Sale en 40 minutos",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Te vi. No te vas sola"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrés me está marcando. 9 llamadas perdidas"
+  },
+  {
+   "de": "ellos",
+   "texto": "No le contestes"
+  },
+  {
+   "de": "yo",
+   "texto": "Me acaba de escribir: \"Dile que no vea el regalo antes de tiempo\""
+  }
+ ],
+ "final": {
+  "titulo": "¿Tú la detendrías? 👇",
+  "sub": "Parte 2 mañana · Síguenos"
+ },
+ "descripcion": "Una hora antes de su boda leyó un mensaje en el celular de él... ¿Tú la detendrías? 👇",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#boda",
+  "#amigas",
+  "#parte1"
+ ]
+}

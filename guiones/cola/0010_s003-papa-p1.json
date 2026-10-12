@@ -1,0 +1,88 @@
+{
+ "id": "s003-papa-p1",
+ "serie": "El número de mi papá",
+ "parte": 1,
+ "genero": "suspenso",
+ "gancho": "El número de mi papá me escribió. Murió hace dos años 🕯️",
+ "gancho_voz": "El número de mi papá me escribió. Murió hace dos años.",
+ "hora": "05:02",
+ "contacto": {
+  "nombre": "Papá 🕊️",
+  "voz": "m",
+  "estado": "últ. vez hace 2 años"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Gordita, no vayas mañana por la carretera"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es? Esto no es gracioso"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ve por la libre. Aunque tardes más"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi papá falleció. Este número lo dieron de baja"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé que te duele. A mí también me dolió irme sin despedirme"
+  },
+  {
+   "de": "yo",
+   "texto": "Nadie sabe que él me decía gordita. Nadie"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ni tu mamá. Era nuestro secreto desde que tenías 5"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leído 05:06"
+  },
+  {
+   "de": "yo",
+   "texto": "Si de verdad eres tú, dime qué te regalé la última Navidad"
+  },
+  {
+   "de": "ellos",
+   "texto": "Una taza que decía \"el mejor papá del rancho\". Se me rompió en marzo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué lo borraste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque no quería que supieras que la rompí 😅"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá... ¿qué va a pasar en la carretera?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No preguntes. Solo prométeme que vas a ir por la libre"
+  }
+ ],
+ "final": {
+  "titulo": "¿Le harías caso? 👇",
+  "sub": "Parte 2 mañana · Síguenos"
+ },
+ "descripcion": "Un número dado de baja, un apodo que nadie más conocía y una advertencia... ¿Le harías caso? 🕯️",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#papá",
+  "#parte1"
+ ]
+}

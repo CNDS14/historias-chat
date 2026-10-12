@@ -1,0 +1,92 @@
+{
+ "id": "d002-depa-p2",
+ "serie": "El depa",
+ "parte": 2,
+ "genero": "drama",
+ "gancho": "Toqué la puerta del depa y abrió la última persona que esperaba 😳",
+ "gancho_voz": "Toqué la puerta del departamento y abrió la última persona que esperaba.",
+ "hora": "19:58",
+ "contacto": {
+  "nombre": "Beto ❤️",
+  "voz": "m",
+  "estado": "escribiendo…"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿¿Mi HERMANA?? ¿Ella es la del depa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Déjame explicarte, por favor no te vayas"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya me estoy yendo. Que te explique ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mírala bien. Trae tu vestido de novia en las manos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo está arreglando. Se lo llevamos a la costurera desde hace un mes"
+  },
+  {
+   "de": "ellos",
+   "texto": "El sábado cumplimos 10 años. Rentamos el depa para esconder todo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Están tu mamá, tus primos y el mariachi escondidos en el cuarto 🙈"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y lo de las chelas? ¿Y lo de Toño?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El mensaje era para tu hermana. Toño fue lo primero que se me ocurrió"
+  },
+  {
+   "de": "yo",
+   "texto": "Casi me muero, Beto. Te juro que pensé lo peor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé. Perdón. Debí apagar la ubicación jaja",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Ni se te ocurra. Esa ubicación me trajo hasta aquí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Entonces entra. Ya escucharon que llegaste"
+  },
+  {
+   "de": "sistema",
+   "texto": "Beto envió un audio · 0:12"
+  }
+ ],
+ "final": {
+  "titulo": "¿Habrías desconfiado también? 👇",
+  "sub": "Fin · Síguenos para más historias"
+ },
+ "descripcion": "Ella pensó lo peor... y detrás de esa puerta estaba otra cosa. ¿Tú habrías desconfiado? 👇",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#pareja",
+  "#sorpresa",
+  "#final"
+ ]
+}

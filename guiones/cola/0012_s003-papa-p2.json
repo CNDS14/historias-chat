@@ -1,0 +1,92 @@
+{
+ "id": "s003-papa-p2",
+ "serie": "El número de mi papá",
+ "parte": 2,
+ "genero": "suspenso",
+ "gancho": "Hice caso al mensaje de mi papá. Esto pasó en la carretera 😶",
+ "gancho_voz": "Hice caso al mensaje de mi papá. Esto pasó en la carretera.",
+ "hora": "11:15",
+ "contacto": {
+  "nombre": "Papá 🕊️",
+  "voz": "m",
+  "estado": "últ. vez hoy a las 05:20"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Me fui por la libre. Tardé dos horas más"
+  },
+  {
+   "de": "yo",
+   "texto": "En el radio dicen que cerraron la autopista por un deslave. A la hora que yo iba a pasar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Sigues ahí?"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leído 11:20"
+  },
+  {
+   "de": "ellos",
+   "texto": "Buenas tardes. Disculpe, ¿quién habla?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me llamo Arturo. La compañía me dio este número hace un mes"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Usted me escribió en la madrugada?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo no le escribí nada. Pero le voy a decir algo raro"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llevo un mes despertando a las 5 de la mañana con el celular en la mano"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y soñando con una muchacha que maneja un carro rojo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Mi carro es rojo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Anoche en el sueño un señor me dijo: \"ya está a salvo, ya me puedo ir\""
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo era el señor?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Traía una taza rota en la mano"
+  }
+ ],
+ "final": {
+  "titulo": "¿Crees en las señales? 👇",
+  "sub": "Fin · Síguenos para más historias"
+ },
+ "descripcion": "Ella hizo caso. Y el dueño nuevo del número tenía algo que contarle... ¿Crees en las señales? 🕊️",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#señales",
+  "#final"
+ ]
+}

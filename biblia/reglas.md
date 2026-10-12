@@ -1,0 +1,78 @@
+# Biblia de Historias de Chat
+
+Reglas para quien escribe los guiones (la tarea semanal de Claude). Todo guion entra a `guiones/cola/`
+y tiene que pasar `python herramientas/validar.py` antes de hacer commit.
+
+## Qué hacemos
+Historias contadas como conversación de chat, en español de México, para reels de Facebook de 45 a 80 s.
+Dos géneros, alternados en la cola: **drama** (pareja, familia, amistades, herencias, secretos)
+y **suspenso** (números desconocidos, casas, mensajes imposibles, alguien que sabe demasiado).
+Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook en el celular.
+
+## Estructura de una serie
+- Cada serie tiene 2 o 3 partes. La parte 1 termina en un giro; la última cierra la historia con una revelación.
+- La cola alterna: parte 1 de la serie A, parte 1 de la serie B, parte 2 de A, parte 2 de B… Así cada
+  "Parte 2" sale unas 24 h después de su parte 1 (se publican 2 al día).
+- Nunca dejes una serie sin final en la cola: si escribes la parte 1, escribe también las demás.
+
+## El guion (formato JSON)
+```json
+{
+  "id": "d014-boda-p1",                 // d=drama, s=suspenso, número de serie, slug, parte
+  "serie": "La boda de mi mejor amiga",
+  "parte": 1,
+  "genero": "drama",
+  "gancho": "Mi mejor amiga me escribió una hora antes de su boda 😳",   // máx 70 caracteres
+  "gancho_voz": "Mi mejor amiga me escribió una hora antes de su boda.", // sin emojis, como se dice
+  "hora": "17:42",                      // hora del celular, coherente con la historia
+  "contacto": {"nombre": "Sofi 💍", "voz": "f", "estado": "en línea"},
+  "yo": {"voz": "f"},
+  "mensajes": [
+    {"de": "ellos", "texto": "..."},
+    {"de": "yo", "texto": "..."},
+    {"de": "ellos", "texto": "...", "eliminar": true},  // aparece y luego "Se eliminó este mensaje"
+    {"de": "sistema", "texto": "Sofi envió una foto"}   // aviso gris centrado (no se lee en voz)
+  ],
+  "final": {"titulo": "¿Tú qué harías? 👇", "sub": "Parte 2 mañana · Síguenos"},
+  "descripcion": "Texto del post: 1–2 frases que repiten la intriga y piden comentar.",
+  "hashtags": ["#historias", "#drama", "#chat", "#parte1"],
+  "visual": {"tema": "rosa", "fondo": "carrera", "paleta": "atardecer"}   // opcional
+}
+```
+- Nombre de archivo: `NNNN_<id>.json`, con NNNN consecutivo a partir del número más alto que exista en
+  `guiones/cola` y `guiones/publicados`. El orden de la cola es el orden alfabético.
+- 12 a 18 mensajes. Cada mensaje cabe en 1 o 2 líneas de celular (idealmente menos de 70 caracteres; máximo 140).
+- `voz`: "m" o "f". El contacto y "yo" pueden ser del mismo género; el sistema usa voces distintas.
+- `visual` es opcional. Temas: noche, claro, rosa, verde. Fondos: carrera, salto. Paletas: atardecer, neon, dia, nieve.
+  Si lo omites se elige solo, distinto en cada video.
+
+## Cómo escribir para que retenga
+1. **El primer mensaje ya trae conflicto.** Nada de "hola, ¿cómo estás?". Ejemplo: "No abras la puerta del sótano".
+2. **El gancho de arriba promete algo concreto** (quién, cuándo, qué) y se entiende sin audio.
+3. **Un giro cada 4–5 mensajes**: un dato nuevo, una contradicción, un mensaje eliminado, una foto.
+4. **Mensajes cortos, como se escribe de verdad.** Mayúsculas para gritar, puntos suspensivos, algún emoji, sin faltas
+   que estorben a la voz (la voz lee todo; evita abreviaturas raras).
+5. **"eliminar": true** como máximo una vez por video y en un momento clave.
+6. **Termina en la pregunta que el espectador quiere contestar** en comentarios.
+7. Detalles locales de México que den verdad: el licenciado, la tía, la quinceañera, el rancho, Monterrey, la feria,
+   el puesto de tacos. Sin estereotipos que se burlen de un grupo.
+
+## Lo que nunca va (políticas de Meta y anunciantes)
+- Personas reales, famosos, políticos, marcas o nombres de apps reales (el validador revisa algunas).
+- Menores en cualquier situación romántica o sexual; contenido sexual explícito.
+- Violencia gráfica, armas descritas, suicidio o autolesión, drogas.
+- Discurso de odio, burlas por origen, religión, cuerpo o discapacidad.
+- Desinformación presentada como real (nada de "esto le pasó a una mujer en Durango ayer"). Son historias de ficción.
+- Cebos engañosos: el gancho tiene que cumplirse en el video.
+
+## Originalidad (para no perder la monetización)
+- Cada serie es una premisa nueva. Revisa los títulos en `guiones/publicados/` y `guiones/cola/` antes de escribir.
+- No reescribas historias de Reddit, películas o de otros creadores. Inventa.
+- Varía: quién escribe primero, la hora, el tipo de giro, el estado del contacto, el número de partes.
+
+## Aprender de las métricas
+`registro/metricas.csv` trae las métricas de cada reel publicado (reproducciones, alcance, tiempo de visualización,
+interacciones). Cada semana:
+- Compara drama contra suspenso y parte 1 contra partes siguientes.
+- Repite el tipo de premisa y de gancho de los 3 mejores; deja de usar el de los 3 peores.
+- Anota en `biblia/aprendizajes.md` qué cambiaste y por qué (una línea por semana).

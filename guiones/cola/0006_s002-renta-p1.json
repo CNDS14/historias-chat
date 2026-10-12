@@ -1,0 +1,92 @@
+{
+ "id": "s002-renta-p1",
+ "serie": "El departamento rentado",
+ "parte": 1,
+ "genero": "suspenso",
+ "gancho": "Rentamos un depa por 3 días y alguien más vivía ahí 👀",
+ "gancho_voz": "Rentamos un departamento por tres días y alguien más vivía ahí.",
+ "hora": "23:08",
+ "contacto": {
+  "nombre": "Anfitrión Mario",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Hola Mario, ¿alguien más tiene llave del departamento?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Buenas noches. No, solo usted y yo. ¿Pasó algo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Regresamos de cenar y había café caliente en la mesa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Qué raro. La señora de la limpieza va hasta el viernes"
+  },
+  {
+   "de": "yo",
+   "texto": "Y las sillas estaban acomodadas viendo a la pared"
+  },
+  {
+   "de": "ellos",
+   "texto": "Voy a revisar la cámara de la entrada, deme un minuto"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leído 23:11"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nadie ha entrado desde que ustedes salieron a las 8"
+  },
+  {
+   "de": "yo",
+   "texto": "Entonces ya estaba adentro"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso no es posible, el depa estuvo vacío dos semanas"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario, en el clóset hay una maleta"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene una etiqueta con mi nombre. Mi nombre completo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Salgan del departamento ahora. No toquen nada",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué borraste eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque el último huésped también me escribió eso de la maleta"
+  }
+ ],
+ "final": {
+  "titulo": "¿Te quedarías esa noche? 👇",
+  "sub": "Parte 2 mañana · Síguenos"
+ },
+ "descripcion": "Café caliente, sillas viendo a la pared y una maleta con su nombre... ¿Te quedarías esa noche? 👀",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#terror",
+  "#parte1"
+ ]
+}

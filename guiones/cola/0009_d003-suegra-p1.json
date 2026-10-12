@@ -1,0 +1,88 @@
+{
+ "id": "d003-suegra-p1",
+ "serie": "El dinero de la suegra",
+ "parte": 1,
+ "genero": "drama",
+ "gancho": "Mi suegra me escribió a mí por error 😬",
+ "gancho_voz": "Mi suegra me escribió a mí por error.",
+ "hora": "08:47",
+ "contacto": {
+  "nombre": "Suegra Lupita",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Mijo, ¿ya le dijiste a tu esposa lo del dinero? Hoy vence"
+  },
+  {
+   "de": "yo",
+   "texto": "Buenos días, Doña Lupita. Soy yo, no su hijo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ay, mija. Me equivoqué de nombre, perdóname"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dinero vence hoy?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nada, cosas de su hermano. Olvídalo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Lupita, ¿qué dinero?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me corresponde a mí decírtelo"
+  },
+  {
+   "de": "yo",
+   "texto": "Revisé la cuenta. Faltan 85 mil pesos. Es el ahorro del enganche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él te lo iba a decir este fin de semana, te lo juro"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Se lo prestó a Memo? ¿Otra vez?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Memo dijo que se lo devolvía en un mes. Ya van seis"
+  },
+  {
+   "de": "yo",
+   "texto": "Seis meses mintiéndome en la cara"
+  },
+  {
+   "de": "ellos",
+   "texto": "No le digas que te dije. Por favor"
+  },
+  {
+   "de": "yo",
+   "texto": "Tarde. Ya le mandé captura de todo"
+  }
+ ],
+ "final": {
+  "titulo": "¿Qué harías tú? 👇",
+  "sub": "Parte 2 mañana · Síguenos"
+ },
+ "descripcion": "Un mensaje equivocado de la suegra y 85 mil pesos que ya no estaban... ¿Qué harías tú? 👇",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#suegra",
+  "#pareja",
+  "#parte1"
+ ]
+}

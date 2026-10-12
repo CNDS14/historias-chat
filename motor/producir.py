@@ -1,0 +1,166 @@
+"""Guion (JSON) -> video 9:16 listo para reel, portada y texto de publicación.
+
+python -m motor.producir guiones/cola/xxx.json salida/
+"""
+import hashlib, json, os, random, subprocess, sys, time
+from PIL import Image
+from . import audio, chat, fondo, voz
+
+FPS = 30
+MAX_DUR = 88.0           # la API de reels acepta hasta 90 s
+VOCES = {
+    "m": ["es_MX-claude-high", "es_MX-ald-medium", "es_ES-davefx-medium"],
+    "f": ["es_AR-daniela-high", "es_ES-sharvard-medium:1"],
+}
+
+
+def _semilla(gid):
+    return int(hashlib.md5(gid.encode()).hexdigest()[:8], 16)
+
+
+def _elegir_voces(g, r):
+    gy = g.get("yo", {}).get("voz", "f")
+    gc = g.get("contacto", {}).get("voz", "m")
+    vy = r.choice(VOCES[gy])
+    opciones = [v for v in VOCES[gc] if v != vy] or VOCES[gc]
+    return vy, r.choice(opciones)
+
+
+def _horas(inicio, n, r):
+    h, m = map(int, inicio.split(":"))
+    out = []
+    for i in range(n):
+        out.append(f"{h:02d}:{m:02d}")
+        if r.random() < 0.35:
+            m += r.choice([1, 1, 2, 3])
+            h, m = (h + m // 60) % 24, m % 60
+    return out
+
+
+def construir(g, velocidad=1.12):
+    """Arma la línea de tiempo y el audio. Devuelve (items, eventos, mezcla, duración)."""
+    r = random.Random(_semilla(g["id"]))
+    vy, vc = _elegir_voces(g, r)
+    vis = g.get("visual", {})
+    tema = vis.get("tema") or r.choice(["noche", "rosa"] if g.get("genero") == "drama" else ["noche", "verde", "claro"])
+    tel = chat.Telefono(tema, g["contacto"]["nombre"], g.get("hora", "23:4" + str(r.randint(0, 9))), g["gancho"], g.get("parte"))
+    msgs = g["mensajes"]
+    horas = _horas(g.get("hora", "21:15"), len(msgs), r)
+    pistas = []                     # (t, señal, vol)
+    items, typing_iv, entradas, finales = [], [], [], []
+    t = 0.25
+    # gancho narrado
+    a = voz.sintetizar(g.get("gancho_voz", g["gancho"]), vy, velocidad)
+    pistas.append((t, a, 1.0))
+    t += len(a) / voz.SR + 0.35
+    for i, m in enumerate(msgs):
+        de = m["de"]
+        if de == "sistema":
+            items.append(dict(t_in=t, tipo="sis", mio=False, img=(lambda tt, s=m["texto"]: tel.sistema(s))))
+            pistas.append((t, audio.sfx_recibir() * 0.4, 1.0))
+            t += 1.1
+            continue
+        mio = de == "yo"
+        if mio:
+            ti = min(1.0, max(0.4, 0.028 * len(m["texto"])))
+            entradas.append((t, t + ti, m["texto"]))
+            pistas.append((t, audio.sfx_teclas(ti, i), 1.0))
+            t += ti
+            h0 = 0
+        else:
+            tt = r.uniform(0.75, 1.25) if i else 0.9
+            typ = dict(t_in=t, t_out=t + tt, tipo="typing", mio=False, img=(lambda x: tel.escribiendo()))
+            items.append(typ)
+            typing_iv.append((t, t + tt))
+            t += tt
+            h0 = tel.escribiendo().height
+        a = voz.sintetizar(m["texto"], vy if mio else vc, velocidad)
+        dur_voz = len(a) / voz.SR
+        t_del = t + dur_voz + 0.6 if m.get("eliminar") else None
+        items.append(dict(t_in=t, tipo="msg", mio=mio, h0=h0,
+                          img=(lambda tt, i=i, m=m, mio=mio, td=t_del:
+                               tel.burbuja(i, m["texto"], mio, horas[i], eliminado=(td is not None and tt >= td)))))
+        pistas.append((t, audio.sfx_enviar() if mio else audio.sfx_recibir(), 0.9))
+        pistas.append((t + 0.12, a, 1.0))
+        t += 0.12 + dur_voz + (0.95 if m.get("eliminar") else 0.28)
+        if m.get("pausa"):
+            t += float(m["pausa"])
+    fin = g.get("final", {})
+    t_final = t + 0.3
+    dur = t_final + 3.0
+    estado_base = g["contacto"].get("estado", "en línea")
+    return dict(tel=tel, items=items, typing=typing_iv, entradas=entradas, pistas=pistas, dur=dur,
+                t_final=t_final, final=(fin.get("titulo", "¿Qué harías tú? 👇"), fin.get("sub", "Síguenos para la parte 2")),
+                estado=estado_base, voces=(vy, vc), tema=tema, r=r)
+
+
+def producir(ruta_guion, salida, avisar=print):
+    g = json.load(open(ruta_guion, encoding="utf-8"))
+    os.makedirs(salida, exist_ok=True)
+    vel = 1.12
+    for _ in range(4):
+        L = construir(g, vel)
+        if L["dur"] <= MAX_DUR:
+            break
+        vel *= min(1.25, L["dur"] / MAX_DUR + 0.02)
+    if L["dur"] > MAX_DUR:
+        raise ValueError(f"Guion demasiado largo: {L['dur']:.1f}s aun acelerando la voz")
+    r = L["r"]
+    vis = g.get("visual", {})
+    estilo = vis.get("fondo") or r.choice(list(fondo.ESTILOS))
+    paleta = vis.get("paleta") or r.choice(list(fondo.PALETAS))
+    bg = fondo.crear(estilo, _semilla(g["id"]), paleta)
+    base = g["id"]
+    wav = os.path.join(salida, base + ".wav")
+    mp4 = os.path.join(salida, base + ".mp4")
+    # audio
+    mz = audio.Mezcla(L["dur"])
+    amb = "suspenso" if g.get("genero") == "suspenso" else "drama"
+    mz.poner(audio.base_musical(L["dur"], amb, _semilla(g["id"])), 0, 0.075)
+    for (t, s, v) in L["pistas"]:
+        mz.poner(s, t, v)
+    mz.poner(audio.sfx_recibir(), L["t_final"], 0.6)
+    mz.guardar(wav, L["dur"])
+    # video
+    n = int(L["dur"] * FPS)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS),
+           "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", mp4]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    t0 = time.time()
+    portada = None
+    for i in range(n):
+        t = i / FPS
+        estado = L["estado"]
+        if any(a <= t < b for a, b in L["typing"]):
+            estado = "escribiendo…"
+        entrada = ""
+        for (a, b, txt) in L["entradas"]:
+            if a <= t < b:
+                entrada = txt[: max(1, int(len(txt) * (t - a) / (b - a)))]
+        final = None
+        if t >= L["t_final"]:
+            final = (min(1, (t - L["t_final"]) / 0.4),) + L["final"]
+        capa = L["tel"].render(t, L["items"], estado, entrada, final)
+        cuadro = bg.frame(t).resize((1080, 1920), Image.BILINEAR)
+        cuadro.paste(capa, (0, 0), capa)
+        p.stdin.write(cuadro.tobytes())
+        if portada is None and t >= min(L["dur"] * 0.45, 25):
+            portada = cuadro.copy()
+    p.stdin.close()
+    if p.wait() != 0:
+        raise RuntimeError("ffmpeg falló")
+    os.remove(wav)
+    portada.convert("RGB").save(os.path.join(salida, base + ".jpg"), quality=88)
+    tags = " ".join(g.get("hashtags", []))
+    desc = (g.get("descripcion", g["gancho"]) + ("\n\n" + tags if tags else "")).strip()
+    meta = dict(id=g["id"], serie=g.get("serie"), parte=g.get("parte"), genero=g.get("genero"), duracion=round(L["dur"], 1),
+                descripcion=desc, voces=L["voces"], tema=L["tema"], fondo=f"{estilo}/{paleta}",
+                render_s=round(time.time() - t0, 1))
+    json.dump(meta, open(os.path.join(salida, base + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    avisar(f"OK {mp4} · {L['dur']:.1f}s · render {meta['render_s']}s · {estilo}/{paleta}/{L['tema']}")
+    return mp4, meta
+
+
+if __name__ == "__main__":
+    producir(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "salida")

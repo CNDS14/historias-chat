@@ -1,0 +1,92 @@
+{
+ "id": "d004-boda-p2",
+ "serie": "La boda de Sofi",
+ "parte": 2,
+ "genero": "drama",
+ "gancho": "Abrimos el regalo que el novio escondía antes de la boda 🎁",
+ "gancho_voz": "Abrimos el regalo que el novio escondía antes de la boda.",
+ "hora": "18:20",
+ "contacto": {
+  "nombre": "Sofi 💍",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya hablé con Andrés. El número sin nombre era de tu papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Mi papá? Si no le habla desde que nos comprometimos"
+  },
+  {
+   "de": "yo",
+   "texto": "Eso creías. Llevan meses planeando algo juntos"
+  },
+  {
+   "de": "sistema",
+   "texto": "Te reenviaron una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Son las escrituras de la casa de tu abuela. A tu nombre"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrés la recompró con sus ahorros. Tu papá le ayudó a convencer a los dueños"
+  },
+  {
+   "de": "ellos",
+   "texto": "La casa donde crecí... la vendieron cuando murió mi abuela"
+  },
+  {
+   "de": "yo",
+   "texto": "Y el corazón era tu papá. Así contesta todo 😂"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me siento la peor persona del mundo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pero ahorita que leí su mensaje sentí alivio, no ganas de volver",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Sofi, lo leí. ¿Qué quieres decir con eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que llevo un mes buscando una razón para no casarme"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y la casa no cambia eso"
+  },
+  {
+   "de": "yo",
+   "texto": "Faltan 20 minutos. ¿Qué le digo a Andrés?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dile que voy a la iglesia. A decírselo de frente"
+  }
+ ],
+ "final": {
+  "titulo": "¿Hizo bien Sofi? 👇",
+  "sub": "Fin · Síguenos para más historias"
+ },
+ "descripcion": "El regalo era perfecto... pero ella descubrió otra cosa en esa central. ¿Hizo bien? 👇",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#boda",
+  "#decisiones",
+  "#final"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "d001-herencia-p2",
+ "serie": "La herencia de la abuela",
+ "parte": 2,
+ "genero": "drama",
+ "gancho": "La carta de la abuela tenía un nombre que nadie conocía 😶",
+ "gancho_voz": "La carta de la abuela tenía un nombre que nadie conocía.",
+ "hora": "22:03",
+ "contacto": {
+  "nombre": "Vane 👑",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Ya la leíste completa?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice: la casa es para mi nieto, para que la comparta con Daniel"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es Daniel, Vane?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo tampoco sabía. Le pregunté a la tía Licha"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá tuvo un hijo a los 17. La abuela lo crió en Torreón hasta que se lo llevaron"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Tenemos un hermano? ¿Y mamá nunca dijo nada?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nunca. La abuela le mandaba cartas cada cumpleaños. Están en el cuarto de arriba"
+  },
+  {
+   "de": "yo",
+   "texto": "Por eso lo tenía cerrado..."
+  },
+  {
+   "de": "ellos",
+   "texto": "Perdóname por lo del abogado. Estaba enojada con la abuela, no contigo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Lo vi antes de que lo borraras. Ya no importa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay algo más. Lo encontré. Se llama Daniel Ortega y vive en Gómez Palacio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le escribí. Contestó en 5 minutos"
+  },
+  {
+   "de": "sistema",
+   "texto": "Vane reenvió un mensaje"
+  },
+  {
+   "de": "ellos",
+   "texto": "\"Toda mi vida guardé una llave que me dio una señora. Nunca supe de qué puerta era\""
+  },
+  {
+   "de": "yo",
+   "texto": "Dile que venga el domingo. Que esa puerta la abrimos los tres"
+  }
+ ],
+ "final": {
+  "titulo": "¿Le darías parte de la casa? 👇",
+  "sub": "Fin · Síguenos para otra historia"
+ },
+ "descripcion": "Ella cerró ese cuarto durante 40 años. Adentro estaba la verdad de toda la familia. ¿Tú le darías parte de la casa? 👇",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#herencia",
+  "#final"
+ ]
+}

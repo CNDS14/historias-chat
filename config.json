@@ -1,0 +1,6 @@
+{
+  "activo": true,
+  "modo": "publicar",
+  "max_por_dia": 2,
+  "cola_minima": 16
+}

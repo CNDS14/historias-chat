@@ -1,0 +1,88 @@
+{
+ "id": "d003-suegra-p2",
+ "serie": "El dinero de la suegra",
+ "parte": 2,
+ "genero": "drama",
+ "gancho": "Mi cuñado me escribió después de que descubrí lo del dinero 😤",
+ "gancho_voz": "Mi cuñado me escribió después de que descubrí lo del dinero.",
+ "hora": "21:40",
+ "contacto": {
+  "nombre": "Memo (cuñado)",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Cuñada, ya sé que estás enojada. Tienes razón"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Ahora sí te acordaste de los 85 mil?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nunca se me olvidaron. Le pedí a mi hermano que no te dijera"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué? Era el dinero de nuestra casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque me daba vergüenza. Me quedé sin trabajo y casi pierdo el taller"
+  },
+  {
+   "de": "yo",
+   "texto": "Me lo hubieras dicho a mí también. Somos familia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé. Ya estoy afuera de su casa. Abre, por favor"
+  },
+  {
+   "de": "sistema",
+   "texto": "Memo envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Eso es un sobre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Son 85 mil. Y 10 más por los meses que tardé"
+  },
+  {
+   "de": "yo",
+   "texto": "No queremos intereses, Memo"
+  },
+  {
+   "de": "ellos",
+   "texto": "No son intereses. Es para el cuarto del bebé que mi hermano me contó",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿¿Te contó del bebé?? ¡Íbamos a decirlo el domingo! 😭"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ups. Ahora sí estoy en problemas con los dos"
+  }
+ ],
+ "final": {
+  "titulo": "¿Lo perdonarías? 👇",
+  "sub": "Fin · Síguenos para más historias"
+ },
+ "descripcion": "Le mintieron seis meses... pero el cuñado llegó con algo más que el dinero. ¿Lo perdonarías? 👇",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#cuñado",
+  "#final"
+ ]
+}

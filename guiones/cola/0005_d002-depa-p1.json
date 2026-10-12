@@ -1,0 +1,92 @@
+{
+ "id": "d002-depa-p1",
+ "serie": "El depa",
+ "parte": 1,
+ "genero": "drama",
+ "gancho": "Mi esposo me mandó un mensaje que no era para mí 💔",
+ "gancho_voz": "Mi esposo me mandó un mensaje que no era para mí.",
+ "hora": "19:26",
+ "contacto": {
+  "nombre": "Beto ❤️",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya salí del trabajo, llego en 20 al depa. Ponle hielo a las chelas 😏"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuál depa, Beto? Vivimos en una casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Jaja perdón, era para el grupo de la oficina",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Lo borraste muy rápido"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque me equivoqué de chat, nada más"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo tu oficina tiene depa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es de Toño. Vamos a ver el partido"
+  },
+  {
+   "de": "yo",
+   "texto": "Toño está en Mazatlán. Subió fotos hoy en la mañana"
+  },
+  {
+   "de": "ellos",
+   "texto": "Amor, no empieces. Ahorita te marco"
+  },
+  {
+   "de": "sistema",
+   "texto": "Ubicación en tiempo real: Beto"
+  },
+  {
+   "de": "yo",
+   "texto": "Se te olvidó que compartimos ubicación"
+  },
+  {
+   "de": "yo",
+   "texto": "Calle Pino Suárez 410. Ese no es tu trabajo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por favor no vengas. Te explico todo en la casa"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya voy en el carro"
+  },
+  {
+   "de": "yo",
+   "texto": "Estoy afuera. ¿Me abres tú o le toco a ella?"
+  }
+ ],
+ "final": {
+  "titulo": "¿Tú habrías ido? 👇",
+  "sub": "Parte 2 mañana · Síguenos"
+ },
+ "descripcion": "Un mensaje equivocado, un depa que no existía y una ubicación que él olvidó apagar... ¿Tú habrías ido? 👇",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#pareja",
+  "#chat",
+  "#parte1"
+ ]
+}

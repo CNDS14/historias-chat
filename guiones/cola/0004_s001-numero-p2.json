@@ -1,0 +1,92 @@
+{
+ "id": "s001-numero-p2",
+ "serie": "El número que sabía todo",
+ "parte": 2,
+ "genero": "suspenso",
+ "gancho": "Salí por la ventana y el número me volvió a escribir 😰",
+ "gancho_voz": "Salí por la ventana y el número me volvió a escribir.",
+ "hora": "03:21",
+ "contacto": {
+  "nombre": "+52 618 ••• ••07",
+  "voz": "m",
+  "estado": "últ. vez hace 1 min"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya estoy afuera. En la casa de Don Ramón. Ya vienen las patrullas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Bien. No regreses hasta que amanezca"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué me ayudas? ¿Quién eres?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Alguien que conoce esa casa mejor que tú"
+  },
+  {
+   "de": "yo",
+   "texto": "Los policías dicen que la puerta de atrás está abierta. Desde adentro"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya lo sé"
+  },
+  {
+   "de": "yo",
+   "texto": "No hay nadie. Revisaron todo. Ni huellas en el patio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Revisa otra vez la nota del refri. Mírala con calma"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leído 03:40"
+  },
+  {
+   "de": "yo",
+   "texto": "Es mi letra. Esa nota la escribí yo... pero no me acuerdo",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Tampoco te acuerdas de hace un año, cuando perdiste tu celular"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo sabes eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Busca tu número viejo. Termina en 07"
+  },
+  {
+   "de": "yo",
+   "texto": "Este número... era el mío 😨"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ahora es mío. Y tú me sigues escribiendo notas en la noche"
+  }
+ ],
+ "final": {
+  "titulo": "¿Quién tiene tu celular viejo? 👇",
+  "sub": "Fin · Síguenos para más historias"
+ },
+ "descripcion": "La nota era de su letra. El número era el suyo. Nadie entró a la casa... ¿o sí? 😰",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#misterio",
+  "#final"
+ ]
+}

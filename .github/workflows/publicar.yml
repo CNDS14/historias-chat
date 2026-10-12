@@ -1,0 +1,68 @@
+name: Publicar historia
+
+on:
+  schedule:
+    # Horas en UTC. 19:05 UTC = 13:05 en Durango/CDMX; 02:05 UTC = 20:05 del día anterior.
+    - cron: "5 19 * * *"
+    - cron: "5 2 * * *"
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Solo producir, sin publicar"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Voces en caché
+        uses: actions/cache@v4
+        with:
+          path: voces
+          key: voces-piper-v1
+
+      - name: Producir y publicar
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python ejecutar.py ${{ inputs.prueba && '--prueba' || '' }}
+
+      - name: Guardar el video de esta corrida
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: salida/*.mp4
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Guardar el registro en el repositorio
+        if: always()
+        run: |
+          git config user.name "historias-bot"
+          git config user.email "historias-bot@users.noreply.github.com"
+          git add guiones registro
+          git diff --cached --quiet || git commit -m "Corrida ${{ github.run_number }}: registro de publicación"
+          git pull --rebase -q && git push

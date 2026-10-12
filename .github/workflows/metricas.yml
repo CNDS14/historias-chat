@@ -1,0 +1,32 @@
+name: Métricas
+
+on:
+  schedule:
+    - cron: "30 13 * * *"   # 07:30 en Durango/CDMX
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Leer métricas de Facebook
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python ejecutar.py --metricas
+      - name: Guardar
+        run: |
+          git config user.name "historias-bot"
+          git config user.email "historias-bot@users.noreply.github.com"
+          git add registro
+          git diff --cached --quiet || git commit -m "Métricas del día"
+          git pull --rebase -q && git push
