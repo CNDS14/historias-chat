@@ -2,10 +2,9 @@
  "id": "s002-renta-p1",
  "serie": "El departamento rentado",
  "parte": 1,
- "de_partes": 2,
+ "de_partes": 3,
  "genero": "suspenso",
- "gancho": "Rentamos un depa por 3 días y alguien más vivía ahí 👀",
- "gancho_voz": "Rentamos un departamento por tres días y alguien más vivía ahí.",
+ "gancho": "Rentamos un depa 3 días y alguien más vivía ahí 👀",
  "hora": "23:08",
  "contacto": {
   "nombre": "Anfitrión Mario",
@@ -18,11 +17,19 @@
  "mensajes": [
   {
    "de": "yo",
-   "texto": "Hola Mario, ¿alguien más tiene llave del departamento?"
+   "texto": "Hola Mario, perdón la hora"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Alguien más tiene llave del depa?"
   },
   {
    "de": "ellos",
-   "texto": "Buenas noches. No, solo usted y yo. ¿Pasó algo?"
+   "texto": "Buenas noches. No, solo usted y yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Pasó algo?"
   },
   {
    "de": "yo",
@@ -34,11 +41,11 @@
   },
   {
    "de": "yo",
-   "texto": "Y las sillas estaban acomodadas viendo a la pared"
+   "texto": "Y las sillas estaban volteadas viendo a la pared"
   },
   {
    "de": "ellos",
-   "texto": "Voy a revisar la cámara de la entrada, deme un minuto"
+   "texto": "Deme un minuto. Reviso la cámara de la entrada"
   },
   {
    "de": "sistema",
@@ -54,19 +61,23 @@
   },
   {
    "de": "ellos",
-   "texto": "Eso no es posible, el depa estuvo vacío dos semanas"
+   "texto": "No creo. El depa estuvo vacío dos semanas"
   },
   {
    "de": "yo",
-   "texto": "Mario, en el clóset hay una maleta"
+   "texto": "Mario"
   },
   {
    "de": "yo",
-   "texto": "Tiene una etiqueta con mi nombre. Mi nombre completo"
+   "texto": "En el clóset hay una maleta"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene una etiqueta con mi nombre. Completo"
   },
   {
    "de": "ellos",
-   "texto": "Salgan del departamento ahora. No toquen nada",
+   "texto": "Salgan del departamento ya. No toquen nada",
    "eliminar": true
   },
   {
@@ -75,18 +86,19 @@
   },
   {
    "de": "ellos",
-   "texto": "Porque el último huésped también me escribió eso de la maleta"
+   "texto": "Porque el último huésped también me escribió lo de la maleta"
   }
  ],
  "final": {
   "pregunta": "¿Por qué la maleta tiene su nombre?",
   "siguiente": "Mañana: lo que grabó la cámara"
  },
- "descripcion": "Café caliente, sillas viendo a la pared y una maleta con su nombre... ¿Te quedarías esa noche? 👀",
+ "descripcion": "Café caliente, sillas viendo a la pared y una maleta con su nombre… ¿Te quedarías esa noche? 👀",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#misterio",
-  "#terror"
+  "#terror",
+  "#chat"
  ]
 }

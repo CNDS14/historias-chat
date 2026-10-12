@@ -5,7 +5,6 @@
  "de_partes": 2,
  "genero": "suspenso",
  "gancho": "Se abrieron las puertas del piso 13. Esto vi 😶",
- "gancho_voz": "Se abrieron las puertas del piso trece. Esto vi.",
  "hora": "22:58",
  "contacto": {
   "nombre": "Don Chuy (vigilancia)",
@@ -18,7 +17,11 @@
  "mensajes": [
   {
    "de": "yo",
-   "texto": "Es un pasillo oscuro. Huele a papel viejo"
+   "texto": "Es un pasillo oscuro"
+  },
+  {
+   "de": "yo",
+   "texto": "Huele a papel viejo"
   },
   {
    "de": "ellos",
@@ -26,11 +29,19 @@
   },
   {
    "de": "yo",
-   "texto": "No responde. Hay un escritorio con una lámpara prendida"
+   "texto": "No responde"
   },
   {
    "de": "yo",
-   "texto": "Hay un gafete. Dice \"Jesús Ramírez, vigilancia, 1998\""
+   "texto": "Hay un escritorio con una lámpara prendida"
+  },
+  {
+   "de": "yo",
+   "texto": "Y un gafete"
+  },
+  {
+   "de": "yo",
+   "texto": "\"Jesús Ramírez, vigilancia, 1998\""
   },
   {
    "de": "ellos",
@@ -38,7 +49,11 @@
   },
   {
    "de": "yo",
-   "texto": "Ya se cerró. Va bajando. 12... 11..."
+   "texto": "Ya se cerró. Va bajando"
+  },
+  {
+   "de": "yo",
+   "texto": "12… 11…"
   },
   {
    "de": "sistema",
@@ -46,11 +61,11 @@
   },
   {
    "de": "yo",
-   "texto": "Ya llegué. Estoy en el lobby. No veo la caseta prendida"
+   "texto": "Ya llegué al lobby"
   },
   {
    "de": "yo",
-   "texto": "Don Chuy, ¿dónde está?"
+   "texto": "Don Chuy, ¿dónde está? La caseta está apagada"
   },
   {
    "de": "sistema",
@@ -62,11 +77,15 @@
   },
   {
    "de": "yo",
-   "texto": "Dice que Don Chuy se jubiló hace 5 años. Que se murió en mayo"
+   "texto": "Dice que Don Chuy se jubiló hace 5 años"
   },
   {
    "de": "yo",
-   "texto": "Y que este número es del teléfono de la caseta. Lo desconectaron en 2019",
+   "texto": "Y que se murió en mayo"
+  },
+  {
+   "de": "yo",
+   "texto": "Este número es el de la caseta. Lo desconectaron en 2019",
    "eliminar": true
   },
   {
@@ -75,7 +94,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Y no se quede tan tarde. Arriba no le gusta que haya gente"
+   "texto": "Y no se quede tan tarde"
+  },
+  {
+   "de": "ellos",
+   "texto": "Arriba no les gusta que haya gente"
   }
  ],
  "final": {
@@ -86,11 +109,12 @@
    "Jamás"
   ]
  },
- "descripcion": "Un gafete de 1998, un guardia jubilado y un teléfono desconectado que seguía contestando... 😶",
+ "descripcion": "Un gafete de 1998, un guardia jubilado y un teléfono desconectado que seguía contestando… 😶",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#terror",
-  "#oficina"
+  "#oficina",
+  "#final"
  ]
 }

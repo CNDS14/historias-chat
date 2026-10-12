@@ -5,7 +5,6 @@
  "de_partes": 2,
  "genero": "drama",
  "gancho": "Mi cuñado me escribió después de que descubrí lo del dinero 😤",
- "gancho_voz": "Mi cuñado me escribió después de que descubrí lo del dinero.",
  "hora": "21:40",
  "contacto": {
   "nombre": "Memo (cuñado)",
@@ -18,7 +17,11 @@
  "mensajes": [
   {
    "de": "ellos",
-   "texto": "Cuñada, ya sé que estás enojada. Tienes razón"
+   "texto": "Cuñada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé que estás enojada. Y tienes razón"
   },
   {
    "de": "yo",
@@ -26,7 +29,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Nunca se me olvidaron. Le pedí a mi hermano que no te dijera"
+   "texto": "Nunca se me olvidaron"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo le pedí a mi hermano que no te dijera"
   },
   {
    "de": "yo",
@@ -34,7 +41,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Porque me daba vergüenza. Me quedé sin trabajo y casi pierdo el taller"
+   "texto": "Porque me daba vergüenza"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me quedé sin trabajo y casi pierdo el taller"
   },
   {
    "de": "yo",
@@ -42,7 +53,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Lo sé. Ya estoy afuera de su casa. Abre, por favor"
+   "texto": "Lo sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy afuera de su casa. Ábreme, porfa"
   },
   {
    "de": "sistema",
@@ -54,7 +69,7 @@
   },
   {
    "de": "ellos",
-   "texto": "Son 85 mil. Y 10 más por los meses que tardé"
+   "texto": "Son los 85 mil. Y 10 más por lo que tardé"
   },
   {
    "de": "yo",
@@ -62,16 +77,24 @@
   },
   {
    "de": "ellos",
-   "texto": "No son intereses. Es para el cuarto del bebé que mi hermano me contó",
+   "texto": "No son intereses"
+  },
+  {
+   "de": "ellos",
+   "texto": "Son para el cuarto del bebé que me contó mi hermano",
    "eliminar": true
   },
   {
    "de": "yo",
-   "texto": "¿¿Te contó del bebé?? ¡Íbamos a decirlo el domingo! 😭"
+   "texto": "¡¿TE CONTÓ DEL BEBÉ?! Lo íbamos a decir el domingo 😭"
   },
   {
    "de": "ellos",
-   "texto": "Ups. Ahora sí estoy en problemas con los dos"
+   "texto": "Ups"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ahora sí estoy en problemas con los dos"
   }
  ],
  "final": {
@@ -82,11 +105,12 @@
    "No, mintió"
   ]
  },
- "descripcion": "Le mintieron seis meses... pero el cuñado llegó con algo más que el dinero. ¿Lo perdonarías? 👇",
+ "descripcion": "Le mintieron seis meses… pero el cuñado llegó con algo más que el dinero.",
  "hashtags": [
   "#historias",
   "#drama",
   "#familia",
-  "#cuñado"
+  "#cuñado",
+  "#final"
  ]
 }

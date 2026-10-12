@@ -4,8 +4,7 @@
  "parte": 2,
  "de_partes": 2,
  "genero": "suspenso",
- "gancho": "Hice caso al mensaje de mi papá. Esto pasó en la carretera 😶",
- "gancho_voz": "Hice caso al mensaje de mi papá. Esto pasó en la carretera.",
+ "gancho": "Le hice caso al mensaje de mi papá. Esto pasó en la carretera 😶",
  "hora": "11:15",
  "contacto": {
   "nombre": "Papá 🕊️",
@@ -18,11 +17,19 @@
  "mensajes": [
   {
    "de": "yo",
-   "texto": "Me fui por la libre. Tardé dos horas más"
+   "texto": "Me fui por la libre"
   },
   {
    "de": "yo",
-   "texto": "En el radio dicen que cerraron la autopista por un deslave. A la hora que yo iba a pasar"
+   "texto": "Tardé dos horas más"
+  },
+  {
+   "de": "yo",
+   "texto": "En el radio dicen que cerraron la autopista por un deslave"
+  },
+  {
+   "de": "yo",
+   "texto": "A la hora que yo iba a pasar"
   },
   {
    "de": "yo",
@@ -34,7 +41,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Buenas tardes. Disculpe, ¿quién habla?"
+   "texto": "Buenas tardes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Disculpe, ¿quién habla?"
   },
   {
    "de": "yo",
@@ -50,11 +61,15 @@
   },
   {
    "de": "ellos",
-   "texto": "Yo no le escribí nada. Pero le voy a decir algo raro"
+   "texto": "Yo no le escribí nada"
   },
   {
    "de": "ellos",
-   "texto": "Llevo un mes despertando a las 5 de la mañana con el celular en la mano"
+   "texto": "Pero le voy a decir algo raro"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llevo un mes despertando a las 5 con el celular en la mano"
   },
   {
    "de": "ellos",
@@ -86,11 +101,12 @@
    "Coincidencia"
   ]
  },
- "descripcion": "Ella hizo caso. Y el dueño nuevo del número tenía algo que contarle... ¿Crees en las señales? 🕊️",
+ "descripcion": "Ella hizo caso. Y el dueño nuevo del número tenía algo que contarle… 🕊️",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#misterio",
-  "#señales"
+  "#señales",
+  "#final"
  ]
 }

@@ -2,10 +2,9 @@
  "id": "d001-herencia-p2",
  "serie": "La herencia de la abuela",
  "parte": 2,
- "de_partes": 2,
+ "de_partes": 3,
  "genero": "drama",
  "gancho": "La carta de la abuela tenía un nombre que nadie conocía 😶",
- "gancho_voz": "La carta de la abuela tenía un nombre que nadie conocía.",
  "hora": "22:03",
  "contacto": {
   "nombre": "Vane 👑",
@@ -22,7 +21,11 @@
   },
   {
    "de": "yo",
-   "texto": "Dice: la casa es para mi nieto, para que la comparta con Daniel"
+   "texto": "Dice que la casa es para mí"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero que la tengo que compartir con un tal Daniel"
   },
   {
    "de": "yo",
@@ -30,11 +33,19 @@
   },
   {
    "de": "ellos",
-   "texto": "Yo tampoco sabía. Le pregunté a la tía Licha"
+   "texto": "Yo tampoco sabía"
   },
   {
    "de": "ellos",
-   "texto": "Mamá tuvo un hijo a los 17. La abuela lo crió en Torreón hasta que se lo llevaron"
+   "texto": "Le marqué a la tía Licha"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá tuvo un hijo a los 17. Antes de nosotros"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
   },
   {
    "de": "yo",
@@ -42,28 +53,40 @@
   },
   {
    "de": "ellos",
-   "texto": "Nunca. La abuela le mandaba cartas cada cumpleaños. Están en el cuarto de arriba"
-  },
-  {
-   "de": "yo",
-   "texto": "Por eso lo tenía cerrado..."
+   "texto": "Nunca. La abuela lo cuidó en Torreón hasta que se lo llevaron"
   },
   {
    "de": "ellos",
-   "texto": "Perdóname por lo del abogado. Estaba enojada con la abuela, no contigo",
+   "texto": "Le mandaba una carta cada cumpleaños"
+  },
+  {
+   "de": "ellos",
+   "texto": "Están todas en el cuarto de arriba"
+  },
+  {
+   "de": "yo",
+   "texto": "Por eso lo tenía cerrado…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Perdóname por lo del abogado. Estaba enojada con ella, no contigo",
    "eliminar": true
   },
   {
    "de": "yo",
-   "texto": "Lo vi antes de que lo borraras. Ya no importa"
+   "texto": "Lo alcancé a leer. Ya no importa"
   },
   {
    "de": "ellos",
-   "texto": "Hay algo más. Lo encontré. Se llama Daniel Ortega y vive en Gómez Palacio"
+   "texto": "Hay algo más"
   },
   {
    "de": "ellos",
-   "texto": "Le escribí. Contestó en 5 minutos"
+   "texto": "Lo encontré. Se llama Daniel y vive en Gómez Palacio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le escribí hace rato"
   },
   {
    "de": "sistema",
@@ -72,25 +95,18 @@
   {
    "de": "ellos",
    "texto": "\"Toda mi vida guardé una llave que me dio una señora. Nunca supe de qué puerta era\""
-  },
-  {
-   "de": "yo",
-   "texto": "Dile que venga el domingo. Que esa puerta la abrimos los tres"
   }
  ],
  "final": {
-  "pregunta": "¿Le darías parte de la casa?",
-  "accion": "comentar",
-  "opciones": [
-   "Sí, la mitad",
-   "No, nada"
-  ]
+  "pregunta": "¿Qué hay detrás de esa puerta?",
+  "siguiente": "Mañana: abrimos el cuarto"
  },
- "descripcion": "Ella cerró ese cuarto durante 40 años. Adentro estaba la verdad de toda la familia. ¿Tú le darías parte de la casa? 👇",
+ "descripcion": "Un hermano que nadie conocía y una llave que guardó toda su vida…",
  "hashtags": [
   "#historias",
   "#drama",
   "#familia",
-  "#herencia"
+  "#herencia",
+  "#chat"
  ]
 }

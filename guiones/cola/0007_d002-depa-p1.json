@@ -5,7 +5,6 @@
  "de_partes": 2,
  "genero": "drama",
  "gancho": "Mi esposo me mandó un mensaje que no era para mí 💔",
- "gancho_voz": "Mi esposo me mandó un mensaje que no era para mí.",
  "hora": "19:26",
  "contacto": {
   "nombre": "Beto ❤️",
@@ -18,11 +17,19 @@
  "mensajes": [
   {
    "de": "ellos",
-   "texto": "Ya salí del trabajo, llego en 20 al depa. Ponle hielo a las chelas 😏"
+   "texto": "Ya salí del trabajo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llego en 20 al depa. Ponle hielo a las chelas 😏"
   },
   {
    "de": "yo",
-   "texto": "¿Cuál depa, Beto? Vivimos en una casa"
+   "texto": "¿Cuál depa, Beto?"
+  },
+  {
+   "de": "yo",
+   "texto": "Vivimos en una casa"
   },
   {
    "de": "ellos",
@@ -31,11 +38,11 @@
   },
   {
    "de": "yo",
-   "texto": "Lo borraste muy rápido"
+   "texto": "Lo borraste bien rápido"
   },
   {
    "de": "ellos",
-   "texto": "Porque me equivoqué de chat, nada más"
+   "texto": "Me equivoqué de chat nada más"
   },
   {
    "de": "yo",
@@ -47,7 +54,11 @@
   },
   {
    "de": "yo",
-   "texto": "Toño está en Mazatlán. Subió fotos hoy en la mañana"
+   "texto": "Toño está en Mazatlán"
+  },
+  {
+   "de": "yo",
+   "texto": "Subió fotos hoy en la mañana"
   },
   {
    "de": "ellos",
@@ -67,7 +78,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Por favor no vengas. Te explico todo en la casa"
+   "texto": "Por favor no vayas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te explico todo en la casa"
   },
   {
    "de": "yo",
@@ -79,10 +94,10 @@
   }
  ],
  "final": {
-  "pregunta": "¿Quién va a abrir la puerta?",
-  "siguiente": "Mañana: quién estaba en el depa"
+  "pregunta": "¿Quién está en el depa?",
+  "siguiente": "Mañana: quién abrió la puerta"
  },
- "descripcion": "Un mensaje equivocado, un depa que no existía y una ubicación que él olvidó apagar...",
+ "descripcion": "Un mensaje equivocado, un depa que no existía y una ubicación que él olvidó apagar…",
  "hashtags": [
   "#historias",
   "#drama",

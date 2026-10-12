@@ -1,0 +1,108 @@
+{
+ "id": "s002-renta-p2",
+ "serie": "El departamento rentado",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "El anfitrión me mandó el video de la cámara del pasillo 😨",
+ "hora": "23:27",
+ "contacto": {
+  "nombre": "Anfitrión Mario",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya salimos. Estamos en el carro, afuera del edificio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Bien. Le mando lo que grabó la cámara del pasillo"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mario envió un video"
+  },
+  {
+   "de": "yo",
+   "texto": "Somos nosotros saliendo a cenar. ¿Y?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Fíjese en el minuto 4"
+  },
+  {
+   "de": "yo",
+   "texto": "La puerta se abre sola"
+  },
+  {
+   "de": "yo",
+   "texto": "Nadie sale. Se abre y se vuelve a cerrar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pasa todas las noches. A las 3:00"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace un año"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y aun así nos rentaste el depa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pensé que era la cerradura. Hasta hoy",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué pasó con el último huésped?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dejó la maleta y nunca entregó la llave"
+  },
+  {
+   "de": "ellos",
+   "texto": "La policía dijo que se fue sin pagar"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario, la maleta del clóset tiene la misma etiqueta"
+  },
+  {
+   "de": "yo",
+   "texto": "Con mi nombre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya llamé a la policía. Van a revisar el clóset"
+  },
+  {
+   "de": "yo",
+   "texto": "Se acaba de prender la luz del depa"
+  },
+  {
+   "de": "yo",
+   "texto": "La estoy viendo desde aquí"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién prendió la luz?",
+  "siguiente": "Mañana: lo que había tras el clóset"
+ },
+ "descripcion": "Una puerta que se abre sola cada noche a las 3:00… y una luz que nadie prendió.",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#terror",
+  "#chat"
+ ]
+}

@@ -2,10 +2,9 @@
  "id": "d001-herencia-p1",
  "serie": "La herencia de la abuela",
  "parte": 1,
- "de_partes": 2,
+ "de_partes": 3,
  "genero": "drama",
  "gancho": "Mi hermana me escribió el día que leyeron el testamento 😳",
- "gancho_voz": "Mi hermana me escribió el día que leyeron el testamento.",
  "hora": "21:12",
  "contacto": {
   "nombre": "Vane 👑",
@@ -18,11 +17,19 @@
  "mensajes": [
   {
    "de": "ellos",
+   "texto": "Oye"
+  },
+  {
+   "de": "ellos",
    "texto": "¿Ya te dijo el licenciado lo de la casa?"
   },
   {
    "de": "yo",
-   "texto": "Sí. Me la dejó a mí. No sé por qué, la verdad"
+   "texto": "Sí"
+  },
+  {
+   "de": "yo",
+   "texto": "Me la dejó a mí. Neta no sé por qué"
   },
   {
    "de": "ellos",
@@ -30,19 +37,23 @@
   },
   {
    "de": "ellos",
-   "texto": "Porque tú eras el único que la visitaba los domingos, ¿no?"
+   "texto": "Tú eras el que la visitaba los domingos, ¿no?"
   },
   {
    "de": "yo",
-   "texto": "Vane, tú vivías en Monterrey. Nadie te está culpando"
+   "texto": "Vane, tú estabas en Monterrey. Nadie te está echando nada en cara"
   },
   {
    "de": "ellos",
-   "texto": "Le mandaba dinero cada mes. 3 años. ¿Eso no cuenta?"
+   "texto": "Le mandé dinero cada mes. 3 años"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Eso no cuenta o qué?"
   },
   {
    "de": "yo",
-   "texto": "Claro que cuenta. Podemos hablarlo con calma"
+   "texto": "Claro que cuenta. Lo hablamos con calma"
   },
   {
    "de": "ellos",
@@ -55,7 +66,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Por nada. Oye, ¿todavía tienes la llave del cuarto de arriba?"
+   "texto": "Por nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Oye, ¿todavía tienes la llave del cuarto de arriba?"
   },
   {
    "de": "yo",
@@ -63,11 +78,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Qué raro... porque ella me dijo que te la iba a dar a ti"
+   "texto": "Qué raro…"
   },
   {
    "de": "ellos",
-   "texto": "Y que ahí estaba lo que de verdad importaba"
+   "texto": "Porque a mí me dijo que te la iba a dar a ti"
   },
   {
    "de": "sistema",
@@ -79,24 +94,19 @@
   },
   {
    "de": "ellos",
-   "texto": "Léela bien. Dice tu nombre... y el de alguien más"
+   "texto": "Léela bien. Dice tu nombre… y el de alguien más"
   }
  ],
  "final": {
   "pregunta": "¿De quién es el otro nombre?",
   "siguiente": "Mañana: lo que dice la carta"
  },
- "descripcion": "La abuela le dejó la casa a él... pero el cuarto de arriba guardaba otra cosa.",
+ "descripcion": "La abuela le dejó la casa a él… pero el cuarto de arriba guardaba otra cosa.",
  "hashtags": [
   "#historias",
-  "#chat",
   "#drama",
   "#familia",
-  "#herencia"
- ],
- "visual": {
-  "tema": "rosa",
-  "fondo": "carrera",
-  "paleta": "atardecer"
- }
+  "#herencia",
+  "#chat"
+ ]
 }

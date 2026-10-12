@@ -1,0 +1,115 @@
+{
+ "id": "d001-herencia-p3",
+ "serie": "La herencia de la abuela",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Abrimos el cuarto de la abuela con la llave de mi hermano 🗝️",
+ "hora": "23:15",
+ "contacto": {
+  "nombre": "Daniel 🗝️",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya llegué a la casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "No he podido dejar de leer las cartas"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo tampoco. Vane sigue llorando en la sala"
+  },
+  {
+   "de": "ellos",
+   "texto": "35 cartas. Una por cada cumpleaños"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y yo pensando que nadie se acordaba de mí"
+  },
+  {
+   "de": "yo",
+   "texto": "Te estuvo buscando toda la vida, carnal"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Viste la última? La del sobre azul"
+  },
+  {
+   "de": "yo",
+   "texto": "No. Vane la guardó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ábrela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es de tu mamá. No de la abuela"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mamá? Pero si nunca habló de ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que me dejó ir porque mi papá la amenazó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y que cada año iba a Torreón a verme de lejos en la escuela"
+  },
+  {
+   "de": "yo",
+   "texto": "No puede ser…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me acuerdo de una señora que me compraba un raspado a la salida"
+  },
+  {
+   "de": "ellos",
+   "texto": "Siempre. Cada cumpleaños"
+  },
+  {
+   "de": "yo",
+   "texto": "Era ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Era ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Crees que me hubiera querido conocer?"
+  },
+  {
+   "de": "yo",
+   "texto": "La casa es de los tres. El domingo comes con nosotros"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Mamá hizo bien en callarse?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, lo protegió",
+   "No, debió hablar"
+  ]
+ },
+ "descripcion": "35 cartas, un sobre azul y una señora que compraba raspados a la salida de la escuela.",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#herencia",
+  "#final"
+ ]
+}

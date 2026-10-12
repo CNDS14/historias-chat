@@ -42,7 +42,9 @@ def construir(g, velocidad=1.12):
     r = random.Random(_semilla(g["id"]))
     vy, vc = _elegir_voces(g, r)
     vis = g.get("visual", {})
-    tema = vis.get("tema") or r.choice(["noche", "rosa"] if g.get("genero") == "drama" else ["noche", "verde", "claro"])
+    # el celular se ve igual en todas las partes de una serie (mismo chat); el fondo sí cambia en cada video
+    rs = random.Random(_semilla(g.get("serie") or g["id"]))
+    tema = vis.get("tema") or rs.choice(["noche", "rosa"] if g.get("genero") == "drama" else ["noche", "verde", "claro"])
     tel = chat.Telefono(tema, g["contacto"]["nombre"], g.get("hora", "23:4" + str(r.randint(0, 9))), g["gancho"], g.get("parte"))
     msgs = g["mensajes"]
     horas = _horas(g.get("hora", "21:15"), len(msgs), r)
@@ -50,49 +52,69 @@ def construir(g, velocidad=1.12):
     items, typing_iv, entradas, finales = [], [], [], []
     t = 0.25
     # gancho narrado
-    a = voz.sintetizar(g.get("gancho_voz", g["gancho"]), vy, velocidad)
+    a = voz.nivelar(voz.sintetizar(g.get("gancho_voz", g["gancho"]), vy, velocidad))
     pistas.append((t, a, 1.0))
-    t += len(a) / voz.SR + 0.35
+    t += len(a) / voz.SR + 0.3
+    # cada personaje habla a su propio ritmo
+    vel_de = {"yo": velocidad * r.uniform(0.97, 1.03), "ellos": velocidad * r.uniform(0.97, 1.05)}
+    prev = None
     for i, m in enumerate(msgs):
         de = m["de"]
+        txt = m["texto"]
         if de == "sistema":
-            items.append(dict(t_in=t, tipo="sis", mio=False, img=(lambda tt, s=m["texto"]: tel.sistema(s))))
+            items.append(dict(t_in=t, tipo="sis", lado="sis", mio=False, img=(lambda tt, s=txt: tel.sistema(s))))
             pistas.append((t, audio.sfx_recibir() * 0.4, 1.0))
-            t += 1.1
+            t += 0.95
+            prev = "sistema"
             continue
         mio = de == "yo"
+        rafaga = prev == de                       # varios mensajes seguidos de la misma persona
         if mio:
-            ti = min(1.0, max(0.4, 0.028 * len(m["texto"])))
-            entradas.append((t, t + ti, m["texto"]))
+            ti = min(1.1, max(0.4, 0.25 + 0.022 * len(txt))) * (0.7 if rafaga else 1.0)
+            entradas.append((t, t + ti, txt))
             pistas.append((t, audio.sfx_teclas(ti, i), 1.0))
             t += ti
             h0 = 0
         else:
-            tt = r.uniform(0.75, 1.25) if i else 0.9
-            typ = dict(t_in=t, t_out=t + tt, tipo="typing", mio=False, img=(lambda x: tel.escribiendo()))
-            items.append(typ)
-            typing_iv.append((t, t + tt))
-            t += tt
+            if rafaga:
+                tt = r.uniform(0.3, 0.5) + 0.006 * len(txt)
+            else:
+                tt = min(1.6, max(0.6, 0.55 + 0.011 * len(txt) + r.uniform(-0.1, 0.25)))
+            # empieza a escribir mientras aún se escucha el mensaje anterior, como en un chat real
+            inicio = t - (0.3 if prev is not None else 0)
+            items.append(dict(t_in=inicio, t_out=inicio + tt, tipo="typing", lado="ellos", mio=False,
+                              img=(lambda x: tel.escribiendo())))
+            typing_iv.append((inicio, inicio + tt))
+            t = inicio + tt
             h0 = tel.escribiendo().height
-        a = voz.sintetizar(m["texto"], vy if mio else vc, velocidad)
+        factor = 1.0
+        if "!" in txt or (sum(c.isupper() for c in txt) > 0.5 * max(1, sum(c.isalpha() for c in txt))):
+            factor = 1.07                          # grito o emoción: más rápido
+        elif "..." in txt or "…" in txt:
+            factor = 0.95                          # duda: más lento
+        a = voz.nivelar(voz.sintetizar(txt, vy if mio else vc, vel_de[de] * factor))
         dur_voz = len(a) / voz.SR
         t_del = t + dur_voz + 0.6 if m.get("eliminar") else None
-        items.append(dict(t_in=t, tipo="msg", mio=mio, h0=h0,
+        items.append(dict(t_in=t, tipo="msg", lado=de, mio=mio, h0=h0,
                           img=(lambda tt, i=i, m=m, mio=mio, td=t_del:
                                tel.burbuja(i, m["texto"], mio, horas[i], eliminado=(td is not None and tt >= td)))))
-        pistas.append((t, audio.sfx_enviar() if mio else audio.sfx_recibir(), 0.9))
-        pistas.append((t + 0.12, a, 1.0))
-        t += 0.12 + dur_voz + (0.95 if m.get("eliminar") else 0.28)
+        pistas.append((t, audio.sfx_enviar() if mio else audio.sfx_recibir(), 0.8 if rafaga else 0.9))
+        pistas.append((t + 0.1, a, 1.0))
+        pausa = 0.18 if rafaga else 0.26
+        if txt.rstrip().endswith(("...", "…")):
+            pausa += 0.3
+        t += 0.1 + dur_voz + pausa + (0.9 if m.get("eliminar") else 0)
         if m.get("pausa"):
             t += float(m["pausa"])
+        prev = de
     # cierre: termina en el punto más alto, con una sola acción concreta
     c = cierre_de(g)
     continua = c["continua"]
     if continua:   # el contacto vuelve a escribir: la respuesta queda para la siguiente parte
-        items.append(dict(t_in=t, tipo="typing", mio=False, img=(lambda x: tel.escribiendo())))
-        typing_iv.append((t, 1e9))
+        items.append(dict(t_in=t - 0.2, tipo="typing", lado="ellos", mio=False, img=(lambda x: tel.escribiendo())))
+        typing_iv.append((t - 0.2, 1e9))
     t_final = t + 0.3
-    a = voz.sintetizar(c["voz"], vy, velocidad)
+    a = voz.nivelar(voz.sintetizar(c["voz"], vy, velocidad))
     pistas.append((t_final + 0.35, a, 1.0))
     dur = t_final + max(2.6, 0.35 + len(a) / voz.SR + 0.8)
     estado_base = g["contacto"].get("estado", "en línea")

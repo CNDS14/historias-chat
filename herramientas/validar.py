@@ -46,8 +46,8 @@ def revisar(ruta, ids_usados):
     if g["contacto"].get("voz") not in ("m", "f") or g["yo"].get("voz") not in ("m", "f"):
         e.append("voz de contacto y yo: 'm' o 'f'")
     msgs = g["mensajes"]
-    if not 10 <= len(msgs) <= 22:
-        e.append(f"{len(msgs)} mensajes (entre 10 y 22)")
+    if not 10 <= len(msgs) <= 26:
+        e.append(f"{len(msgs)} mensajes (entre 10 y 26)")
     for i, m in enumerate(msgs):
         if m.get("de") not in ("yo", "ellos", "sistema"):
             e.append(f"mensaje {i + 1}: 'de' inválido")
@@ -63,8 +63,8 @@ def revisar(ruta, ids_usados):
     if d > 84:
         e.append(f"duración estimada {d:.0f} s (máx 84): recorta mensajes")
     f = g["final"]
-    if not isinstance(g.get("de_partes"), int) or not 1 <= g["parte"] <= g["de_partes"] <= 3:
-        e.append("de_partes: entero de 1 a 3, y parte <= de_partes")
+    if not isinstance(g.get("de_partes"), int) or not 1 <= g["parte"] <= g["de_partes"] <= 4:
+        e.append("de_partes: entero de 1 a 4, y parte <= de_partes")
     elif not f.get("pregunta"):
         e.append("final.pregunta es obligatoria")
     else:

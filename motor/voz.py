@@ -43,6 +43,8 @@ def preparar_texto(t):
     for a, b in reemplazos.items():
         t = re.sub(a, b, t, flags=re.I)
     t = re.sub(r"\.{2,}|…", ", ", t)
+    # palabras en MAYÚSCULAS (gritos): en minúsculas para que la voz no las deletree
+    t = re.sub(r"\b[A-ZÁÉÍÓÚÑ]{2,}\b", lambda m: m.group(0).lower(), t)
     t = re.sub(r"([!?¡¿])\1+", r"\1", t)
     return t.strip(" ,") or ""
 
@@ -72,3 +74,13 @@ def sintetizar(texto, voz, velocidad=1.0):
     if len(idx):
         a = a[max(0, idx[0] - 600): idx[-1] + 2500]
     return a
+
+
+def nivelar(a, rms_obj=0.085):
+    """Iguala el volumen entre voces y mensajes (Daniela y Claude no salen al mismo nivel)."""
+    rms = float(np.sqrt(np.mean(a ** 2))) if len(a) else 0
+    if rms < 1e-4:
+        return a
+    a = a * (rms_obj / rms)
+    pico = float(np.abs(a).max())
+    return a * (0.95 / pico) if pico > 0.95 else a

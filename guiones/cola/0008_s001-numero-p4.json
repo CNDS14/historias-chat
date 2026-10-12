@@ -1,0 +1,115 @@
+{
+ "id": "s001-numero-p4",
+ "serie": "El número que sabía todo",
+ "parte": 4,
+ "de_partes": 4,
+ "genero": "suspenso",
+ "gancho": "La última noche que el número 07 me escribió 🕯️",
+ "hora": "02:46",
+ "contacto": {
+  "nombre": "+52 618 ••• ••07",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya estoy afuera de tu casa. Con la patrulla"
+  },
+  {
+   "de": "yo",
+   "texto": "Estoy en la sala. No me muevo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Falta un minuto para las 2:47"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi cel está en la mesa"
+  },
+  {
+   "de": "yo",
+   "texto": "La pantalla se prendió"
+  },
+  {
+   "de": "ellos",
+   "texto": "Grábalo"
+  },
+  {
+   "de": "sistema",
+   "texto": "Enviaste un video"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo estoy viendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "No hay nadie tocando el celular"
+  },
+  {
+   "de": "yo",
+   "texto": "Las letras salen solas"
+  },
+  {
+   "de": "yo",
+   "texto": "Escribe: \"Gracias por quedarte despierta\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Pregúntale quién es"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que se llamaba Elena. Que vivió aquí en 1987"
+  },
+  {
+   "de": "ellos",
+   "texto": "Los policías dicen que remodelaron la casa en 2020"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y que la puerta de atrás antes era una ventana"
+  },
+  {
+   "de": "yo",
+   "texto": "Ahora escribe: \"él ya no puede entrar. Ya te puedes dormir\""
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Él quién?"
+  },
+  {
+   "de": "yo",
+   "texto": "La pantalla se apagó"
+  },
+  {
+   "de": "yo",
+   "texto": "Y la puerta de atrás… acaba de cerrarse sola"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no te vuelvo a escribir. Cuídate mucho"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Elena la estaba cuidando?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, la cuidaba",
+   "No, era trampa"
+  ]
+ },
+ "descripcion": "La última noche del número 07: un celular que escribe solo y una mujer que vivió ahí en 1987. 🕯️",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#misterio",
+  "#final"
+ ]
+}

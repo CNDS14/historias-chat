@@ -1,0 +1,112 @@
+{
+ "id": "d004-boda-p3",
+ "serie": "La boda de Sofi",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi mejor amiga llegó a su boda… para decir que no 💍",
+ "gancho_voz": "Mi mejor amiga llegó a su boda, para decir que no.",
+ "hora": "23:40",
+ "contacto": {
+  "nombre": "Sofi 💍",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Sigues despierta?"
+  },
+  {
+   "de": "yo",
+   "texto": "Obvio. ¿Dónde estás?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En la casa de mi abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés me dio las llaves igual"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Después de todo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me dijo: \"la casa era para ti, no para la boda\""
+  },
+  {
+   "de": "yo",
+   "texto": "Sofi… toda la iglesia vio cuando le dijiste que no"
+  },
+  {
+   "de": "yo",
+   "texto": "Tu tía Chela casi se desmaya jajaja"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me hagas reír, estoy llorando"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cómo lo viste a él?"
+  },
+  {
+   "de": "yo",
+   "texto": "Tranquilo. Más tranquilo que tú"
+  },
+  {
+   "de": "yo",
+   "texto": "Me dijo que él también tenía dudas"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero que no se iba a ir sin preguntártelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le hice mucho daño"
+  },
+  {
+   "de": "yo",
+   "texto": "Le hubieras hecho más casándote sin quererlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mañana le voy a regresar las llaves"
+  },
+  {
+   "de": "yo",
+   "texto": "No te las va a aceptar. Lo conozco"
+  },
+  {
+   "de": "ellos",
+   "texto": "Entonces le voy a pagar la casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Aunque me tarde 20 años"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Hizo bien Sofi?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, muy bien",
+   "No, se equivocó"
+  ]
+ },
+ "descripcion": "Llegó a la iglesia… y frente a todos dijo que no. Esto pasó esa noche.",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#boda",
+  "#amigas",
+  "#final"
+ ]
+}

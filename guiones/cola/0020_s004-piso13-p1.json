@@ -5,7 +5,6 @@
  "de_partes": 2,
  "genero": "suspenso",
  "gancho": "Me quedé sola en la oficina y el guardia me escribió esto 😨",
- "gancho_voz": "Me quedé sola en la oficina y el guardia me escribió esto.",
  "hora": "22:51",
  "contacto": {
   "nombre": "Don Chuy (vigilancia)",
@@ -18,7 +17,11 @@
  "mensajes": [
   {
    "de": "ellos",
-   "texto": "Licenciada, ¿sigue en el piso 9?"
+   "texto": "Licenciada"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Sigue en el piso 9?"
   },
   {
    "de": "yo",
@@ -26,7 +29,11 @@
   },
   {
    "de": "ellos",
-   "texto": "En la cámara se ve que alguien está en su piso. Junto a la copiadora"
+   "texto": "En la cámara se ve alguien en su piso"
+  },
+  {
+   "de": "ellos",
+   "texto": "Junto a la copiadora"
   },
   {
    "de": "yo",
@@ -34,11 +41,19 @@
   },
   {
    "de": "ellos",
-   "texto": "Ya no se ve. Baje por las escaleras, por favor"
+   "texto": "Ya no se ve"
+  },
+  {
+   "de": "ellos",
+   "texto": "Bájese por las escaleras, por favor"
   },
   {
    "de": "yo",
-   "texto": "Las escaleras están cerradas a esta hora. Voy al elevador"
+   "texto": "Las escaleras están cerradas a esta hora"
+  },
+  {
+   "de": "yo",
+   "texto": "Me voy en el elevador"
   },
   {
    "de": "ellos",
@@ -50,7 +65,7 @@
   },
   {
    "de": "yo",
-   "texto": "Ya me subí. Le piqué a la planta baja"
+   "texto": "Ya me subí. Le piqué a planta baja"
   },
   {
    "de": "yo",
@@ -58,30 +73,35 @@
   },
   {
    "de": "ellos",
-   "texto": "¿Qué número marca la pantalla?"
+   "texto": "¿Qué número marca?"
   },
   {
    "de": "yo",
-   "texto": "10... 11... 12..."
+   "texto": "10… 11… 12…"
   },
   {
    "de": "ellos",
-   "texto": "El edificio solo tiene 12 pisos"
+   "texto": "El edificio nada más tiene 12 pisos"
   },
   {
    "de": "yo",
-   "texto": "Se detuvo. La pantalla dice 13. Se están abriendo las puertas"
+   "texto": "Se detuvo"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice 13. Se están abriendo las puertas"
   }
  ],
  "final": {
   "pregunta": "¿Saldrías del elevador?",
   "siguiente": "Mañana: lo que había en el piso 13"
  },
- "descripcion": "El edificio tiene 12 pisos. El elevador se detuvo en el 13... ¿Saldrías? 😨",
+ "descripcion": "El edificio tiene 12 pisos. El elevador se detuvo en el 13… 😨",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#terror",
-  "#oficina"
+  "#oficina",
+  "#chat"
  ]
 }

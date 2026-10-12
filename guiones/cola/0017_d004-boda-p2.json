@@ -2,10 +2,9 @@
  "id": "d004-boda-p2",
  "serie": "La boda de Sofi",
  "parte": 2,
- "de_partes": 2,
+ "de_partes": 3,
  "genero": "drama",
  "gancho": "Abrimos el regalo que el novio escondía antes de la boda 🎁",
- "gancho_voz": "Abrimos el regalo que el novio escondía antes de la boda.",
  "hora": "18:20",
  "contacto": {
   "nombre": "Sofi 💍",
@@ -18,7 +17,11 @@
  "mensajes": [
   {
    "de": "yo",
-   "texto": "Ya hablé con Andrés. El número sin nombre era de tu papá"
+   "texto": "Ya hablé con Andrés"
+  },
+  {
+   "de": "yo",
+   "texto": "El número sin nombre era de tu papá"
   },
   {
    "de": "ellos",
@@ -26,7 +29,11 @@
   },
   {
    "de": "yo",
-   "texto": "Eso creías. Llevan meses planeando algo juntos"
+   "texto": "Eso creías"
+  },
+  {
+   "de": "yo",
+   "texto": "Llevan meses planeando algo juntos"
   },
   {
    "de": "sistema",
@@ -34,15 +41,23 @@
   },
   {
    "de": "yo",
-   "texto": "Son las escrituras de la casa de tu abuela. A tu nombre"
+   "texto": "Son las escrituras de la casa de tu abuela"
   },
   {
    "de": "yo",
-   "texto": "Andrés la recompró con sus ahorros. Tu papá le ayudó a convencer a los dueños"
+   "texto": "A tu nombre"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrés la recompró con sus ahorros"
   },
   {
    "de": "ellos",
-   "texto": "La casa donde crecí... la vendieron cuando murió mi abuela"
+   "texto": "La casa donde crecí…"
+  },
+  {
+   "de": "ellos",
+   "texto": "La vendieron cuando murió mi abuela"
   },
   {
    "de": "yo",
@@ -54,12 +69,16 @@
   },
   {
    "de": "ellos",
-   "texto": "Pero ahorita que leí su mensaje sentí alivio, no ganas de volver",
+   "texto": "Pero cuando lo leí sentí alivio. No ganas de regresar",
    "eliminar": true
   },
   {
    "de": "yo",
-   "texto": "Sofi, lo leí. ¿Qué quieres decir con eso?"
+   "texto": "Sofi, lo leí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué quieres decir con eso?"
   },
   {
    "de": "ellos",
@@ -75,22 +94,19 @@
   },
   {
    "de": "ellos",
-   "texto": "Dile que voy a la iglesia. A decírselo de frente"
+   "texto": "Nada. Voy para la iglesia. Se lo voy a decir de frente"
   }
  ],
  "final": {
-  "pregunta": "¿Hizo bien Sofi?",
-  "accion": "comentar",
-  "opciones": [
-   "Sí, muy bien",
-   "No, se equivocó"
-  ]
+  "pregunta": "¿Se va a casar Sofi?",
+  "siguiente": "Mañana: lo que pasó en el altar"
  },
- "descripcion": "El regalo era perfecto... pero ella descubrió otra cosa en esa central. ¿Hizo bien? 👇",
+ "descripcion": "El regalo era perfecto… pero ella descubrió otra cosa en esa central.",
  "hashtags": [
   "#historias",
   "#drama",
   "#boda",
-  "#decisiones"
+  "#amigas",
+  "#chat"
  ]
 }

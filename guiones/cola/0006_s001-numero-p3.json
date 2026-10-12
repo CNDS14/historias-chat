@@ -1,0 +1,116 @@
+{
+ "id": "s001-numero-p3",
+ "serie": "El número que sabía todo",
+ "parte": 3,
+ "de_partes": 4,
+ "genero": "suspenso",
+ "gancho": "Le pedí al número 07 las notas que dice que yo le escribo 📝",
+ "hora": "02:58",
+ "contacto": {
+  "nombre": "+52 618 ••• ••07",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "No puedo dormir"
+  },
+  {
+   "de": "yo",
+   "texto": "Dime qué notas te escribo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cada noche a las 2:47 me llega un mensaje desde tu número nuevo"
+  },
+  {
+   "de": "yo",
+   "texto": "Imposible. Mi cel está en el buró"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te mando las capturas"
+  },
+  {
+   "de": "sistema",
+   "texto": "Te enviaron 3 fotos"
+  },
+  {
+   "de": "yo",
+   "texto": "Esos mensajes salieron de mi cel…"
+  },
+  {
+   "de": "yo",
+   "texto": "\"No dejes que abra la puerta de atrás\""
+  },
+  {
+   "de": "yo",
+   "texto": "\"Ella no sabe que sigo aquí\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Escribes como si fuera otra persona"
+  },
+  {
+   "de": "yo",
+   "texto": "Me estás asustando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso fui a tu casa la otra noche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pensé que estabas en peligro"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y cómo tienes mi número viejo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Compré el chip en un local del centro. Venía con tus contactos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Perdón. Nunca los borré",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Espera"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi cel se acaba de prender solo"
+  },
+  {
+   "de": "yo",
+   "texto": "Está escribiendo algo en mis notas"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "yo",
+   "texto": "\"Ya sabe que estás aquí\""
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién escribe desde su celular?",
+  "siguiente": "Mañana: el final del número 07"
+ },
+ "descripcion": "Cada noche a las 2:47 su celular escribe solo… y no es ella.",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#misterio",
+  "#chat"
+ ]
+}

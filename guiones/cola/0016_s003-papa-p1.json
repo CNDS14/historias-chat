@@ -5,7 +5,6 @@
  "de_partes": 2,
  "genero": "suspenso",
  "gancho": "El número de mi papá me escribió. Murió hace dos años 🕯️",
- "gancho_voz": "El número de mi papá me escribió. Murió hace dos años.",
  "hora": "05:02",
  "contacto": {
   "nombre": "Papá 🕊️",
@@ -18,15 +17,23 @@
  "mensajes": [
   {
    "de": "ellos",
-   "texto": "Gordita, no vayas mañana por la carretera"
-  },
-  {
-   "de": "yo",
-   "texto": "¿Quién es? Esto no es gracioso"
+   "texto": "Gordita"
   },
   {
    "de": "ellos",
-   "texto": "Ve por la libre. Aunque tardes más"
+   "texto": "No vayas mañana por la carretera"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "yo",
+   "texto": "Esto no es gracioso"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vete por la libre. Aunque tardes más"
   },
   {
    "de": "yo",
@@ -34,11 +41,19 @@
   },
   {
    "de": "ellos",
-   "texto": "Ya sé que te duele. A mí también me dolió irme sin despedirme"
+   "texto": "Ya sé que te duele"
+  },
+  {
+   "de": "ellos",
+   "texto": "A mí también me dolió irme sin despedirme"
   },
   {
    "de": "yo",
-   "texto": "Nadie sabe que él me decía gordita. Nadie"
+   "texto": "Nadie sabe que él me decía gordita"
+  },
+  {
+   "de": "yo",
+   "texto": "Nadie"
   },
   {
    "de": "ellos",
@@ -54,12 +69,16 @@
   },
   {
    "de": "ellos",
-   "texto": "Una taza que decía \"el mejor papá del rancho\". Se me rompió en marzo",
+   "texto": "Una taza que decía \"el mejor papá del rancho\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Se me rompió en marzo",
    "eliminar": true
   },
   {
    "de": "yo",
-   "texto": "¿Por qué lo borraste?"
+   "texto": "¿Por qué borraste eso?"
   },
   {
    "de": "ellos",
@@ -67,22 +86,27 @@
   },
   {
    "de": "yo",
-   "texto": "Papá... ¿qué va a pasar en la carretera?"
+   "texto": "Papá…"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué va a pasar en la carretera?"
   },
   {
    "de": "ellos",
-   "texto": "No preguntes. Solo prométeme que vas a ir por la libre"
+   "texto": "No preguntes. Prométeme que vas a ir por la libre"
   }
  ],
  "final": {
   "pregunta": "¿Le harías caso a tu papá?",
   "siguiente": "Mañana: lo que pasó en la carretera"
  },
- "descripcion": "Un número dado de baja, un apodo que nadie más conocía y una advertencia... ¿Le harías caso? 🕯️",
+ "descripcion": "Un número dado de baja, un apodo que nadie más conocía y una advertencia… 🕯️",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#misterio",
-  "#papá"
+  "#papá",
+  "#chat"
  ]
 }

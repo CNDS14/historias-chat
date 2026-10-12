@@ -10,10 +10,16 @@ y **suspenso** (números desconocidos, casas, mensajes imposibles, alguien que s
 Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook en el celular.
 
 ## Estructura de una serie
-- Cada serie tiene 2 o 3 partes. La parte 1 termina en un giro; la última cierra la historia con una revelación.
-- La cola alterna: parte 1 de la serie A, parte 1 de la serie B, parte 2 de A, parte 2 de B… Así cada
-  "Parte 2" sale unas 24 h después de su parte 1 (se publican 2 al día).
+- Cada serie tiene de **2 a 4 partes**. Elige el largo según cuánta historia hay de verdad: 2 para un giro limpio,
+  3 o 4 solo cuando cada parte trae una revelación nueva (no estires). Mezcla largos en la cola.
+- Cada parte intermedia termina en un giro; la última cierra la historia y abre el dilema para votar.
+- **Dos carriles.** La cola alterna carril A (drama) y carril B (suspenso): posiciones impares = A, pares = B.
+  Cada carril publica una serie completa y luego la siguiente. Como salen 2 al día, cada parte sale 24 h
+  después de la anterior de su serie, a la misma hora (eso promete el post).
+  Para saber en qué carril va el siguiente archivo, mira el último número de la cola: si es impar, el siguiente es B.
 - Nunca dejes una serie sin final en la cola: si escribes la parte 1, escribe también las demás.
+- El celular se ve igual en todas las partes de una serie (lo fija el sistema por el nombre de la serie):
+  conserva el mismo contacto, nombre, emoji y estilo de escritura entre partes.
 
 ## El guion (formato JSON)
 ```json
@@ -21,7 +27,7 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
   "id": "d014-boda-p1",                 // d=drama, s=suspenso, número de serie, slug, parte
   "serie": "La boda de mi mejor amiga",
   "parte": 1,
-  "de_partes": 2,                       // total de partes de la serie (1 a 3)
+  "de_partes": 3,                       // total de partes de la serie (2 a 4)
   "genero": "drama",
   "gancho": "Mi mejor amiga me escribió una hora antes de su boda 😳",   // máx 70 caracteres
   "gancho_voz": "Mi mejor amiga me escribió una hora antes de su boda.", // sin emojis, como se dice
@@ -44,7 +50,7 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
 ```
 - Nombre de archivo: `NNNN_<id>.json`, con NNNN consecutivo a partir del número más alto que exista en
   `guiones/cola` y `guiones/publicados`. El orden de la cola es el orden alfabético.
-- 12 a 18 mensajes. Cada mensaje cabe en 1 o 2 líneas de celular (idealmente menos de 70 caracteres; máximo 140).
+- 16 a 22 mensajes (máximo 26), la mayoría cortos. Cada mensaje cabe en 1 o 2 líneas de celular (idealmente menos de 60 caracteres; máximo 140).
 - `voz`: "m" o "f". El contacto y "yo" pueden ser del mismo género; el sistema usa voces distintas.
 - `visual` es opcional. Temas: noche, claro, rosa, verde. Fondos: carrera, salto. Paletas: atardecer, neon, dia, nieve.
   Si lo omites se elige solo, distinto en cada video.
@@ -53,8 +59,17 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
 1. **El primer mensaje ya trae conflicto.** Nada de "hola, ¿cómo estás?". Ejemplo: "No abras la puerta del sótano".
 2. **El gancho de arriba promete algo concreto** (quién, cuándo, qué) y se entiende sin audio.
 3. **Un giro cada 4–5 mensajes**: un dato nuevo, una contradicción, un mensaje eliminado, una foto.
-4. **Mensajes cortos, como se escribe de verdad.** Mayúsculas para gritar, puntos suspensivos, algún emoji, sin faltas
-   que estorben a la voz (la voz lee todo; evita abreviaturas raras).
+4. **Escribe como se chatea de verdad en México.** Es lo que hace que suene fluido y natural:
+   - **Ráfagas:** una idea se manda en 2 o 3 mensajes cortos seguidos ("Oye" / "¿ya te dijo el licenciado?").
+     El sistema los junta visualmente y los encadena rápido, así que úsalas: en promedio la mitad de los
+     mensajes debe ir en ráfaga. Muchos mensajes de 2 a 8 palabras; pocos de más de 15.
+   - **Reacciones cortas** que dan ritmo: "¿Qué?", "Espera", "Nadie", "Ups", "Era ella".
+   - **Registro coloquial, sin caricatura:** "neta", "oye", "ahorita", "porfa", "carnal", "qué raro", "ni modo",
+     "¿mande?". Una o dos por video, según el personaje (la suegra no habla como el cuñado).
+   - **Nada de exposición:** nadie le explica al otro algo que ya sabe ("como sabes, tu abuela murió el martes").
+     Los datos salen en la discusión, en una foto, en un mensaje borrado.
+   - Mayúsculas solo para gritar, puntos suspensivos para la duda, emojis con medida. Sin faltas de ortografía
+     ni abreviaturas raras: la voz lee todo.
 5. **"eliminar": true** como máximo una vez por video y en un momento clave.
 6. **El cierre (lo más importante después del gancho).** El video termina en el punto más alto; nada de despedidas.
    - **El último mensaje es el pico**: la revelación, la confrontación o la amenaza. Nunca un mensaje de relleno después.

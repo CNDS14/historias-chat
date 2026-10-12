@@ -51,6 +51,13 @@ def _pegar(capa, img, x, y):
     capa.alpha_composite(img, (x, y))
 
 
+def _rebote(k):
+    """easeOutBack suave: llega, se pasa un poquito y se asienta."""
+    k = max(0.0, min(1.0, k))
+    c1 = 1.2
+    return 1 + (c1 + 1) * (k - 1) ** 3 + c1 * (k - 1) ** 2
+
+
 def _ease(k):
     k = max(0.0, min(1.0, k))
     return 1 - (1 - k) ** 3
@@ -184,11 +191,22 @@ class Telefono:
         capa = Image.new("RGBA", (SW, CHAT_BOT - CHAT_TOP), (0, 0, 0, 0))
         vis = [it for it in items if it["t_in"] <= t and (it.get("t_out") is None or t < it["t_out"])]
         yb = capa.height - 22
+        lado_previo = None
         for it in reversed(vis):
             b = it["img"](t)
-            k = _ease((t - it["t_in"]) / 0.22)
+            kp = (t - it["t_in"]) / 0.3
             h0 = it.get("h0", 0)
-            h_eff = h0 + (b.height - h0) * k
+            animando = kp < 1
+            if animando:
+                # la burbuja crece desde su esquina y empuja el chat con un rebote suave;
+                # el espacio que ocupa siempre es igual a lo que se dibuja, así nada se encima
+                if h0:
+                    esc = (h0 + (b.height - h0) * _rebote(kp)) / b.height
+                else:
+                    esc = max(0.02, _rebote(kp))
+                h_eff = b.height * esc
+            else:
+                h_eff = b.height
             abajo = yb
             yb -= h_eff
             if abajo < 0:
@@ -200,21 +218,26 @@ class Telefono:
                 x = SW - 24 - b.width
             else:
                 x = 24
-            if k < 1 and h0 == 0:
-                s = 0.86 + 0.14 * k
-                bb = b.resize((max(1, int(b.width * s)), max(1, int(b.height * s))), Image.BILINEAR)
-                ox = x + (b.width - bb.width if it.get("mio") else 0)
+            if animando:
+                bb = b.resize((max(1, int(b.width * esc)), max(1, int(b.height * esc))), Image.BILINEAR)
+                if it["tipo"] == "sis":
+                    ox = (SW - bb.width) // 2
+                else:
+                    ox = x + (b.width - bb.width if it.get("mio") else 0)
                 _pegar(capa, bb, int(ox), int(abajo - bb.height))
             else:
                 _pegar(capa, b, int(x), int(ytop))
-            if it["tipo"] == "typing":
+            if it["tipo"] == "typing" and not animando:
                 cd = ImageDraw.Draw(capa)
                 for i in range(3):
                     a = 0.5 + 0.5 * math.sin(t * 9 - i * 0.9)
                     c = tuple(int(v * (0.45 + 0.55 * a)) for v in self.t["sub"])
                     cx = x + 42 + i * 33
                     cd.ellipse([cx - 9, ytop + 42 - 9 - a * 5, cx + 9, ytop + 42 + 9 - a * 5], fill=c)
-            yb -= 14
+            # mensajes seguidos de la misma persona van más juntos, como en un chat real
+            lado = it.get("lado")
+            yb -= 6 if (lado_previo is not None and lado == lado_previo and lado != "sis") else 16
+            lado_previo = lado
         # recortar el chat a la pantalla redondeada
         im.alpha_composite(capa, (SX, CHAT_TOP))
         # barra de entrada

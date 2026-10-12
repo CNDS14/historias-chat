@@ -1,0 +1,103 @@
+{
+ "id": "s002-renta-p3",
+ "serie": "El departamento rentado",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "La policía abrió la pared del clóset del depa que rentamos 😶",
+ "hora": "01:15",
+ "contacto": {
+  "nombre": "Anfitrión Mario",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Sigue despierta?"
+  },
+  {
+   "de": "yo",
+   "texto": "No pude dormir. ¿Qué encontraron?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Detrás del clóset había un cuarto. Como de 2 por 2"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con un colchón, latas y una lámpara"
+  },
+  {
+   "de": "yo",
+   "texto": "Alguien vivía ahí… mientras dormíamos al lado 🤢"
+  },
+  {
+   "de": "ellos",
+   "texto": "Un señor. Era el dueño anterior del depa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo perdió con el banco hace un año y nunca se fue"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y la maleta con mi nombre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hacía una maleta para cada huésped. Con el nombre de la reserva"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que era para \"ayudarles a irse rápido\""
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y el último huésped?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está bien. Se asustó y se fue sin avisar"
+  },
+  {
+   "de": "ellos",
+   "texto": "El señor le guardó sus cosas"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario, no sé si me das más miedo tú o él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le voy a devolver todo su dinero"
+  },
+  {
+   "de": "ellos",
+   "texto": "Al señor lo llevaron a un albergue. No tenía a nadie"
+  },
+  {
+   "de": "yo",
+   "texto": "Pobre. Ahora me siento mal por él"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Él era peligroso?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, daba miedo",
+   "No, daba lástima"
+  ]
+ },
+ "descripcion": "Detrás del clóset había un cuarto… y alguien que nunca se fue.",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#terror",
+  "#final"
+ ]
+}

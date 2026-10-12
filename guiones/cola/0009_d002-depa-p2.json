@@ -5,7 +5,6 @@
  "de_partes": 2,
  "genero": "drama",
  "gancho": "Toqué la puerta del depa y abrió la última persona que esperaba 😳",
- "gancho_voz": "Toqué la puerta del departamento y abrió la última persona que esperaba.",
  "hora": "19:58",
  "contacto": {
   "nombre": "Beto ❤️",
@@ -18,19 +17,31 @@
  "mensajes": [
   {
    "de": "yo",
-   "texto": "¿¿Mi HERMANA?? ¿Ella es la del depa?"
-  },
-  {
-   "de": "ellos",
-   "texto": "Déjame explicarte, por favor no te vayas"
+   "texto": "¿¿Mi HERMANA??"
   },
   {
    "de": "yo",
-   "texto": "Ya me estoy yendo. Que te explique ella"
+   "texto": "¿Ella es la del depa?"
   },
   {
    "de": "ellos",
-   "texto": "Mírala bien. Trae tu vestido de novia en las manos"
+   "texto": "Déjame explicarte"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por favor no te vayas"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya me voy. Que te explique ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mírala bien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae tu vestido de novia en las manos"
   },
   {
    "de": "yo",
@@ -38,15 +49,19 @@
   },
   {
    "de": "ellos",
-   "texto": "Lo está arreglando. Se lo llevamos a la costurera desde hace un mes"
+   "texto": "Se lo llevamos a la costurera hace un mes"
   },
   {
    "de": "ellos",
-   "texto": "El sábado cumplimos 10 años. Rentamos el depa para esconder todo"
+   "texto": "El sábado cumplimos 10 años"
   },
   {
    "de": "ellos",
-   "texto": "Están tu mamá, tus primos y el mariachi escondidos en el cuarto 🙈"
+   "texto": "Rentamos el depa para esconder todo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Adentro están tu mamá, tus primos y el mariachi 🙈"
   },
   {
    "de": "yo",
@@ -54,15 +69,19 @@
   },
   {
    "de": "ellos",
-   "texto": "El mensaje era para tu hermana. Toño fue lo primero que se me ocurrió"
-  },
-  {
-   "de": "yo",
-   "texto": "Casi me muero, Beto. Te juro que pensé lo peor"
+   "texto": "El mensaje era para tu hermana"
   },
   {
    "de": "ellos",
-   "texto": "Lo sé. Perdón. Debí apagar la ubicación jaja",
+   "texto": "Lo de Toño fue lo primero que se me ocurrió"
+  },
+  {
+   "de": "yo",
+   "texto": "Casi me muero, Beto. Pensé lo peor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé. Perdón. Debí apagar la ubicación jaja",
    "eliminar": true
   },
   {
@@ -71,7 +90,11 @@
   },
   {
    "de": "ellos",
-   "texto": "Entonces entra. Ya escucharon que llegaste"
+   "texto": "Entonces entra"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya escucharon que llegaste"
   },
   {
    "de": "sistema",
@@ -86,11 +109,12 @@
    "No, él la regó"
   ]
  },
- "descripcion": "Ella pensó lo peor... y detrás de esa puerta estaba otra cosa. ¿Tú habrías desconfiado? 👇",
+ "descripcion": "Ella pensó lo peor… y detrás de esa puerta estaba otra cosa.",
  "hashtags": [
   "#historias",
   "#drama",
   "#pareja",
-  "#sorpresa"
+  "#sorpresa",
+  "#final"
  ]
 }
