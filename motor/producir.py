@@ -85,13 +85,52 @@ def construir(g, velocidad=1.12):
         t += 0.12 + dur_voz + (0.95 if m.get("eliminar") else 0.28)
         if m.get("pausa"):
             t += float(m["pausa"])
-    fin = g.get("final", {})
+    # cierre: termina en el punto más alto, con una sola acción concreta
+    c = cierre_de(g)
+    continua = c["continua"]
+    if continua:   # el contacto vuelve a escribir: la respuesta queda para la siguiente parte
+        items.append(dict(t_in=t, tipo="typing", mio=False, img=(lambda x: tel.escribiendo())))
+        typing_iv.append((t, 1e9))
     t_final = t + 0.3
-    dur = t_final + 3.0
+    a = voz.sintetizar(c["voz"], vy, velocidad)
+    pistas.append((t_final + 0.35, a, 1.0))
+    dur = t_final + max(2.6, 0.35 + len(a) / voz.SR + 0.8)
     estado_base = g["contacto"].get("estado", "en línea")
     return dict(tel=tel, items=items, typing=typing_iv, entradas=entradas, pistas=pistas, dur=dur,
-                t_final=t_final, final=(fin.get("titulo", "¿Qué harías tú? 👇"), fin.get("sub", "Síguenos para la parte 2")),
-                estado=estado_base, voces=(vy, vc), tema=tema, r=r)
+                t_final=t_final, cierre=c, estado=estado_base, voces=(vy, vc), tema=tema, r=r)
+
+
+def cierre_de(g):
+    """Normaliza el bloque "final" del guion (acepta el formato viejo titulo/sub)."""
+    f = g.get("final", {})
+    parte, total = int(g.get("parte") or 1), int(g.get("de_partes") or g.get("parte") or 1)
+    continua = parte < total
+    opciones = f.get("opciones") or []
+    accion = f.get("accion") or ("comentar" if len(opciones) >= 2 else "seguir")
+    pregunta = f.get("pregunta") or f.get("titulo") or "¿Tú qué harías?"
+    siguiente = f.get("siguiente") or (f"Parte {parte + 1}, mañana" if continua else "")
+    if f.get("voz"):
+        dicho = f["voz"]
+    elif accion == "comentar":
+        dicho = f"{pregunta} Comenta uno o dos."
+    else:
+        dicho = f"{pregunta} {siguiente}." if siguiente else pregunta
+    return dict(pregunta=pregunta, accion=accion, opciones=opciones, siguiente=siguiente, voz=dicho,
+                continua=continua, parte=parte, total=total)
+
+
+def texto_publicacion(g):
+    c = cierre_de(g)
+    partes = []
+    if c["total"] > 1:
+        partes.append(f"Parte {c['parte']} de {c['total']} · {g.get('serie', '')}".strip(" ·"))
+    partes.append(g.get("descripcion", g["gancho"]))
+    if c["accion"] == "comentar" and len(c["opciones"]) >= 2:
+        partes.append(f"👇 Comenta 1 si: {c['opciones'][0]} · 2 si: {c['opciones'][1]}")
+    elif c["continua"]:
+        partes.append(f"👉 La parte {c['parte'] + 1} sale mañana a esta misma hora. Sigue la página para no perdértela.")
+    tags = " ".join(g.get("hashtags", []))
+    return "\n\n".join(partes + ([tags] if tags else []))
 
 
 def producir(ruta_guion, salida, avisar=print):
@@ -119,7 +158,7 @@ def producir(ruta_guion, salida, avisar=print):
     mz.poner(audio.base_musical(L["dur"], amb, _semilla(g["id"])), 0, 0.075)
     for (t, s, v) in L["pistas"]:
         mz.poner(s, t, v)
-    mz.poner(audio.sfx_recibir(), L["t_final"], 0.6)
+    mz.poner(audio.sfx_enviar(), L["t_final"] + 0.25, 0.5)
     mz.guardar(wav, L["dur"])
     # video
     n = int(L["dur"] * FPS)
@@ -140,20 +179,19 @@ def producir(ruta_guion, salida, avisar=print):
                 entrada = txt[: max(1, int(len(txt) * (t - a) / (b - a)))]
         final = None
         if t >= L["t_final"]:
-            final = (min(1, (t - L["t_final"]) / 0.4),) + L["final"]
+            final = (min(1, (t - L["t_final"]) / 0.35), L["cierre"])
         capa = L["tel"].render(t, L["items"], estado, entrada, final)
         cuadro = bg.frame(t).resize((1080, 1920), Image.BILINEAR)
         cuadro.paste(capa, (0, 0), capa)
         p.stdin.write(cuadro.tobytes())
-        if portada is None and t >= min(L["dur"] * 0.45, 25):
+        if portada is None and t >= min(L["t_final"] * 0.45, 25):
             portada = cuadro.copy()
     p.stdin.close()
     if p.wait() != 0:
         raise RuntimeError("ffmpeg falló")
     os.remove(wav)
     portada.convert("RGB").save(os.path.join(salida, base + ".jpg"), quality=88)
-    tags = " ".join(g.get("hashtags", []))
-    desc = (g.get("descripcion", g["gancho"]) + ("\n\n" + tags if tags else "")).strip()
+    desc = texto_publicacion(g)
     meta = dict(id=g["id"], serie=g.get("serie"), parte=g.get("parte"), genero=g.get("genero"), duracion=round(L["dur"], 1),
                 descripcion=desc, voces=L["voces"], tema=L["tema"], fondo=f"{estilo}/{paleta}",
                 render_s=round(time.time() - t0, 1))

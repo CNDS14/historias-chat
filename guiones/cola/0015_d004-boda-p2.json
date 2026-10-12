@@ -2,6 +2,7 @@
  "id": "d004-boda-p2",
  "serie": "La boda de Sofi",
  "parte": 2,
+ "de_partes": 2,
  "genero": "drama",
  "gancho": "Abrimos el regalo que el novio escondía antes de la boda 🎁",
  "gancho_voz": "Abrimos el regalo que el novio escondía antes de la boda.",
@@ -78,15 +79,18 @@
   }
  ],
  "final": {
-  "titulo": "¿Hizo bien Sofi? 👇",
-  "sub": "Fin · Síguenos para más historias"
+  "pregunta": "¿Hizo bien Sofi?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, muy bien",
+   "No, se equivocó"
+  ]
  },
  "descripcion": "El regalo era perfecto... pero ella descubrió otra cosa en esa central. ¿Hizo bien? 👇",
  "hashtags": [
   "#historias",
   "#drama",
   "#boda",
-  "#decisiones",
-  "#final"
+  "#decisiones"
  ]
 }

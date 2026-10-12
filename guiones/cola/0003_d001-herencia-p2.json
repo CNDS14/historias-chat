@@ -2,6 +2,7 @@
  "id": "d001-herencia-p2",
  "serie": "La herencia de la abuela",
  "parte": 2,
+ "de_partes": 2,
  "genero": "drama",
  "gancho": "La carta de la abuela tenía un nombre que nadie conocía 😶",
  "gancho_voz": "La carta de la abuela tenía un nombre que nadie conocía.",
@@ -78,15 +79,18 @@
   }
  ],
  "final": {
-  "titulo": "¿Le darías parte de la casa? 👇",
-  "sub": "Fin · Síguenos para otra historia"
+  "pregunta": "¿Le darías parte de la casa?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, la mitad",
+   "No, nada"
+  ]
  },
  "descripcion": "Ella cerró ese cuarto durante 40 años. Adentro estaba la verdad de toda la familia. ¿Tú le darías parte de la casa? 👇",
  "hashtags": [
   "#historias",
   "#drama",
   "#familia",
-  "#herencia",
-  "#final"
+  "#herencia"
  ]
 }

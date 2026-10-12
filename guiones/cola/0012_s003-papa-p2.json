@@ -2,6 +2,7 @@
  "id": "s003-papa-p2",
  "serie": "El número de mi papá",
  "parte": 2,
+ "de_partes": 2,
  "genero": "suspenso",
  "gancho": "Hice caso al mensaje de mi papá. Esto pasó en la carretera 😶",
  "gancho_voz": "Hice caso al mensaje de mi papá. Esto pasó en la carretera.",
@@ -78,15 +79,18 @@
   }
  ],
  "final": {
-  "titulo": "¿Crees en las señales? 👇",
-  "sub": "Fin · Síguenos para más historias"
+  "pregunta": "¿De verdad era su papá?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, era él",
+   "Coincidencia"
+  ]
  },
  "descripcion": "Ella hizo caso. Y el dueño nuevo del número tenía algo que contarle... ¿Crees en las señales? 🕊️",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#misterio",
-  "#señales",
-  "#final"
+  "#señales"
  ]
 }

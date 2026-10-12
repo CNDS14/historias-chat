@@ -62,6 +62,23 @@ def revisar(ruta, ids_usados):
     d = estimar_duracion(g)
     if d > 84:
         e.append(f"duración estimada {d:.0f} s (máx 84): recorta mensajes")
+    f = g["final"]
+    if not isinstance(g.get("de_partes"), int) or not 1 <= g["parte"] <= g["de_partes"] <= 3:
+        e.append("de_partes: entero de 1 a 3, y parte <= de_partes")
+    elif not f.get("pregunta"):
+        e.append("final.pregunta es obligatoria")
+    else:
+        if len(f["pregunta"]) > 36:
+            e.append(f"final.pregunta de {len(f['pregunta'])} caracteres (máx 36)")
+        if re.search(r"qué harías t[uú]", f["pregunta"], re.I):
+            e.append("final.pregunta genérica: pregunta algo concreto de esta historia")
+        if g["parte"] < g["de_partes"]:
+            if not f.get("siguiente") or len(f["siguiente"]) > 38:
+                e.append("parte intermedia: final.siguiente obligatorio (máx 38) que anuncie qué se verá mañana")
+        else:
+            ops = f.get("opciones", [])
+            if f.get("accion") != "comentar" or len(ops) != 2 or any(len(o) > 16 for o in ops):
+                e.append("parte final: accion 'comentar' con 2 opciones de máx 16 caracteres")
     if len(g["hashtags"]) > 6:
         e.append("máximo 6 hashtags")
     return e, g

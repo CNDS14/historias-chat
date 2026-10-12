@@ -2,6 +2,7 @@
  "id": "d004-boda-p1",
  "serie": "La boda de Sofi",
  "parte": 1,
+ "de_partes": 2,
  "genero": "drama",
  "gancho": "Mi mejor amiga me escribió una hora antes de su boda 😳",
  "gancho_voz": "Mi mejor amiga me escribió una hora antes de su boda.",
@@ -74,15 +75,14 @@
   }
  ],
  "final": {
-  "titulo": "¿Tú la detendrías? 👇",
-  "sub": "Parte 2 mañana · Síguenos"
+  "pregunta": "¿Qué esconde el regalo?",
+  "siguiente": "Mañana: abrimos el regalo"
  },
  "descripcion": "Una hora antes de su boda leyó un mensaje en el celular de él... ¿Tú la detendrías? 👇",
  "hashtags": [
   "#historias",
   "#drama",
   "#boda",
-  "#amigas",
-  "#parte1"
+  "#amigas"
  ]
 }

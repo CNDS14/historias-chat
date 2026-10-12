@@ -2,6 +2,7 @@
  "id": "s002-renta-p1",
  "serie": "El departamento rentado",
  "parte": 1,
+ "de_partes": 2,
  "genero": "suspenso",
  "gancho": "Rentamos un depa por 3 días y alguien más vivía ahí 👀",
  "gancho_voz": "Rentamos un departamento por tres días y alguien más vivía ahí.",
@@ -78,15 +79,14 @@
   }
  ],
  "final": {
-  "titulo": "¿Te quedarías esa noche? 👇",
-  "sub": "Parte 2 mañana · Síguenos"
+  "pregunta": "¿Por qué la maleta tiene su nombre?",
+  "siguiente": "Mañana: lo que grabó la cámara"
  },
  "descripcion": "Café caliente, sillas viendo a la pared y una maleta con su nombre... ¿Te quedarías esa noche? 👀",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#misterio",
-  "#terror",
-  "#parte1"
+  "#terror"
  ]
 }

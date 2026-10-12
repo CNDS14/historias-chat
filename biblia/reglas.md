@@ -21,6 +21,7 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
   "id": "d014-boda-p1",                 // d=drama, s=suspenso, número de serie, slug, parte
   "serie": "La boda de mi mejor amiga",
   "parte": 1,
+  "de_partes": 2,                       // total de partes de la serie (1 a 3)
   "genero": "drama",
   "gancho": "Mi mejor amiga me escribió una hora antes de su boda 😳",   // máx 70 caracteres
   "gancho_voz": "Mi mejor amiga me escribió una hora antes de su boda.", // sin emojis, como se dice
@@ -33,9 +34,11 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
     {"de": "ellos", "texto": "...", "eliminar": true},  // aparece y luego "Se eliminó este mensaje"
     {"de": "sistema", "texto": "Sofi envió una foto"}   // aviso gris centrado (no se lee en voz)
   ],
-  "final": {"titulo": "¿Tú qué harías? 👇", "sub": "Parte 2 mañana · Síguenos"},
-  "descripcion": "Texto del post: 1–2 frases que repiten la intriga y piden comentar.",
-  "hashtags": ["#historias", "#drama", "#chat", "#parte1"],
+  "final": {"pregunta": "¿Por qué no llegó a la iglesia?",          // parte intermedia
+            "siguiente": "Mañana: lo que decía el mensaje"},
+  // en la última parte: {"pregunta": "¿Hizo bien Sofi?", "accion": "comentar", "opciones": ["Sí, muy bien", "No, se equivocó"]}
+  "descripcion": "Texto del post: 1–2 frases que repiten la intriga. El sistema agrega solo la línea de 'Parte X de Y', la de la parte siguiente o la de votar 1/2.",
+  "hashtags": ["#historias", "#drama", "#chat"],
   "visual": {"tema": "rosa", "fondo": "carrera", "paleta": "atardecer"}   // opcional
 }
 ```
@@ -53,7 +56,15 @@ Público: adultos de 25 a 55 años en México y Latinoamérica que ven Facebook 
 4. **Mensajes cortos, como se escribe de verdad.** Mayúsculas para gritar, puntos suspensivos, algún emoji, sin faltas
    que estorben a la voz (la voz lee todo; evita abreviaturas raras).
 5. **"eliminar": true** como máximo una vez por video y en un momento clave.
-6. **Termina en la pregunta que el espectador quiere contestar** en comentarios.
+6. **El cierre (lo más importante después del gancho).** El video termina en el punto más alto; nada de despedidas.
+   - **El último mensaje es el pico**: la revelación, la confrontación o la amenaza. Nunca un mensaje de relleno después.
+   - **Partes intermedias:** corta con la pregunta abierta. El sistema deja al contacto "escribiendo…" (la respuesta
+     queda para mañana) y pone la tarjeta con `pregunta` + `siguiente`. `siguiente` anuncia algo concreto que se verá
+     ("Mañana: lo que decía la carta"), nunca "continuará".
+   - **Última parte:** resuelve la historia y cierra con un dilema de dos bandos. `accion: "comentar"` y dos `opciones`
+     cortas y opuestas (máx 16 caracteres); el público vota 1 o 2 en comentarios, que es lo que más empuja el alcance.
+   - `pregunta`: concreta de ESTA historia, máx 36 caracteres. Prohibido "¿Qué harías tú?" y "No vas a creer lo que pasó".
+   - Una sola acción por video: seguir (intermedias) o comentar (finales). El sistema la narra en voz y la agrega al post.
 7. Detalles locales de México que den verdad: el licenciado, la tía, la quinceañera, el rancho, Monterrey, la feria,
    el puesto de tacos. Sin estereotipos que se burlen de un grupo.
 

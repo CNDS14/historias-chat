@@ -2,6 +2,7 @@
  "id": "s002-renta-p2",
  "serie": "El departamento rentado",
  "parte": 2,
+ "de_partes": 2,
  "genero": "suspenso",
  "gancho": "El anfitrión me mandó el video de la cámara del pasillo 😨",
  "gancho_voz": "El anfitrión me mandó el video de la cámara del pasillo.",
@@ -78,15 +79,18 @@
   }
  ],
  "final": {
-  "titulo": "¿Qué crees que hay detrás? 👇",
-  "sub": "Fin · Síguenos para más historias"
+  "pregunta": "¿Qué hay detrás del clóset?",
+  "accion": "comentar",
+  "opciones": [
+   "Una persona",
+   "Algo peor"
+  ]
  },
  "descripcion": "Una puerta que se abre sola cada noche y un cuarto que no aparece en el edificio... ¿Qué hay detrás? 👇",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#misterio",
-  "#terror",
-  "#final"
+  "#terror"
  ]
 }

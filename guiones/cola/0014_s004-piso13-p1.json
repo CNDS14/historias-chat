@@ -2,6 +2,7 @@
  "id": "s004-piso13-p1",
  "serie": "El piso 13",
  "parte": 1,
+ "de_partes": 2,
  "genero": "suspenso",
  "gancho": "Me quedé sola en la oficina y el guardia me escribió esto 😨",
  "gancho_voz": "Me quedé sola en la oficina y el guardia me escribió esto.",
@@ -73,15 +74,14 @@
   }
  ],
  "final": {
-  "titulo": "¿Saldrías del elevador? 👇",
-  "sub": "Parte 2 mañana · Síguenos"
+  "pregunta": "¿Saldrías del elevador?",
+  "siguiente": "Mañana: lo que había en el piso 13"
  },
  "descripcion": "El edificio tiene 12 pisos. El elevador se detuvo en el 13... ¿Saldrías? 😨",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#terror",
-  "#oficina",
-  "#parte1"
+  "#oficina"
  ]
 }

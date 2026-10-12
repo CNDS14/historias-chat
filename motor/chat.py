@@ -112,17 +112,11 @@ class Telefono:
     def _gancho(self, im):
         lineas = tx.partir(self.gancho, F_GANCHO, W - 120)[:3]
         alto = len(lineas) * 74
-        y = max(30, (PY - 30 - alto) // 2 + 10)
+        y = max(40, PY - 28 - alto)
         for l in lineas:
             w = tx.ancho(l, F_GANCHO)
             tx.dibujar(im, ((W - w) / 2, y), l, F_GANCHO, (255, 255, 255), stroke=7, stroke_color=(0, 0, 0))
             y += 74
-        if self.parte:
-            d = ImageDraw.Draw(im)
-            txt = f"PARTE {self.parte}"
-            w = F_CHIP.getlength(txt) + 40
-            d.rounded_rectangle([W - 40 - w, PY - 26, W - 40, PY + 24], 25, fill=(255, 214, 10, 255))
-            d.text((W - 40 - w / 2, PY - 1), txt, font=F_CHIP, fill=(0, 0, 0), anchor="mm")
 
     # ---------- burbujas ----------
     def burbuja(self, clave, texto, mio, hora, eliminado=False):
@@ -242,23 +236,64 @@ class Telefono:
         d.ellipse([cx - 36, cy - 36, cx + 36, cy + 36], fill=self.t["acento"] + (255,))
         d.polygon([(cx - 14, cy - 16), (cx + 18, cy), (cx - 14, cy + 16), (cx - 8, cy)], fill=(255, 255, 255))
         if final is not None:
-            self._final(im, *final)
+            k, cierre = final
+            tarjeta = self.tarjeta_cierre(cierre)
+            # baja como notificación sobre el encabezado del celular: zona segura de Reels
+            # (abajo Facebook encima el texto del post) y los últimos mensajes quedan a la vista
+            y = int(SY + 14 - (1 - _ease(k)) * (tarjeta.height + 40))
+            capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            capa.alpha_composite(tarjeta, ((W - tarjeta.width) // 2, max(0, y)) if y >= 0 else ((W - tarjeta.width) // 2, 0),
+                                 (0, -y if y < 0 else 0))
+            mascara = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(mascara).rounded_rectangle([SX, SY, SX + SW, SY + SH], 64, fill=255)
+            im.paste(capa, (0, 0), Image.composite(capa, Image.new("RGBA", (W, H)), mascara).getchannel("A"))
         return im
 
-    def _final(self, im, k, l1, l2):
-        a = int(200 * _ease(k))
-        velo = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(velo).rounded_rectangle([SX, SY, SX + SW, SY + SH], 64, fill=(0, 0, 0, a))
-        im.alpha_composite(velo)
-        if k <= 0.05:
-            return
-        y = SY + SH // 2 - 120
-        for l in tx.partir(l1, F_FINAL, SW - 80)[:3]:
-            w = tx.ancho(l, F_FINAL)
-            tx.dibujar(im, ((W - w) / 2, y), l, F_FINAL, (255, 255, 255))
+    def tarjeta_cierre(self, c):
+        """Tarjeta amarilla del cierre. c: dict(pregunta, accion='seguir'|'comentar', siguiente, opciones)."""
+        clave = ("__cierre__", c.get("pregunta"))
+        if clave in self._cache_burbuja:
+            return self._cache_burbuja[clave]
+        ancho = SW - 24
+        amarillo, tinta = (255, 214, 10), (18, 16, 24)
+        f1, f2, f3 = tx.fuente("Black", 50), tx.fuente("Bold", 35), tx.fuente("SemiBold", 28)
+        l1 = tx.partir(c["pregunta"], f1, ancho - 80)[:2]
+        alto = 30 + len(l1) * 60 + 14
+        comentar = c.get("accion") == "comentar" and len(c.get("opciones", [])) >= 2
+        alto += 86 if comentar else 52
+        alto += 52
+        im = Image.new("RGBA", (ancho, alto + 12), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([6, 12, ancho - 1, alto + 11], 36, fill=(0, 0, 0, 110))
+        d.rounded_rectangle([0, 0, ancho - 7, alto], 36, fill=amarillo + (255,))
+        y = 30
+        for l in l1:
+            w = tx.ancho(l, f1)
+            tx.dibujar(im, ((ancho - 7 - w) / 2, y), l, f1, tinta)
+            y += 60
+        y += 10
+        if comentar:
+            ops = c["opciones"][:2]
+            cw = (ancho - 7 - 40 - 24) // 2
+            for i, op in enumerate(ops):
+                x0 = 20 + i * (cw + 24)
+                d.rounded_rectangle([x0, y, x0 + cw, y + 70], 22, fill=tinta + (255,))
+                d.ellipse([x0 + 14, y + 13, x0 + 58, y + 57], fill=amarillo + (255,))
+                d.text((x0 + 36, y + 35), str(i + 1), font=tx.fuente("Black", 32), fill=tinta, anchor="mm")
+                ft = f3
+                txt = op
+                while tx.ancho(txt, ft) > cw - 90 and len(txt) > 3:
+                    txt = txt[:-2] + "…"
+                tx.dibujar(im, (x0 + 72, y + 18), txt, ft, (255, 255, 255))
             y += 86
-        y += 20
-        for l in tx.partir(l2, F_FINAL2, SW - 100)[:3]:
-            w = tx.ancho(l, F_FINAL2)
-            tx.dibujar(im, ((W - w) / 2, y), l, F_FINAL2, (255, 214, 10))
-            y += 54
+            pie = "Vota en los comentarios: 1 o 2"
+        else:
+            sig = c.get("siguiente") or "La siguiente parte, mañana"
+            w = tx.ancho("▶ " + sig, f2)
+            tx.dibujar(im, ((ancho - 7 - w) / 2, y), "▶ " + sig, f2, tinta)
+            y += 52
+            pie = "Sigue la página para no perdértela"
+        w = tx.ancho(pie, f3)
+        tx.dibujar(im, ((ancho - 7 - w) / 2, y + 4), pie, f3, (90, 70, 0))
+        self._cache_burbuja[clave] = im
+        return im

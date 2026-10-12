@@ -2,6 +2,7 @@
  "id": "s001-numero-p2",
  "serie": "El número que sabía todo",
  "parte": 2,
+ "de_partes": 2,
  "genero": "suspenso",
  "gancho": "Salí por la ventana y el número me volvió a escribir 😰",
  "gancho_voz": "Salí por la ventana y el número me volvió a escribir.",
@@ -78,15 +79,18 @@
   }
  ],
  "final": {
-  "titulo": "¿Quién tiene tu celular viejo? 👇",
-  "sub": "Fin · Síguenos para más historias"
+  "pregunta": "¿Quién escribe las notas?",
+  "accion": "comentar",
+  "opciones": [
+   "Ella, dormida",
+   "El del número"
+  ]
  },
  "descripcion": "La nota era de su letra. El número era el suyo. Nadie entró a la casa... ¿o sí? 😰",
  "hashtags": [
   "#historias",
   "#suspenso",
   "#terror",
-  "#misterio",
-  "#final"
+  "#misterio"
  ]
 }

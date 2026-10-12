@@ -2,6 +2,7 @@
  "id": "d003-suegra-p2",
  "serie": "El dinero de la suegra",
  "parte": 2,
+ "de_partes": 2,
  "genero": "drama",
  "gancho": "Mi cuñado me escribió después de que descubrí lo del dinero 😤",
  "gancho_voz": "Mi cuñado me escribió después de que descubrí lo del dinero.",
@@ -74,15 +75,18 @@
   }
  ],
  "final": {
-  "titulo": "¿Lo perdonarías? 👇",
-  "sub": "Fin · Síguenos para más historias"
+  "pregunta": "¿Perdonarías al cuñado?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, ya pagó",
+   "No, mintió"
+  ]
  },
  "descripcion": "Le mintieron seis meses... pero el cuñado llegó con algo más que el dinero. ¿Lo perdonarías? 👇",
  "hashtags": [
   "#historias",
   "#drama",
   "#familia",
-  "#cuñado",
-  "#final"
+  "#cuñado"
  ]
 }

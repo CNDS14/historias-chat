@@ -2,6 +2,7 @@
  "id": "d002-depa-p2",
  "serie": "El depa",
  "parte": 2,
+ "de_partes": 2,
  "genero": "drama",
  "gancho": "Toqué la puerta del depa y abrió la última persona que esperaba 😳",
  "gancho_voz": "Toqué la puerta del departamento y abrió la última persona que esperaba.",
@@ -78,15 +79,18 @@
   }
  ],
  "final": {
-  "titulo": "¿Habrías desconfiado también? 👇",
-  "sub": "Fin · Síguenos para más historias"
+  "pregunta": "¿Ella exageró?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, exageró",
+   "No, él la regó"
+  ]
  },
  "descripcion": "Ella pensó lo peor... y detrás de esa puerta estaba otra cosa. ¿Tú habrías desconfiado? 👇",
  "hashtags": [
   "#historias",
   "#drama",
   "#pareja",
-  "#sorpresa",
-  "#final"
+  "#sorpresa"
  ]
 }
