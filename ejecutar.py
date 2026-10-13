@@ -174,7 +174,29 @@ def actualizar_metricas():
         w = csv.DictWriter(fh, fieldnames=campos)
         w.writeheader()
         w.writerows(datos)
-    resumen(f"📊 Métricas actualizadas de {len(datos)} reels.")
+    resumen(f"📊 Métricas de Facebook actualizadas de {len(datos)} reels.")
+    for d in datos[-5:]:
+        resumen("Facebook · " + d["serie"] + f" p{d['parte']}: " + ", ".join(f"{k}={v}" for k, v in d.items() if k not in campos[:7]))
+    if buffer.configurado():
+        bfilas, bclaves = [], set()
+        for r in registros()[-120:]:
+            for par in (r.get("buffer") or "").split():
+                red, pid = par.split(":", 1)
+                try:
+                    m = buffer.metricas(pid)
+                except Exception as e:
+                    m = {"error": str(e)[:200]}
+                fila = {"fecha_utc": r["fecha_utc"], "id": r["id"], "serie": r["serie"], "parte": r["parte"], "genero": r["genero"],
+                        "red": red, "post_id": pid, **m}
+                bclaves.update(m)
+                bfilas.append(fila)
+                resumen(f"{red} · {r['serie']} p{r['parte']}: " + ", ".join(f"{k}={v}" for k, v in m.items()))
+        if bfilas:
+            bc = ["fecha_utc", "id", "serie", "parte", "genero", "red", "post_id"] + sorted(bclaves)
+            with open(os.path.join(RAIZ, "registro", "metricas_redes.csv"), "w", newline="", encoding="utf-8") as fh:
+                w = csv.DictWriter(fh, fieldnames=bc)
+                w.writeheader()
+                w.writerows(bfilas)
     return 0
 
 

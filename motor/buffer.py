@@ -94,3 +94,50 @@ def esquema(tipo):
     """Campos o valores de un tipo del esquema (para depurar si cambia la API)."""
     q = '{ __type(name: %s) { kind enumValues { name } inputFields { name type { name kind ofType { name } } } } }' % json.dumps(tipo)
     return _gql(q)["__type"]
+
+
+def _campos(tipo, prof=0):
+    """Arma la selección GraphQL de un tipo por introspección (escalares y objetos hasta 2 niveles)."""
+    q = '{ __type(name: %s) { kind fields { name type { kind name ofType { kind name ofType { kind name } } } } possibleTypes { name } } }' % json.dumps(tipo)
+    t = _gql(q)["__type"]
+    if t.get("possibleTypes"):
+        return "{ __typename " + " ".join(f"... on {p['name']} {_campos(p['name'], prof + 1)}" for p in t["possibleTypes"]) + " }"
+    sel = []
+    for f in t.get("fields") or []:
+        ty = f["type"]
+        while ty.get("ofType"):
+            ty = ty["ofType"]
+        if ty["kind"] in ("SCALAR", "ENUM"):
+            sel.append(f["name"])
+        elif ty["kind"] in ("OBJECT", "UNION", "INTERFACE") and prof < 2:
+            sel.append(f["name"] + " " + _campos(ty["name"], prof + 1))
+    return "{ " + " ".join(sel) + " }"
+
+
+_SEL_METRICAS = None
+
+
+def metricas(post_id):
+    """{nombre: valor} de las métricas que Buffer tiene del post (vistas, likes, comentarios…)."""
+    global _SEL_METRICAS
+    if _SEL_METRICAS is None:
+        t = _gql('{ __type(name: "Post") { fields { name type { kind name ofType { kind name ofType { kind name ofType { kind name } } } } } } }')["__type"]
+        f = next(x for x in t["fields"] if x["name"] == "metrics")["type"]
+        while f.get("ofType"):
+            f = f["ofType"]
+        _SEL_METRICAS = _campos(f["name"])
+        print("selección de métricas de Buffer:", _SEL_METRICAS)
+    p = _gql('query { post(input: {id: %s}) { status metricsUpdatedAt externalLink metrics %s } }' % (json.dumps(post_id), _SEL_METRICAS))["post"]
+    out = {"_actualizado": p.get("metricsUpdatedAt"), "_link": p.get("externalLink")}
+    m = p.get("metrics")
+    for item in (m if isinstance(m, list) else [m] if m else []):
+        if isinstance(item, dict):
+            nombre = item.get("type") or item.get("name") or item.get("key")
+            valor = item.get("value") if "value" in item else item.get("count")
+            if nombre is not None:
+                out[str(nombre).lower()] = valor
+            else:
+                for k, v in item.items():
+                    if not isinstance(v, (dict, list)) and k != "__typename":
+                        out[k] = v
+    return out
