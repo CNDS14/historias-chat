@@ -1,6 +1,6 @@
 {
   "activo": true,
-  "modo": "producir",
+  "modo": "publicar",
   "max_por_dia": 2,
   "cola_minima": 16,
   "marca": {
