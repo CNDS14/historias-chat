@@ -22,10 +22,14 @@ def facebook():
         return out("⚪ **Facebook**: faltan secretos (FB_PAGE_ID / FB_PAGE_TOKEN)")
     G = "https://graph.facebook.com/v25.0"
     def tipo(obj_id):
-        j = requests.get(f"{G}/{obj_id}", params={"metadata": 1, "fields": "name,metadata{type}", "access_token": tok}, timeout=30).json()
+        # Solo las páginas tienen el campo "category"; un usuario da error.
+        j = requests.get(f"{G}/{obj_id}", params={"fields": "name,category", "access_token": tok}, timeout=30).json()
         if "error" in j:
-            return None, None, j["error"].get("message")
-        return j.get("name"), (j.get("metadata") or {}).get("type"), None
+            j2 = requests.get(f"{G}/{obj_id}", params={"fields": "name", "access_token": tok}, timeout=30).json()
+            if "error" in j2:
+                return None, None, j2["error"].get("message")
+            return j2.get("name"), "user", None
+        return j.get("name"), "page", None
     me = requests.get(f"{G}/me", params={"fields": "id,name", "access_token": tok}, timeout=30).json()
     if "error" in me:
         return out(f"❌ **Facebook**: el token no sirve: {me['error'].get('message')}")
