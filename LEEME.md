@@ -1,7 +1,7 @@
 # Noctexto · sistema automático
 
 **Noctexto** (@noctexto): historias de chat de drama y suspenso para todo el mundo hispano.
-Produce dos videos diarios y los manda a Facebook (publicados), TikTok (borradores) y, si quieres, a tu Telegram.
+Produce dos videos diarios y los publica en Facebook (API de Meta) y en TikTok, Instagram y YouTube (vía Buffer); opcionalmente te los manda por Telegram.
 La identidad de marca vive en `marca/` (`python marca/piezas.py` regenera avatar, portada, logotipo y sonido).
 
 ```
@@ -29,7 +29,9 @@ Claude (tarea semanal)  →  guiones/cola/*.json  →  GitHub Actions 2×día  �
 ## Secretos del repositorio (Settings → Secrets and variables → Actions)
 Cada destino se activa solo cuando tiene sus secretos.
 - Facebook: `FB_PAGE_ID` y `FB_PAGE_TOKEN` (token permanente de la Página; ver `herramientas/token_facebook.py`).
-- TikTok (borradores): `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_CLAVE`; luego correr el flujo **Conectar TikTok**.
+- Buffer (TikTok, Instagram Reels y YouTube Shorts publicados directo): `BUFFER_API_KEY` y `SUPABASE_SECRET_KEY`
+  (el video se aloja 3 días en el proyecto de Supabase "noctexto", bucket público `videos`, para que Buffer lo descargue).
+- TikTok por borradores (alternativa si no usas Buffer): `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_CLAVE`; luego el flujo **Conectar TikTok**.
 - Telegram (opcional): `TELEGRAM_TOKEN` y `TELEGRAM_CHAT_ID`.
 
 ## Correr en local

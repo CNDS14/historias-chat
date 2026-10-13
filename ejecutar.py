@@ -9,7 +9,7 @@ import csv, datetime as dt, glob, json, os, shutil, sys, traceback
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, RAIZ)
-from motor import facebook, producir, telegram, tiktok  # noqa: E402
+from motor import almacen, buffer, facebook, producir, telegram, tiktok  # noqa: E402
 
 COLA = os.path.join(RAIZ, "guiones", "cola")
 PUB = os.path.join(RAIZ, "guiones", "publicados")
@@ -17,7 +17,7 @@ FALLO = os.path.join(RAIZ, "guiones", "fallidos")
 REG = os.path.join(RAIZ, "registro", "publicaciones.csv")
 MET = os.path.join(RAIZ, "registro", "metricas.csv")
 SAL = os.path.join(RAIZ, "salida")
-CAMPOS = ["fecha_utc", "archivo", "id", "serie", "parte", "genero", "duracion_s", "video_id", "url", "estado", "tiktok", "telegram"]
+CAMPOS = ["fecha_utc", "archivo", "id", "serie", "parte", "genero", "duracion_s", "video_id", "url", "estado", "tiktok", "telegram", "buffer"]
 
 
 def log(*a):
@@ -85,7 +85,18 @@ def corrida(prueba=False):
                 except facebook.ErrorFacebook as e:
                     fb_ok = False
                     resumen(f"❌ Facebook respondió con error en {nombre}: {e}")
-            if tiktok.configurado():
+            bf = {}
+            if buffer.configurado() and almacen.configurado():
+                try:
+                    url_pub = almacen.subir(mp4)
+                    textos = {"tiktok": producir.texto_tiktok(g), "instagram": meta["descripcion"],
+                              "youtube": meta["descripcion"]}
+                    bf, err = buffer.publicar(url_pub, textos, producir.titulo_youtube(g), avisar=log)
+                    for x in err:
+                        resumen(f"⚠️ Buffer: {x}")
+                except Exception as e:
+                    resumen(f"⚠️ Buffer no recibió {nombre}: {e}")
+            if tiktok.configurado() and "tiktok" not in bf:   # borradores solo si Buffer no publicó en TikTok
                 try:
                     tt = tiktok.subir_borrador(mp4, avisar=log)
                 except Exception as e:
@@ -96,8 +107,8 @@ def corrida(prueba=False):
                     tg = "enviado"
                 except Exception as e:
                     resumen(f"⚠️ Telegram no recibió {nombre}: {e}")
-            if not (fb_ok or tt or tg):
-                if fb_ok is None and not tiktok.configurado() and not telegram.configurado():
+            if not (fb_ok or tt or tg or bf):
+                if fb_ok is None and not tiktok.configurado() and not telegram.configurado() and not buffer.configurado():
                     resumen("⚠️ No hay ningún destino configurado (Facebook, TikTok o Telegram). Revisa los secretos.")
                 return 2
             g["_publicacion"] = dict(video_id=vid, url=url, tiktok=tt, fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"),
@@ -107,8 +118,10 @@ def corrida(prueba=False):
             os.remove(ruta)
             anotar(dict(fecha_utc=g["_publicacion"]["fecha_utc"], archivo=nombre, id=meta["id"], serie=meta["serie"],
                         parte=meta["parte"], genero=meta["genero"], duracion_s=meta["duracion"], video_id=vid, url=url,
-                        estado="publicado" if fb_ok else "sin facebook", tiktok=tt or "", telegram=tg or ""))
-            destinos = ", ".join(x for x, ok in (("Facebook", fb_ok), ("TikTok (borradores)", tt), ("Telegram", tg)) if ok)
+                        estado="publicado" if fb_ok else "sin facebook", tiktok=tt or bf.get("tiktok", ""), telegram=tg or "",
+                        buffer=" ".join(f"{k}:{v}" for k, v in bf.items())))
+            destinos = ", ".join([x for x, ok in (("Facebook", fb_ok), ("TikTok (borradores)", tt), ("Telegram", tg)) if ok]
+                                 + [f"{k} (Buffer)" for k in bf])
             resumen(f"✅ **{meta['serie']}** parte {meta['parte']} · {meta['duracion']} s → {destinos} {url}")
             return 0
         except facebook.ErrorFacebook as e:
@@ -122,6 +135,16 @@ def corrida(prueba=False):
             anotar(dict(fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"), archivo=nombre, estado=f"fallo: {e}"[:120]))
             resumen(f"⚠️ {nombre} falló al producirse ({e}); se movió a guiones/fallidos y se intenta el siguiente.")
     return 1
+
+
+def limpiar_almacen():
+    if almacen.configurado():
+        try:
+            n = almacen.limpiar(avisar=log)
+            if n:
+                log(f"Almacén: {n} videos viejos borrados")
+        except Exception as e:
+            log(f"aviso: limpieza del almacén falló: {e}")
 
 
 def actualizar_metricas():
@@ -148,4 +171,6 @@ def actualizar_metricas():
 if __name__ == "__main__":
     if "--metricas" in sys.argv:
         sys.exit(actualizar_metricas())
-    sys.exit(corrida(prueba="--prueba" in sys.argv))
+    codigo = corrida(prueba="--prueba" in sys.argv)
+    limpiar_almacen()
+    sys.exit(codigo)

@@ -7,5 +7,17 @@
     "nombre": "Noctexto",
     "usuario": "@noctexto",
     "hashtag": "#noctexto"
+  },
+  "almacen": {
+    "url": "https://jdhjgbasounugtdjuptl.supabase.co",
+    "bucket": "videos",
+    "dias": 3
+  },
+  "buffer": {
+    "canales": [
+      "tiktok",
+      "instagram",
+      "youtube"
+    ]
   }
 }

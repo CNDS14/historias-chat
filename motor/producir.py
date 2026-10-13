@@ -239,5 +239,15 @@ def texto_tiktok(g):
     else:
         lineas.append(f"{c['pregunta']} La parte {c['parte'] + 1} sale mañana.")
     genero = "#suspenso #terror" if g.get("genero") == "suspenso" else "#drama #chisme"
-    lineas.append(f"{marca.hashtag()} #historiasdechat #historias {genero} #storytime")
+    lineas.append(f"{marca.hashtag()} #historiasdechat #historias {genero}")      # TikTok vía Buffer: máx 5 hashtags
     return "\n".join(lineas)
+
+
+def titulo_youtube(g):
+    """Título para YouTube Shorts: el gancho sin emojis, con la parte si es serie."""
+    from .texto import sin_emojis
+    c = cierre_de(g)
+    t = sin_emojis(g["gancho"])
+    if c["total"] > 1:
+        t += f" (Parte {c['parte']}/{c['total']})"
+    return (t + " #shorts")[:100]
