@@ -53,9 +53,9 @@ def _metadata(servicio, titulo):
     return None
 
 
-def publicar(url_video, textos, titulo, avisar=print):
-    """textos: {servicio: texto}. Devuelve {servicio: post_id} de lo que se publicó."""
-    quiero = [s.lower() for s in _cfg().get("canales", ["tiktok", "instagram", "youtube"])]
+def publicar(url_video, textos, titulo, avisar=print, solo=None):
+    """textos: {servicio: texto}. Devuelve ({servicio: post_id}, [errores]). solo: lista de servicios a usar."""
+    quiero = [s.lower() for s in (solo or _cfg().get("canales", ["tiktok", "instagram", "youtube"]))]
     hechos, errores = {}, []
     for cid, servicio, nombre in canales():
         clave = next((q for q in quiero if q in servicio), None)
@@ -81,3 +81,16 @@ def publicar(url_video, textos, titulo, avisar=print):
     if errores:
         avisar("Buffer con errores: " + " | ".join(errores))
     return hechos, errores
+
+
+def estado(post_id):
+    """(status, mensaje_de_error) de un post de Buffer. status en minúsculas: sent, error, sending, scheduled…"""
+    q = 'query { post(input: {id: %s}) { id status sentAt externalLink error { message } } }' % json.dumps(post_id)
+    p = _gql(q)["post"]
+    return (p.get("status") or "").lower(), (p.get("error") or {}).get("message"), p.get("externalLink")
+
+
+def esquema(tipo):
+    """Campos o valores de un tipo del esquema (para depurar si cambia la API)."""
+    q = '{ __type(name: %s) { kind enumValues { name } inputFields { name type { name kind ofType { name } } } } }' % json.dumps(tipo)
+    return _gql(q)["__type"]

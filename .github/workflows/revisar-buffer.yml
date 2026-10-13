@@ -1,0 +1,39 @@
+name: Revisar Buffer
+
+on:
+  schedule:
+    # 40 min después de cada publicación (19:05 y 02:05 UTC) y una revisión extra en la mañana.
+    - cron: "45 19 * * *"
+    - cron: "45 2 * * *"
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Revisar y reintentar
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python herramientas/revisar_buffer.py
+      - name: Guardar el registro
+        if: always()
+        run: |
+          git config user.name "historias-bot"
+          git config user.email "historias-bot@users.noreply.github.com"
+          git add -A registro
+          git diff --cached --quiet || git commit -m "Revisión de Buffer ${{ github.run_number }}"
+          git pull --rebase -q && git push

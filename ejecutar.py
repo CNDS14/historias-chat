@@ -94,6 +94,7 @@ def corrida(prueba=False):
                     bf, err = buffer.publicar(url_pub, textos, producir.titulo_youtube(g), avisar=log)
                     for x in err:
                         resumen(f"⚠️ Buffer: {x}")
+                    pendiente_buffer(nombre, url_pub, textos, producir.titulo_youtube(g), bf)
                 except Exception as e:
                     resumen(f"⚠️ Buffer no recibió {nombre}: {e}")
             if tiktok.configurado() and "tiktok" not in bf:   # borradores solo si Buffer no publicó en TikTok
@@ -135,6 +136,15 @@ def corrida(prueba=False):
             anotar(dict(fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"), archivo=nombre, estado=f"fallo: {e}"[:120]))
             resumen(f"⚠️ {nombre} falló al producirse ({e}); se movió a guiones/fallidos y se intenta el siguiente.")
     return 1
+
+
+def pendiente_buffer(nombre, url_video, textos, titulo, posts):
+    """Deja anotado lo que se mandó a Buffer para que herramientas/revisar_buffer.py confirme y reintente."""
+    ruta = os.path.join(RAIZ, "registro", "buffer.json")
+    datos = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else []
+    datos.append(dict(archivo=nombre, fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"), url_video=url_video,
+                      textos=textos, titulo=titulo, posts=posts, intentos={}, listo={}))
+    json.dump(datos, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def limpiar_almacen():
