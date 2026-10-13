@@ -17,35 +17,19 @@ def out(t):
 
 
 def facebook():
-    pid, tok = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
-    if not (pid and tok):
-        return out("⚪ **Facebook**: faltan secretos (FB_PAGE_ID / FB_PAGE_TOKEN)")
+    tok = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
+    if not tok:
+        return out("⚪ **Facebook**: falta FB_PAGE_TOKEN")
     G = "https://graph.facebook.com/v25.0"
-    def tipo(obj_id):
-        # Solo las páginas tienen el campo "category"; un usuario da error.
-        j = requests.get(f"{G}/{obj_id}", params={"fields": "name,category", "access_token": tok}, timeout=30).json()
-        if "error" in j:
-            j2 = requests.get(f"{G}/{obj_id}", params={"fields": "name", "access_token": tok}, timeout=30).json()
-            if "error" in j2:
-                return None, None, j2["error"].get("message")
-            return j2.get("name"), "user", None
-        return j.get("name"), "page", None
     me = requests.get(f"{G}/me", params={"fields": "id,name", "access_token": tok}, timeout=30).json()
     if "error" in me:
         return out(f"❌ **Facebook**: el token no sirve: {me['error'].get('message')}")
-    tn, tt, _ = tipo(me["id"])
-    out(f"• El token es de **{me.get('name')}** (tipo: {tt or '?'})")
-    n, t, err = tipo(pid)
-    out(f"• FB_PAGE_ID apunta a **{n or '?'}** (tipo: {t or err})")
-    problemas = []
-    if tt != "page":
-        problemas.append("el token es de usuario: usa el access_token que sale junto a la página en me/accounts")
-    if t != "page":
-        problemas.append("FB_PAGE_ID no es la página: usa el id que sale junto a 'Noctexto' en me/accounts")
-    if me.get("id") != pid and tt == "page":
-        problemas.append("el token y el id son de páginas distintas")
-    if problemas:
-        return out("❌ **Facebook**: " + "; ".join(problemas))
+    pag = requests.get(f"{G}/me", params={"fields": "name,category", "access_token": tok}, timeout=30).json()
+    if "error" in pag:
+        return out(f"❌ **Facebook**: el token es de {me.get('name')} (usuario), no de la página. Usa el access_token de Noctexto en me/accounts")
+    pid, n = me["id"], me.get("name")
+    if (os.environ.get("FB_PAGE_ID") or "").strip() != pid:
+        out("• Aviso: FB_PAGE_ID no coincide con la página del token; se ignora y se usa la del token")
     v = requests.get(f"{G}/{pid}/video_reels", params={"access_token": tok, "limit": 1}, timeout=30).json()
     lectura = "puede leer reels ✔" if "error" not in v else f"no puede leer reels ({v['error'].get('message')})"
     out(f"✅ **Facebook**: página **{n}**, token de página correcto · {lectura}")

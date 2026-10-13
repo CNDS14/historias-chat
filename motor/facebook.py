@@ -26,9 +26,15 @@ def _ok(r):
 
 
 def credenciales():
-    pid, tok = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
-    if not pid or not tok:
-        raise ErrorFacebook("Faltan FB_PAGE_ID o FB_PAGE_TOKEN (secretos del repositorio).")
+    """El token de página basta: /me devuelve la propia página, así que su id se toma de ahí
+    (FB_PAGE_ID queda solo de respaldo)."""
+    tok = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
+    if not tok:
+        raise ErrorFacebook("Falta FB_PAGE_TOKEN (secreto del repositorio).")
+    me = requests.get(f"{G}/me", params={"fields": "id", "access_token": tok}, timeout=30).json()
+    pid = me.get("id") or (os.environ.get("FB_PAGE_ID") or "").strip()
+    if not pid:
+        raise ErrorFacebook(f"No se pudo identificar la página: {me.get('error', {}).get('message')}")
     return pid, tok
 
 

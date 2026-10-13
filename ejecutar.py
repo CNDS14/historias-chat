@@ -78,7 +78,7 @@ def corrida(prueba=False):
             # destinos: cada uno se usa si tiene sus secretos; el guion se consume si al menos uno funcionó
             vid = url = ""
             fb_ok = tt = tg = None
-            if os.environ.get("FB_PAGE_ID") and os.environ.get("FB_PAGE_TOKEN"):
+            if os.environ.get("FB_PAGE_TOKEN"):
                 try:
                     vid, url, est = facebook.publicar_reel(mp4, meta["descripcion"], avisar=log)
                     fb_ok = True
