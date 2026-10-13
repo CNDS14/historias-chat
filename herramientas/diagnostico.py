@@ -21,15 +21,30 @@ def facebook():
     if not (pid and tok):
         return out("⚪ **Facebook**: faltan secretos (FB_PAGE_ID / FB_PAGE_TOKEN)")
     G = "https://graph.facebook.com/v25.0"
-    r = requests.get(f"{G}/{pid}", params={"fields": "name,followers_count", "access_token": tok}, timeout=30).json()
-    if "error" in r:
-        return out(f"❌ **Facebook**: {r['error'].get('message')}")
-    me = requests.get(f"{G}/me", params={"access_token": tok}, timeout=30).json()
-    tipo = "token de página ✔" if me.get("id") == pid else f"⚠️ el token es de '{me.get('name')}', no de la página (debe ser el access_token de me/accounts)"
-    # permisos efectivos: intenta leer la lista de videos (requiere pages_read_engagement)
+    def tipo(obj_id):
+        j = requests.get(f"{G}/{obj_id}", params={"metadata": 1, "fields": "name,metadata{type}", "access_token": tok}, timeout=30).json()
+        if "error" in j:
+            return None, None, j["error"].get("message")
+        return j.get("name"), (j.get("metadata") or {}).get("type"), None
+    me = requests.get(f"{G}/me", params={"fields": "id,name", "access_token": tok}, timeout=30).json()
+    if "error" in me:
+        return out(f"❌ **Facebook**: el token no sirve: {me['error'].get('message')}")
+    tn, tt, _ = tipo(me["id"])
+    out(f"• El token es de **{me.get('name')}** (tipo: {tt or '?'})")
+    n, t, err = tipo(pid)
+    out(f"• FB_PAGE_ID apunta a **{n or '?'}** (tipo: {t or err})")
+    problemas = []
+    if tt != "page":
+        problemas.append("el token es de usuario: usa el access_token que sale junto a la página en me/accounts")
+    if t != "page":
+        problemas.append("FB_PAGE_ID no es la página: usa el id que sale junto a 'Noctexto' en me/accounts")
+    if me.get("id") != pid and tt == "page":
+        problemas.append("el token y el id son de páginas distintas")
+    if problemas:
+        return out("❌ **Facebook**: " + "; ".join(problemas))
     v = requests.get(f"{G}/{pid}/video_reels", params={"access_token": tok, "limit": 1}, timeout=30).json()
-    lectura = "lectura de reels ✔" if "error" not in v else f"lectura de reels ❌ ({v['error'].get('message')})"
-    out(f"✅ **Facebook**: página **{r.get('name')}** ({r.get('followers_count', 0)} seguidores) · {tipo} · {lectura}")
+    lectura = "puede leer reels ✔" if "error" not in v else f"no puede leer reels ({v['error'].get('message')})"
+    out(f"✅ **Facebook**: página **{n}**, token de página correcto · {lectura}")
 
 
 def buffer_():
