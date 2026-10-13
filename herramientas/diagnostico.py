@@ -21,7 +21,7 @@ def facebook():
     if not (pid and tok):
         return out("⚪ **Facebook**: faltan secretos (FB_PAGE_ID / FB_PAGE_TOKEN)")
     G = "https://graph.facebook.com/v25.0"
-    r = requests.get(f"{G}/{pid}", params={"fields": "name,username,followers_count,fan_count", "access_token": tok}, timeout=30).json()
+    r = requests.get(f"{G}/{pid}", params={"fields": "name,followers_count", "access_token": tok}, timeout=30).json()
     if "error" in r:
         return out(f"❌ **Facebook**: {r['error'].get('message')}")
     me = requests.get(f"{G}/me", params={"access_token": tok}, timeout=30).json()
@@ -29,7 +29,7 @@ def facebook():
     # permisos efectivos: intenta leer la lista de videos (requiere pages_read_engagement)
     v = requests.get(f"{G}/{pid}/video_reels", params={"access_token": tok, "limit": 1}, timeout=30).json()
     lectura = "lectura de reels ✔" if "error" not in v else f"lectura de reels ❌ ({v['error'].get('message')})"
-    out(f"✅ **Facebook**: página **{r.get('name')}** (@{r.get('username', '—')}, {r.get('followers_count', r.get('fan_count', 0))} seguidores) · {tipo} · {lectura}")
+    out(f"✅ **Facebook**: página **{r.get('name')}** ({r.get('followers_count', 0)} seguidores) · {tipo} · {lectura}")
 
 
 def buffer_():
