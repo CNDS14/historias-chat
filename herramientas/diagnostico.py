@@ -33,6 +33,18 @@ def facebook():
     v = requests.get(f"{G}/{pid}/video_reels", params={"access_token": tok, "limit": 1}, timeout=30).json()
     lectura = "puede leer reels ✔" if "error" not in v else f"no puede leer reels ({v['error'].get('message')})"
     out(f"✅ **Facebook**: página **{n}**, token de página correcto · {lectura}")
+    import csv
+    reg = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "registro", "publicaciones.csv")
+    filas = [r for r in csv.DictReader(open(reg, encoding="utf-8")) if r.get("video_id")] if os.path.exists(reg) else []
+    for r in filas[-3:]:
+        j = requests.get(f"{G}/{r['video_id']}", params={"fields": "status,permalink_url,published,length", "access_token": tok}, timeout=30).json()
+        if "error" in j:
+            out(f"❌ Reel {r['serie']} p{r['parte']}: {j['error'].get('message')}")
+            continue
+        st = j.get("status") or {}
+        fases = " · ".join(f"{k}: {(v or {}).get('status')}" for k, v in st.items() if isinstance(v, dict))
+        ok = st.get("video_status") == "ready" and j.get("published")
+        out(f"{'✅' if ok else '⚠️'} Reel **{r['serie']}** p{r['parte']}: publicado={j.get('published')} · estado={st.get('video_status')} · {fases} · https://www.facebook.com{j.get('permalink_url', '')}")
 
 
 def buffer_():
