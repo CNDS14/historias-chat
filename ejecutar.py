@@ -51,7 +51,7 @@ def resumen(texto):
         open(ruta, "a", encoding="utf-8").write(texto + "\n")
 
 
-def corrida(prueba=False):
+def corrida(prueba=False, respaldo=False):
     cfg = config()
     if not cfg.get("activo", True):
         resumen("⏸️ Sistema en pausa (config.json → activo: false). No se hizo nada.")
@@ -60,6 +60,11 @@ def corrida(prueba=False):
     if publicar:
         hace24 = dt.datetime.utcnow() - dt.timedelta(hours=24)
         recientes = [r for r in registros() if r["estado"] in ("publicado", "sin facebook") and dt.datetime.fromisoformat(r["fecha_utc"]) > hace24]
+        if respaldo:
+            hace10 = dt.datetime.utcnow() - dt.timedelta(hours=10)
+            if any(dt.datetime.fromisoformat(r["fecha_utc"]) > hace10 for r in recientes):
+                resumen("Reloj de respaldo de GitHub: ya se publicó en las últimas 10 h (el reloj principal funciona). Se omite.")
+                return 0
         if len(recientes) >= cfg.get("max_por_dia", 2):
             resumen(f"Ya hay {len(recientes)} publicaciones en las últimas 24 h; tope {cfg.get('max_por_dia', 2)}. Se omite.")
             return 0
@@ -203,6 +208,6 @@ def actualizar_metricas():
 if __name__ == "__main__":
     if "--metricas" in sys.argv:
         sys.exit(actualizar_metricas())
-    codigo = corrida(prueba="--prueba" in sys.argv)
+    codigo = corrida(prueba="--prueba" in sys.argv, respaldo="--respaldo" in sys.argv)
     limpiar_almacen()
     sys.exit(codigo)

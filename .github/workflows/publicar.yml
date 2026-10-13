@@ -2,6 +2,7 @@ name: Publicar historia
 
 on:
   schedule:
+    # Respaldo: el reloj principal es Supabase (pg_cron) porque GitHub retrasa estos horarios varias horas.
     # Horas en UTC. 19:05 UTC = 13:05 en Durango/CDMX; 02:05 UTC = 20:05 del día anterior.
     - cron: "5 19 * * *"
     - cron: "5 2 * * *"
@@ -54,7 +55,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
-        run: python ejecutar.py ${{ inputs.prueba && '--prueba' || '' }}
+        run: python ejecutar.py ${{ inputs.prueba && '--prueba' || '' }} ${{ github.event_name == 'schedule' && '--respaldo' || '' }}
 
       - name: Guardar el video de esta corrida
         if: always()
