@@ -112,5 +112,17 @@
   "#terror",
   "#misterio",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1584531926317012",
+  "url": "https://www.facebook.com/reel/1584531926317012/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-14T22:16:55",
+  "voces": [
+   "es_ES-sharvard-medium:1",
+   "es_MX-ald-medium"
+  ],
+  "fondo": "salto/dia",
+  "tema": "claro"
+ }
 }
