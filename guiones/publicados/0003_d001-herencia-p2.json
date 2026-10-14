@@ -108,5 +108,17 @@
   "#familia",
   "#herencia",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1045052251884650",
+  "url": "https://www.facebook.com/reel/1045052251884650/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-14T07:34:24",
+  "voces": [
+   "es_MX-claude-high",
+   "es_ES-sharvard-medium:1"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "noche"
+ }
 }
