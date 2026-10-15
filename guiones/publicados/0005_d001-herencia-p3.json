@@ -111,5 +111,17 @@
   "#familia",
   "#herencia",
   "#final"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2992143501124185",
+  "url": "https://www.facebook.com/reel/2992143501124185/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-15T22:11:38",
+  "voces": [
+   "es_MX-claude-high",
+   "es_ES-davefx-medium"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
