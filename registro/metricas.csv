@@ -2,3 +2,4 @@ fecha_utc,id,serie,parte,genero,duracion_s,video_id,error
 2026-10-13T04:06:14,d001-herencia-p1,La herencia de la abuela,1,drama,65.9,1722688318822080,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-13T09:21:57,s001-numero-p1,El número que sabía todo,1,suspenso,57.7,1122443006935149,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-14T07:34:24,d001-herencia-p2,La herencia de la abuela,2,drama,69.3,1045052251884650,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
+2026-10-14T22:16:55,s001-numero-p2,El número que sabía todo,2,suspenso,66.5,1584531926317012,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
