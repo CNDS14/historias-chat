@@ -112,5 +112,17 @@
   "#terror",
   "#misterio",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "4556412867906017",
+  "url": "https://www.facebook.com/reel/4556412867906017/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-16T22:05:12",
+  "voces": [
+   "es_ES-sharvard-medium:1",
+   "es_MX-claude-high"
+  ],
+  "fondo": "carrera/atardecer",
+  "tema": "claro"
+ }
 }
