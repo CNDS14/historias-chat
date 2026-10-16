@@ -1,23 +1,5 @@
 [
  {
-  "archivo": "0001_d001-herencia-p1.json",
-  "fecha_utc": "2026-10-13T04:06:14",
-  "url_video": "",
-  "textos": {},
-  "titulo": "",
-  "posts": {
-   "tiktok": "6acdae1d3d6121df403eda1c",
-   "youtube": "6acdae289f22b96ae7f3816b",
-   "instagram": "6acdae2cc210c8c6dd49ae06"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7695998795103931656",
-   "instagram": "https://www.instagram.com/reel/Dea6WwTCAoC/",
-   "youtube": "https://www.youtube.com/shorts/t5sJeP2tTrs"
-  }
- },
- {
   "archivo": "0002_s001-numero-p1.json",
   "fecha_utc": "2026-10-13T09:21:57",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261013-092132-s001-numero-p1.mp4",
