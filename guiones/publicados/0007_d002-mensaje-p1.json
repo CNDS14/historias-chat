@@ -103,5 +103,17 @@
   "#drama",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2588435731579024",
+  "url": "https://www.facebook.com/reel/2588435731579024/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-17T21:27:49",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_ES-davefx-medium"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "rosa"
+ }
 }
