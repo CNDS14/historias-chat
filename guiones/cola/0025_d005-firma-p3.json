@@ -1,0 +1,117 @@
+{
+ "id": "d005-firma-p3",
+ "serie": "Lo que firmó mamá",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Abrí la caja que papá escondía en el armario 📦",
+ "gancho_voz": "Abrí la caja que papá escondía en el armario.",
+ "hora": "21:15",
+ "contacto": {
+  "nombre": "Papá",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Abrí la caja del armario"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá, son recibos de la universidad"
+  },
+  {
+   "de": "yo",
+   "texto": "Míos. Todos los semestres"
+  },
+  {
+   "de": "ellos",
+   "texto": "No debiste abrirla"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por eso perdiste la casa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu beca se cayó en segundo año"
+  },
+  {
+   "de": "ellos",
+   "texto": "No te iba a sacar de la carrera"
+  },
+  {
+   "de": "yo",
+   "texto": "Me dijiste que la beca seguía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y te graduaste. Valió la pena"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá pagó la renta tres años, papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Sin decirte nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que lo sabes?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Siempre lo supe. Me daba vergüenza decírselo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pensé que si nadie hablaba, no pasaba nada",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Ella firmó el divorcio hoy"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé. Le dije que estaba bien"
+  },
+  {
+   "de": "yo",
+   "texto": "¿No vas a hacer nada?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya le debo una casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "No le voy a deber también su libertad"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién falló más?",
+  "accion": "comentar",
+  "opciones": [
+   "Papá, por callar",
+   "Mamá, por irse"
+  ]
+ },
+ "descripcion": "Él perdió la casa por la carrera de su hijo. Ella pagó la renta tres años. Ninguno dijo nada.",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#final"
+ ]
+}

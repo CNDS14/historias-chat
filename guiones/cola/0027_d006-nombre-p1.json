@@ -1,0 +1,113 @@
+{
+ "id": "d006-nombre-p1",
+ "serie": "Mi hermana usó mi nombre",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Un desconocido dice que llevamos 8 meses de novios 😳",
+ "gancho_voz": "Un desconocido dice que llevamos ocho meses de novios.",
+ "hora": "20:12",
+ "contacto": {
+  "nombre": "Andrés",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hoy te vi en la cafetería y fingiste no conocerme"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ocho meses, Valeria"
+  },
+  {
+   "de": "yo",
+   "texto": "Perdón, ¿quién eres?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿En serio? Soy Andrés"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hablamos todos los días desde marzo"
+  },
+  {
+   "de": "yo",
+   "texto": "Nunca te había visto en mi vida"
+  },
+  {
+   "de": "ellos",
+   "texto": "Valeria, no me hagas esto"
+  },
+  {
+   "de": "sistema",
+   "texto": "Andrés envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa soy yo"
+  },
+  {
+   "de": "yo",
+   "texto": "Es la foto de mi perfil. ¿De dónde la sacaste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me la mandaste tú. Con un audio"
+  },
+  {
+   "de": "sistema",
+   "texto": "Andrés envió un audio"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa no es mi voz"
+  },
+  {
+   "de": "yo",
+   "texto": "Se parece, pero no soy yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Claro que eres tú. Me lo mandaste anoche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y tu hermana me dio este número hoy",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Lo alcancé a leer. ¿Mi hermana Elena?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me pidió que no te dijera que fue ella"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrés"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya sé de quién es la voz del audio"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué lo hizo Elena?",
+  "siguiente": "Mañana: Elena da la cara"
+ },
+ "descripcion": "Ocho meses de novios con su nombre y sus fotos. Ella nunca lo había visto… pero conocía la voz del audio.",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#hermanas",
+  "#pareja",
+  "#chat"
+ ]
+}

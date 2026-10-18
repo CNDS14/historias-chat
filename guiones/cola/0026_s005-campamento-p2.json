@@ -1,0 +1,112 @@
+{
+ "id": "s005-campamento-p2",
+ "serie": "La foto del campamento",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Alguien estaba sentado afuera de mi tienda en el campamento 😨",
+ "gancho_voz": "Alguien estaba sentado afuera de mi tienda en el campamento.",
+ "hora": "01:55",
+ "contacto": {
+  "nombre": "Leo 🏕️",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Sigue ahí. Veo su sombra en la lona"
+  },
+  {
+   "de": "yo",
+   "texto": "No se mueve"
+  },
+  {
+   "de": "ellos",
+   "texto": "Quédate quieta. Voy por los demás"
+  },
+  {
+   "de": "yo",
+   "texto": "Apúrate"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofía y Andrés ya están despiertos"
+  },
+  {
+   "de": "ellos",
+   "texto": "La tienda de Mario está abierta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vacía"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, la sombra se levantó"
+  },
+  {
+   "de": "yo",
+   "texto": "Se fue caminando hacia el lago"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya llegamos a tu tienda. No hay nadie"
+  },
+  {
+   "de": "ellos",
+   "texto": "Solo huellas. Descalzas"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario nunca se quita las botas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Van hacia el lago y no regresan"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mario acaba de mandar algo al grupo"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo reenvió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Es mi tienda. Tomada desde el lago"
+  },
+  {
+   "de": "yo",
+   "texto": "Con ustedes tres parados enfrente"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es de hace un minuto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía, en la foto somos tres"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pero aquí afuera somos cuatro"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es el cuarto?",
+  "siguiente": "Mañana: lo que encontraron en el lago"
+ },
+ "descripcion": "Huellas descalzas hacia el lago, una tienda vacía y una foto donde falta alguien que sí está ahí. 😨",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#campamento",
+  "#chat"
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "d005-firma-p1",
+ "serie": "Lo que firmó mamá",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mamá mandó «ya firmé, no me busquen» al grupo y lo borró 😳",
+ "gancho_voz": "Mamá mandó ya firmé, no me busquen, al grupo de la familia y lo borró.",
+ "hora": "07:58",
+ "contacto": {
+  "nombre": "Elena 🌻",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Viste lo que mamá mandó al grupo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo borró en un minuto"
+  },
+  {
+   "de": "yo",
+   "texto": "No. ¿Qué decía?"
+  },
+  {
+   "de": "ellos",
+   "texto": "«Ya firmé. No me busquen»"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Firmó qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No sé. No contesta el teléfono"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá está aquí desayunando conmigo"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que ella salió temprano al mercado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Daniel, el mercado abre a las diez"
+  },
+  {
+   "de": "sistema",
+   "texto": "Elena envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me la mandó la vecina"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es la reja de la casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿VENDIDA?"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá no sabe nada, está tranquilo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace un mes mamá me pidió las escrituras",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Elena. Lo leí antes de que lo borraras"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me hizo jurar que no te diría"
+  },
+  {
+   "de": "yo",
+   "texto": "Espera"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá acaba de leer algo en su celular"
+  },
+  {
+   "de": "yo",
+   "texto": "Se levantó y dijo: «Al fin lo hizo»"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué sabía papá?",
+  "siguiente": "Mañana: mamá por fin contesta"
+ },
+ "descripcion": "Mamá mandó un mensaje y lo borró. La casa amaneció con un letrero de vendida… y papá dijo «al fin lo hizo».",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#mamá",
+  "#chat"
+ ]
+}

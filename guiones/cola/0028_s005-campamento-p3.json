@@ -1,0 +1,116 @@
+{
+ "id": "s005-campamento-p3",
+ "serie": "La foto del campamento",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Buscamos a Mario en el lago del campamento. Esto encontramos 🔦",
+ "gancho_voz": "Buscamos a Mario en el lago del campamento. Esto encontramos.",
+ "hora": "02:20",
+ "contacto": {
+  "nombre": "Leo 🏕️",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿Ya lo encontraron?"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, contéstame"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estamos en el muelle"
+  },
+  {
+   "de": "ellos",
+   "texto": "Aquí están sus botas. Acomodadas"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y él?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ni rastro"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofía dice que el cuarto se quedó atrás de nosotros"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nadie se atreve a voltear"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya se ven las luces del guardabosques"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leído 02:24"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía, Mario está aquí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estaba en el agua, temblando. Está bien"
+  },
+  {
+   "de": "yo",
+   "texto": "Qué alivio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que alguien lo despertó a medianoche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con tu voz"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que lo llamaste desde el lago"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo no salí de mi tienda en toda la noche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "El guardabosques dice que hace diez años acampó aquí un grupo de siete"
+  },
+  {
+   "de": "ellos",
+   "texto": "Solo encontraron a seis"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién era el séptimo?",
+  "accion": "comentar",
+  "opciones": [
+   "Un fantasma",
+   "Una persona real"
+  ]
+ },
+ "descripcion": "Encontraron a Mario en el lago. Dice que alguien lo llamó con la voz de Lucía… y el guardabosques sabía por qué.",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#misterio",
+  "#final"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "d006-nombre-p2",
+ "serie": "Mi hermana usó mi nombre",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hermana usó mi nombre 8 meses con un hombre. La enfrenté 😤",
+ "gancho_voz": "Mi hermana usó mi nombre ocho meses con un hombre. La enfrenté.",
+ "hora": "21:30",
+ "contacto": {
+  "nombre": "Elena 🌙",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Andrés me escribió"
+  },
+  {
+   "de": "yo",
+   "texto": "Ocho meses, Elena. Con mi nombre y mis fotos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Déjame explicarte"
+  },
+  {
+   "de": "yo",
+   "texto": "Explica"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él te escribió a ti primero. Hace un año"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y tú nunca le contestaste"
+  },
+  {
+   "de": "yo",
+   "texto": "Ni me acuerdo de él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo sí. Te escribía cosas bonitas y tú lo ignorabas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Una noche le contesté desde tu celular"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde MI celular?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Luego le pasé mi número y le dije que era tu nuevo número"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué no le dijiste quién eras?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque le gustabas tú. Siempre les gustas tú"
+  },
+  {
+   "de": "yo",
+   "texto": "Elena…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hoy le di tu número para que esto se acabara"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no podía seguir siendo tú"
+  },
+  {
+   "de": "yo",
+   "texto": "Quiere vernos a las dos mañana"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Para qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que se enamoró de la que escribía"
+  },
+  {
+   "de": "yo",
+   "texto": "No de la foto"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Elena merece una oportunidad?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, se la ganó",
+   "No, lo engañó"
+  ]
+ },
+ "descripcion": "Usó el nombre y las fotos de su hermana ocho meses. Ahora él quiere conocer a las dos.",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#hermanas",
+  "#pareja",
+  "#final"
+ ]
+}

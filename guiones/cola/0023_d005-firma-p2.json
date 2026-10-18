@@ -1,0 +1,112 @@
+{
+ "id": "d005-firma-p2",
+ "serie": "Lo que firmó mamá",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mamá vendió la casa sin decirle a nadie. Por fin me contestó 💔",
+ "gancho_voz": "Mamá vendió la casa sin decirle a nadie. Por fin me contestó.",
+ "hora": "10:40",
+ "contacto": {
+  "nombre": "Mamá ❤️",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Mamá, ¿vendiste la casa?"
+  },
+  {
+   "de": "yo",
+   "texto": "Contéstame, por favor"
+  },
+  {
+   "de": "ellos",
+   "texto": "No la vendí yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "La vendió tu papá. Hace tres años"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por unas deudas. Firmó sin decirme"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hoy era el último día para salir"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero si seguimos viviendo ahí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque yo le pagaba la renta al dueño nuevo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cada mes. Con lo de mis costuras"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Tres años pagando renta por tu propia casa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para que ustedes no se enteraran"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y qué firmaste hoy?"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mamá envió un documento"
+  },
+  {
+   "de": "ellos",
+   "texto": "El divorcio"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya me cansé de cuidarle los secretos"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá dice que tú le debes algo a él"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Eso te dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Entonces pregúntale qué guarda en la caja del armario"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué hay en la caja del armario?",
+  "siguiente": "Mañana: abrimos la caja de papá"
+ },
+ "descripcion": "Tres años pagando renta por su propia casa sin que nadie lo supiera. Hoy firmó otra cosa.",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#divorcio",
+  "#chat"
+ ]
+}

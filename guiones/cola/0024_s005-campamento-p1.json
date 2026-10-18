@@ -1,0 +1,125 @@
+{
+ "id": "s005-campamento-p1",
+ "serie": "La foto del campamento",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "En el campamento éramos seis. En la foto salimos siete 📸",
+ "gancho_voz": "En el campamento éramos seis. En la foto salimos siete.",
+ "hora": "01:47",
+ "contacto": {
+  "nombre": "Leo 🏕️",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "No hagas ruido"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Estás despierta?"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí. ¿Qué pasa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mira la foto de la fogata"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cuenta cuántos somos"
+  },
+  {
+   "de": "yo",
+   "texto": "Tú, yo, Mario, Sofía, Andrés, Vale"
+  },
+  {
+   "de": "yo",
+   "texto": "Seis. ¿Qué tiene?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Atrás de Vale. Entre los árboles"
+  },
+  {
+   "de": "yo",
+   "texto": "Es una sombra, Leo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Las sombras no miran a la cámara"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hazle zoom"
+  },
+  {
+   "de": "yo",
+   "texto": "Ay no"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene la cara volteada hacia nosotros"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ahora mira la de medianoche"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Está más cerca"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, esto ya no es chistoso"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mario no está en su tienda",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué borraste eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía, no salgas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde aquí veo tu tienda"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay alguien sentado en la entrada"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién está en su tienda?",
+  "siguiente": "Mañana: quién estaba en la entrada"
+ },
+ "descripcion": "Eran seis amigos en el bosque. En cada foto de la noche aparecía alguien más… cada vez más cerca. 📸",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#campamento",
+  "#chat"
+ ]
+}
