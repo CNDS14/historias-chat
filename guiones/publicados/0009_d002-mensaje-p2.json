@@ -116,5 +116,17 @@
   "#pareja",
   "#sorpresa",
   "#final"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1080351381287645",
+  "url": "https://www.facebook.com/reel/1080351381287645/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-18T21:28:49",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_MX-claude-high"
+  ],
+  "fondo": "carrera/dia",
+  "tema": "rosa"
+ }
 }
