@@ -58,15 +58,21 @@ def corrida(prueba=False, respaldo=False):
         return 0
     publicar = cfg.get("modo", "publicar") == "publicar" and not prueba
     if publicar:
-        hace24 = dt.datetime.utcnow() - dt.timedelta(hours=24)
-        recientes = [r for r in registros() if r["estado"] in ("publicado", "sin facebook") and dt.datetime.fromisoformat(r["fecha_utc"]) > hace24]
-        if respaldo:
-            hace10 = dt.datetime.utcnow() - dt.timedelta(hours=10)
-            if any(dt.datetime.fromisoformat(r["fecha_utc"]) > hace10 for r in recientes):
-                resumen("Reloj de respaldo de GitHub: ya se publicó en las últimas 10 h (el reloj principal funciona). Se omite.")
-                return 0
-        if len(recientes) >= cfg.get("max_por_dia", 2):
-            resumen(f"Ya hay {len(recientes)} publicaciones en las últimas 24 h; tope {cfg.get('max_por_dia', 2)}. Se omite.")
+        # Turnos fijos (UTC). Cada turno publica una sola vez, aunque el disparo llegue tarde
+        # (GitHub retrasa sus horarios) o llegue dos veces (reloj de Supabase + respaldo de GitHub).
+        ahora = dt.datetime.utcnow()
+        turnos = []
+        for hm in cfg.get("turnos_utc", ["19:05", "02:05"]):
+            h, m = map(int, hm.split(":"))
+            t = ahora.replace(hour=h, minute=m, second=0, microsecond=0)
+            turnos.append(t if t <= ahora else t - dt.timedelta(days=1))
+        turno = max(turnos) - dt.timedelta(minutes=10)
+        fechas = [dt.datetime.fromisoformat(r["fecha_utc"]) for r in registros() if r["estado"] in ("publicado", "sin facebook")]
+        if any(f > turno for f in fechas):
+            resumen(f"Este turno (desde {turno:%d/%m %H:%M} UTC) ya se publicó. Se omite.")
+            return 0
+        if sum(f > ahora - dt.timedelta(hours=20) for f in fechas) >= cfg.get("max_por_dia", 2):
+            resumen(f"Ya hay {cfg.get('max_por_dia', 2)} publicaciones en las últimas 20 h. Se omite.")
             return 0
     cola = sorted(glob.glob(os.path.join(COLA, "*.json")))
     if not cola:

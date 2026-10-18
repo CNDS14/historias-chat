@@ -7,7 +7,7 @@ Reglas para quien escribe los guiones (la tarea semanal de Claude). Todo guion e
 y tiene que pasar `python herramientas/validar.py` antes de hacer commit.
 
 ## Qué hacemos
-Historias contadas como conversación de chat, en **español neutro latinoamericano**, para reels de Facebook y TikTok de 60 a 80 s
+Historias contadas como conversación de chat, en **español neutro latinoamericano**, para reels de Facebook y TikTok de 50 a 70 s
 (en TikTok, más de un minuto cuenta para su programa de pagos).
 Dos géneros, alternados en la cola: **drama** (pareja, familia, amistades, herencias, secretos)
 y **suspenso** (números desconocidos, casas, mensajes imposibles, alguien que sabe demasiado).

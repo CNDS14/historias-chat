@@ -1,23 +1,27 @@
 {
-  "activo": true,
-  "modo": "publicar",
-  "max_por_dia": 2,
-  "cola_minima": 16,
-  "marca": {
-    "nombre": "Noctexto",
-    "usuario": "@noctexto",
-    "hashtag": "#noctexto"
-  },
-  "almacen": {
-    "url": "https://jdhjgbasounugtdjuptl.supabase.co",
-    "bucket": "videos",
-    "dias": 3
-  },
-  "buffer": {
-    "canales": [
-      "tiktok",
-      "instagram",
-      "youtube"
-    ]
-  }
+ "activo": true,
+ "modo": "publicar",
+ "max_por_dia": 2,
+ "cola_minima": 16,
+ "marca": {
+  "nombre": "Noctexto",
+  "usuario": "@noctexto",
+  "hashtag": "#noctexto"
+ },
+ "almacen": {
+  "url": "https://jdhjgbasounugtdjuptl.supabase.co",
+  "bucket": "videos",
+  "dias": 3
+ },
+ "buffer": {
+  "canales": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ]
+ },
+ "turnos_utc": [
+  "19:05",
+  "02:05"
+ ]
 }
