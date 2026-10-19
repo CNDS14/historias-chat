@@ -104,5 +104,17 @@
   "#suegra",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1619349299890751",
+  "url": "https://www.facebook.com/reel/1619349299890751/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-19T22:56:40",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_ES-sharvard-medium:1"
+  ],
+  "fondo": "salto/dia",
+  "tema": "rosa"
+ }
 }
