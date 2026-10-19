@@ -100,5 +100,17 @@
   "#misterio",
   "#terror",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1643723190429466",
+  "url": "https://www.facebook.com/reel/1643723190429466/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-19T07:44:56",
+  "voces": [
+   "es_ES-sharvard-medium:1",
+   "es_ES-davefx-medium"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "verde"
+ }
 }
