@@ -112,5 +112,17 @@
   "#familia",
   "#cuñado",
   "#final"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1483758623596398",
+  "url": "https://www.facebook.com/reel/1483758623596398/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-20T22:18:00",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_ES-davefx-medium"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "rosa"
+ }
 }
