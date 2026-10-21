@@ -99,5 +99,17 @@
   "#misterio",
   "#terror",
   "#final"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2054211795275710",
+  "url": "https://www.facebook.com/reel/2054211795275710/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-21T07:31:59",
+  "voces": [
+   "es_ES-sharvard-medium:1",
+   "es_ES-davefx-medium"
+  ],
+  "fondo": "salto/dia",
+  "tema": "verde"
+ }
 }
