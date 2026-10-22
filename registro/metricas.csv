@@ -13,3 +13,5 @@ fecha_utc,id,serie,parte,genero,duracion_s,video_id,error
 2026-10-20T07:29:25,s002-renta-p2,El departamento rentado,2,suspenso,66.2,1483617860634003,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-20T22:18:00,d003-suegra-p2,El dinero de la suegra,2,drama,57.8,1483758623596398,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-21T07:31:59,s002-renta-p3,El departamento rentado,3,suspenso,61.1,2054211795275710,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
+2026-10-21T22:19:30,d004-boda-p1,La boda de Sofi,1,drama,54.2,2145186332873872,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
+2026-10-22T07:36:25,s003-papa-p1,El número de mi papá,1,suspenso,64.3,2136641450287531,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
