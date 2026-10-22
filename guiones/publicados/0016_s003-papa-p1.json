@@ -108,5 +108,17 @@
   "#misterio",
   "#papá",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2136641450287531",
+  "url": "https://www.facebook.com/reel/2136641450287531/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-22T07:36:25",
+  "voces": [
+   "es_ES-sharvard-medium:1",
+   "es_MX-claude-high"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "noche"
+ }
 }
