@@ -108,5 +108,17 @@
   "#misterio",
   "#señales",
   "#final"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "3678421735665659",
+  "url": "https://www.facebook.com/reel/3678421735665659/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-23T22:04:34",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_MX-ald-medium"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "noche"
+ }
 }
