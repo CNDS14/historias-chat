@@ -108,5 +108,17 @@
   "#boda",
   "#amigas",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1110693671365026",
+  "url": "https://www.facebook.com/reel/1110693671365026/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-23T07:36:36",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_ES-sharvard-medium:1"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "rosa"
+ }
 }
