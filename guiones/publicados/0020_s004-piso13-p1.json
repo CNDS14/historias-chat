@@ -103,5 +103,17 @@
   "#terror",
   "#oficina",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2460748154453931",
+  "url": "https://www.facebook.com/reel/2460748154453931/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-24T21:34:59",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_ES-davefx-medium"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "verde"
+ }
 }
