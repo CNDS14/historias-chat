@@ -1,0 +1,128 @@
+{
+ "id": "d008-boleto-p2",
+ "serie": "El boleto de los lunes",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "La esposa de mi amigo se quedó el boleto que ganamos juntos 😤",
+ "gancho_voz": "La esposa de mi amigo se quedó el boleto que ganamos juntos.",
+ "hora": "09:05",
+ "contacto": {
+  "nombre": "Andrés 🍀",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Tengo foto del boleto con mi letra"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya se la mandé a un abogado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofía, espera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía te quiere dar tu mitad"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Así de fácil?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con una condición"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuál?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que no me vuelvas a hablar nunca"
+  },
+  {
+   "de": "ellos",
+   "texto": "La condición la puso ella, no yo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Encontró nuestros mensajes de los lunes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nueve años de mensajes"
+  },
+  {
+   "de": "yo",
+   "texto": "Son números de lotería, Andrés"
+  },
+  {
+   "de": "yo",
+   "texto": "Y chistes. Y lo de mi papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Nunca hubo nada más"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella leyó otra cosa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué cosa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que yo te quiero",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Eso lo borraste muy tarde"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía tiene razón, Sofía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace nueve años"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué va a contestar Sofía?",
+  "siguiente": "Mañana: la respuesta de Sofía"
+ },
+ "descripcion": "La esposa de su amigo le ofrece su mitad del premio… si nunca le vuelve a hablar. Y él confesó por qué. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#amistad",
+  "#chat"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "d008-boleto-p3",
+ "serie": "El boleto de los lunes",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi mejor amigo me confesó que me ama. Su esposa tiene el boleto 💔",
+ "gancho_voz": "Mi mejor amigo me confesó que me ama. Su esposa tiene el boleto.",
+ "hora": "23:10",
+ "contacto": {
+  "nombre": "Andrés 🍀",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Andrés, lo pensé todo el día"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo no siento lo mismo"
+  },
+  {
+   "de": "yo",
+   "texto": "Nunca lo sentí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé. Siempre lo supe"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso nunca dije nada"
+  },
+  {
+   "de": "yo",
+   "texto": "Entonces dile a Lucía que no tiene nada que temer"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya se lo dije"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me cree"
+  },
+  {
+   "de": "yo",
+   "texto": "Quédense el boleto"
+  },
+  {
+   "de": "yo",
+   "texto": "No voy a perder nueve años por dinero"
+  },
+  {
+   "de": "ellos",
+   "texto": "No, Sofía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le dije a Lucía que te doy tu mitad de la mía"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y ella?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que si lo hago, se va"
+  },
+  {
+   "de": "yo",
+   "texto": "No me pongas a mí en medio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estás en medio desde el sábado"
+  },
+  {
+   "de": "sistema",
+   "texto": "Andrés envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Es un boleto nuevo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Del sábado que viene. Con nuestros números"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya pagué los dos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tú decides si lo jugamos juntos o no"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Sofía debe aceptar su mitad?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, es suya",
+   "No, que renuncie"
+  ]
+ },
+ "descripcion": "Ganaron la lotería juntos. Si ella cobra su parte, el matrimonio de su mejor amigo se acaba. 🍀",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#amistad",
+  "#chat"
+ ]
+}

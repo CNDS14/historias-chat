@@ -1,0 +1,115 @@
+{
+ "id": "s007-futuro-p3",
+ "serie": "Mi número del futuro",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi número del futuro no quería que me casara. Ya sé quién es 😤",
+ "gancho_voz": "Mi número del futuro no quería que me casara. Ya sé quién es.",
+ "hora": "18:20",
+ "contacto": {
+  "nombre": "Mi número 📱",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya sé quién eres"
+  },
+  {
+   "de": "yo",
+   "texto": "No eres yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Ah, sí?"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo que borraste anoche. Solo Marta estaba en el lago"
+  },
+  {
+   "de": "yo",
+   "texto": "Y Marta trabaja en la empresa del elevador"
+  },
+  {
+   "de": "yo",
+   "texto": "Estaba con mamá anoche"
+  },
+  {
+   "de": "yo",
+   "texto": "Y tiene un chip de mi línea. Mismo plan familiar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Elena"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. Soy yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Perdóname, hermana"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo del elevador fue para que te creyera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Necesitaba que me creyeras"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué no quieres que me case?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque Daniel fue mi novio antes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dos años. En secreto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nunca te lo dije porque te vi feliz"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué ahora?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque anoche me escribió a mí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me preguntó si te pedía matrimonio a ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "O si volvía conmigo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Elena debe casarse con Daniel?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, que se case",
+   "No, que lo deje"
+  ]
+ },
+ "descripcion": "No era su número del futuro: era su hermana. Y tenía una razón para que no se casara con Daniel. 💔",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#hermanas",
+  "#chat"
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "s006-dormido-p1",
+ "serie": "Dormido a mi lado",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi esposo me pidió que le abriera. Estaba dormido a mi lado 😨",
+ "gancho_voz": "Mi esposo me pidió que le abriera. Estaba dormido a mi lado.",
+ "hora": "02:41",
+ "contacto": {
+  "nombre": "Daniel ❤️",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Amor, ábreme"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se me olvidaron las llaves"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel, estás aquí. Estás roncando a mi lado"
+  },
+  {
+   "de": "ellos",
+   "texto": "No es gracioso. Hace frío"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy en la puerta de enfrente"
+  },
+  {
+   "de": "sistema",
+   "texto": "Daniel envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa es nuestra puerta"
+  },
+  {
+   "de": "yo",
+   "texto": "Con la luz del porche prendida"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel, me estás asustando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. Ábreme ya"
+  },
+  {
+   "de": "yo",
+   "texto": "Espera"
+  },
+  {
+   "de": "yo",
+   "texto": "Voy a despertarlo. O a ti. Ya no sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "¡NO!"
+  },
+  {
+   "de": "ellos",
+   "texto": "No lo despiertes"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque el de la cama no es tu esposo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué borraste eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía, escúchame"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sal del cuarto despacio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y no prendas la luz"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel"
+  },
+  {
+   "de": "yo",
+   "texto": "Acaba de dejar de roncar"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién está en la cama?",
+  "siguiente": "Mañana: quién estaba en la puerta"
+ },
+ "descripcion": "A las 2:41 su esposo le pidió que le abriera la puerta. Pero él estaba dormido a su lado… 😨",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#pareja",
+  "#chat"
+ ]
+}

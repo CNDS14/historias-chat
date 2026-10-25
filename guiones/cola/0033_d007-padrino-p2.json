@@ -1,0 +1,116 @@
+{
+ "id": "d007-padrino-p2",
+ "serie": "El padrino",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hermano se casa con mi ex y me quiere de padrino 💍",
+ "gancho_voz": "Mi hermano se casa con mi ex y me quiere de padrino.",
+ "hora": "21:32",
+ "contacto": {
+  "nombre": "Leo 🤵",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Fue contigo, Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "Valeria me engañó contigo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Sabías que yo lo sabía?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde el día que te fuiste de la casa sin decir nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nunca se lo contaste a nadie"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ni a mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Para que mamá no te viera como yo te vi"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso te quiero de padrino"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Para qué? ¿Para que lo vean todos?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para pedirte perdón delante de todos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Valeria quería verte para lo mismo"
+  },
+  {
+   "de": "yo",
+   "texto": "Tres años, Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "Tres Navidades sin hablarnos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé. Mamá llora cada diciembre"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué es esto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La invitación. Todavía no la mando a imprimir"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu nombre va arriba del mío"
+  },
+  {
+   "de": "ellos",
+   "texto": "Si no vas, no me caso"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Mario debe ser el padrino?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, que vaya",
+   "No, que no vaya"
+  ]
+ },
+ "descripcion": "Su ex lo engañó con su hermano. Ahora se casan y el hermano solo se casa si él es el padrino. 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#hermanos",
+  "#boda",
+  "#chat"
+ ]
+}

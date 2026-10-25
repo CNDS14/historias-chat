@@ -1,0 +1,120 @@
+{
+ "id": "d008-boleto-p1",
+ "serie": "El boleto de los lunes",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Ganamos la lotería con mi mejor amigo. Dejó de contestarme 🍀",
+ "gancho_voz": "Ganamos la lotería con mi mejor amigo. Dejó de contestarme.",
+ "hora": "22:41",
+ "contacto": {
+  "nombre": "Andrés 🍀",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "ANDRÉS"
+  },
+  {
+   "de": "yo",
+   "texto": "Salieron nuestros números"
+  },
+  {
+   "de": "yo",
+   "texto": "Los seis. Los de siempre"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué no me contestas?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya vi, Sofía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy pensando"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Pensando qué? Llevamos nueve años jugando juntos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Este sábado no pusiste tu parte"
+  },
+  {
+   "de": "yo",
+   "texto": "Te dije que te la daba el lunes"
+  },
+  {
+   "de": "yo",
+   "texto": "Como siempre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pero Lucía dice que entonces el boleto es solo mío"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y tú qué dices?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que nunca me fallaste en nueve años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pero el boleto ya no lo tengo yo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Te vi borrarlo. ¿Quién lo tiene?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se fue a casa de su mamá con él"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrés, atrás tiene mi letra"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo anoté los números"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le pegó su nombre encima"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Andrés va a defenderla?",
+  "siguiente": "Mañana: lo que pide Lucía"
+ },
+ "descripcion": "Nueve años jugando los mismos números con su mejor amigo. Ganaron… y la esposa de él se quedó el boleto. 🍀",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#amistad",
+  "#chat"
+ ]
+}

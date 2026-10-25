@@ -1,0 +1,116 @@
+{
+ "id": "s007-futuro-p2",
+ "serie": "Mi número del futuro",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi propio número me dijo que no subiera al elevador. Tenía razón 😶",
+ "gancho_voz": "Mi propio número me dijo que no subiera al elevador. Tenía razón.",
+ "hora": "08:10",
+ "contacto": {
+  "nombre": "Mi número 📱",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Estoy frente al elevador"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario me está deteniendo la puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Escalera, Elena"
+  },
+  {
+   "de": "yo",
+   "texto": "Voy a parecer loca"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mejor loca"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya llegué al piso 9 por la escalera"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay gritos en el pasillo"
+  },
+  {
+   "de": "yo",
+   "texto": "El elevador se trabó entre dos pisos"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario está adentro. Está bien, pero asustado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te lo dije"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién eres en serio?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Soy tú. Y hoy falta la segunda"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuál segunda?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Daniel va a pasar por ti a la salida"
+  },
+  {
+   "de": "ellos",
+   "texto": "No te subas a su auto"
+  },
+  {
+   "de": "yo",
+   "texto": "Es mi novio. Me voy con él todos los días"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hoy te va a pedir que te cases con él",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Lo vi. ¿Y eso qué tiene de malo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Todo"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya son las seis. Me está esperando abajo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Si le dices que sí, no te vuelvo a escribir"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué no quiere a Daniel?",
+  "siguiente": "Mañana: quién le escribe de verdad"
+ },
+ "descripcion": "Su propio número acertó lo del elevador. Ahora le advierte que no acepte la propuesta de su novio… 💍",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#chat"
+ ]
+}

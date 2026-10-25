@@ -1,0 +1,121 @@
+{
+ "id": "d007-padrino-p1",
+ "serie": "El padrino",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hermano me pidió ser su padrino. La novia es mi ex 😳",
+ "gancho_voz": "Mi hermano me pidió ser su padrino. La novia es mi ex.",
+ "hora": "21:15",
+ "contacto": {
+  "nombre": "Leo 🤵",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Necesito que seas mi padrino"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me caso en junio"
+  },
+  {
+   "de": "yo",
+   "texto": "¿QUÉ?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo tienes novia?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace un año"
+  },
+  {
+   "de": "ellos",
+   "texto": "No te dije porque la conoces"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "Es Valeria"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi Valeria. Cinco años, Leo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya pasaron tres desde que terminaron"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella me pidió que te preguntara"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que si tú no estás, no se casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué le importa tanto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Quiere verte a solas antes de la boda",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Ya vi lo que borraste"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mario, dime la verdad"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Por qué terminaron?"
+  },
+  {
+   "de": "yo",
+   "texto": "Ella no me dejó, Leo. Yo la dejé"
+  },
+  {
+   "de": "yo",
+   "texto": "Me engañaba"
+  },
+  {
+   "de": "yo",
+   "texto": "Con alguien de la familia"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Con quién lo engañaba?",
+  "siguiente": "Mañana: el nombre que nadie dijo"
+ },
+ "descripcion": "Su hermano se casa con su ex y lo quiere de padrino. Ella pidió verlo a solas antes de la boda… 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#hermanos",
+  "#boda",
+  "#chat"
+ ]
+}

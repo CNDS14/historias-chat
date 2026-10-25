@@ -1,0 +1,120 @@
+{
+ "id": "s006-dormido-p2",
+ "serie": "Dormido a mi lado",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi esposo escribía desde la puerta. Pero dormía conmigo 😶",
+ "gancho_voz": "Mi esposo escribía desde la puerta. Pero dormía conmigo.",
+ "hora": "02:46",
+ "contacto": {
+  "nombre": "Daniel ❤️",
+  "voz": "m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Se levantó de la cama"
+  },
+  {
+   "de": "yo",
+   "texto": "Está parado junto a la puerta del cuarto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Enciérrate en el baño. Ya"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya estoy adentro"
+  },
+  {
+   "de": "yo",
+   "texto": "Me está tocando"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice: amor, ¿con quién hablas a esta hora?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No le contestes"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que perdió su celular hoy en el gimnasio"
+  },
+  {
+   "de": "yo",
+   "texto": "Que no lo tiene desde la tarde"
+  },
+  {
+   "de": "yo",
+   "texto": "Espera"
+  },
+  {
+   "de": "yo",
+   "texto": "Entonces tú no eres Daniel"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ábreme y te explico"
+  },
+  {
+   "de": "sistema",
+   "texto": "Lucía llamó a emergencias"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Por qué hiciste eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo solo quería conocerte en persona"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo sabes mi nombre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llevo un mes leyendo tus mensajes con él"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya llegó la patrulla. Afuera no hay nadie"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero dejó algo en la puerta"
+  },
+  {
+   "de": "yo",
+   "texto": "La llave de repuesto"
+  },
+  {
+   "de": "yo",
+   "texto": "La que escondíamos en la maceta"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Deben mudarse de esa casa?",
+  "accion": "comentar",
+  "opciones": [
+   "Sí, mudarse ya",
+   "No, quedarse"
+  ]
+ },
+ "descripcion": "El que escribía desde la puerta tenía el celular de su esposo… y la llave de su casa desde hace un mes. 🔑",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#terror",
+  "#pareja",
+  "#chat"
+ ]
+}

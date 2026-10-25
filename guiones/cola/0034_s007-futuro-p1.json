@@ -1,0 +1,124 @@
+{
+ "id": "s007-futuro-p1",
+ "serie": "Mi número del futuro",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi propio número me escribió: no subas mañana al elevador 📱",
+ "gancho_voz": "Mi propio número me escribió: no subas mañana al elevador.",
+ "hora": "23:58",
+ "contacto": {
+  "nombre": "Mi número 📱",
+  "voz": "f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "No subas al elevador mañana a las 8:14"
+  },
+  {
+   "de": "ellos",
+   "texto": "Usa la escalera"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién eres?"
+  },
+  {
+   "de": "yo",
+   "texto": "Este es mi número"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé. Soy tú"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te escribo desde el martes"
+  },
+  {
+   "de": "yo",
+   "texto": "Hoy es lunes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso"
+  },
+  {
+   "de": "yo",
+   "texto": "Muy chistoso. Alguien clonó mi línea"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá te va a llamar en un minuto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Va a decir que soñó con la abuela"
+  },
+  {
+   "de": "sistema",
+   "texto": "Llamada de Mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Me dijo que soñó con la abuela"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo sabías?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque ya lo viví"
+  },
+  {
+   "de": "yo",
+   "texto": "Dime algo que solo yo sepa"
+  },
+  {
+   "de": "ellos",
+   "texto": "La cicatriz de tu rodilla no fue de la bici"
+  },
+  {
+   "de": "ellos",
+   "texto": "Fue el día del lago"
+  },
+  {
+   "de": "yo",
+   "texto": "Nunca se lo conté a nadie"
+  },
+  {
+   "de": "ellos",
+   "texto": "Solo Marta estaba ahí",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué borraste eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mañana a las 8:14, Elena"
+  },
+  {
+   "de": "ellos",
+   "texto": "Si subes, ya no te puedo escribir"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué pasa a las 8:14?",
+  "siguiente": "Mañana: lo que pasó en el elevador"
+ },
+ "descripcion": "Su propio número le escribió a medianoche. Sabía lo que iba a pasar… y un secreto que nunca le contó a nadie. 📱",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#chat"
+ ]
+}
