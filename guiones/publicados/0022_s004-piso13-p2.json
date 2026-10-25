@@ -116,5 +116,17 @@
   "#terror",
   "#oficina",
   "#final"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1112124258191438",
+  "url": "https://www.facebook.com/reel/1112124258191438/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-25T21:43:49",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_MX-ald-medium"
+  ],
+  "fondo": "salto/neon",
+  "tema": "verde"
+ }
 }
