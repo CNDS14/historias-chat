@@ -109,5 +109,17 @@
   "#familia",
   "#mamá",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2994070684278306",
+  "url": "https://www.facebook.com/reel/2994070684278306/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-25T07:36:20",
+  "voces": [
+   "es_ES-davefx-medium",
+   "es_AR-daniela-high"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "noche"
+ }
 }
