@@ -1,49 +1,5 @@
 [
  {
-  "archivo": "0015_d004-boda-p1.json",
-  "fecha_utc": "2026-10-21T22:19:30",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261021-221904-d004-boda-p1.mp4",
-  "textos": {
-   "tiktok": "Mi mejor amiga me escribió una hora antes de su boda 😳\nParte 1/3 · La boda de Sofi\n¿Qué esconde el regalo? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Parte 1 de 3 · La boda de Sofi\n\nUna hora antes de su boda leyó un mensaje en el celular de él…\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #boda #amigas #chat",
-   "youtube": "Parte 1 de 3 · La boda de Sofi\n\nUna hora antes de su boda leyó un mensaje en el celular de él…\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #boda #amigas #chat"
-  },
-  "titulo": "Mi mejor amiga me escribió una hora antes de su boda (Parte 1/3) #shorts",
-  "posts": {
-   "tiktok": "6ad93a5a8039195b12f64f7b",
-   "youtube": "6ad93a650a3831ab431e7ed8",
-   "instagram": "6ad93a685f3d7faf0bf0707b"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7699247344495201588",
-   "instagram": "https://www.instagram.com/reel/DexdwuVDuO0/",
-   "youtube": "https://www.youtube.com/shorts/jtJ6QzMI7kA"
-  }
- },
- {
-  "archivo": "0016_s003-papa-p1.json",
-  "fecha_utc": "2026-10-22T07:36:25",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261022-073559-s003-papa-p1.mp4",
-  "textos": {
-   "tiktok": "El número de mi papá me escribió. Murió hace dos años 🕯️\nParte 1/2 · El número de mi papá\n¿Le harías caso a tu papá? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Parte 1 de 2 · El número de mi papá\n\nUn número dado de baja, un apodo que nadie más conocía y una advertencia… 🕯️\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #papá #chat",
-   "youtube": "Parte 1 de 2 · El número de mi papá\n\nUn número dado de baja, un apodo que nadie más conocía y una advertencia… 🕯️\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #papá #chat"
-  },
-  "titulo": "El número de mi papá me escribió. Murió hace dos años (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6ad9bce1267e7bcd680a8068",
-   "youtube": "6ad9bcec39398ed1d9ff937d",
-   "instagram": "6ad9bcef39398ed1d9ff93ef"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7699392660418710790",
-   "instagram": "https://www.instagram.com/reel/Deydf-qD38L/",
-   "youtube": "https://www.youtube.com/shorts/qJT6FApmmh0"
-  }
- },
- {
   "archivo": "0017_d004-boda-p2.json",
   "fecha_utc": "2026-10-23T07:36:36",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261023-073611-d004-boda-p2.mp4",
@@ -147,6 +103,10 @@
    "instagram": "6addb1698b3d437ddcf7b709"
   },
   "intentos": {},
-  "listo": {}
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7700505971734449460",
+   "instagram": "https://www.instagram.com/reel/De6L34Qv-J2/",
+   "youtube": "https://www.youtube.com/shorts/mHiFgnu0M0U"
+  }
  }
 ]
