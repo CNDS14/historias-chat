@@ -121,5 +121,17 @@
   "#terror",
   "#campamento",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1135552372462297",
+  "url": "https://www.facebook.com/reel/1135552372462297/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-26T23:09:25",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_ES-davefx-medium"
+  ],
+  "fondo": "carrera/dia",
+  "tema": "verde"
+ }
 }
