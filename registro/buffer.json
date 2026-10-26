@@ -1,27 +1,5 @@
 [
  {
-  "archivo": "0017_d004-boda-p2.json",
-  "fecha_utc": "2026-10-23T07:36:36",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261023-073611-d004-boda-p2.mp4",
-  "textos": {
-   "tiktok": "Abrimos el regalo que el novio escondía antes de la boda 🎁\nParte 2/3 · La boda de Sofi\n¿Se va a casar Sofi? La parte 3 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Parte 2 de 3 · La boda de Sofi\n\nEl regalo era perfecto… pero ella descubrió otra cosa en esa terminal.\n\n👉 La parte 3 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #boda #amigas #chat",
-   "youtube": "Parte 2 de 3 · La boda de Sofi\n\nEl regalo era perfecto… pero ella descubrió otra cosa en esa terminal.\n\n👉 La parte 3 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #boda #amigas #chat"
-  },
-  "titulo": "Abrimos el regalo que el novio escondía antes de la boda (Parte 2/3) #shorts",
-  "posts": {
-   "tiktok": "6adb0e6d05fef8cb0a2cbfc2",
-   "youtube": "6adb0e770b4dd2dd0c098ac6",
-   "instagram": "6adb0e7a672070330b7ef290"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7699763006053420294",
-   "instagram": "https://www.instagram.com/reel/De1CYAbFX_F/",
-   "youtube": "https://www.youtube.com/shorts/uXv1L509qk4"
-  }
- },
- {
   "archivo": "0018_s003-papa-p2.json",
   "fecha_utc": "2026-10-23T22:04:34",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261023-220408-s003-papa-p2.mp4",
@@ -147,6 +125,10 @@
    "instagram": "6adf056f02196c238e5c3de9"
   },
   "intentos": {},
-  "listo": {}
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7700879260621245702",
+   "instagram": "https://www.instagram.com/reel/De8x5dZuur_/",
+   "youtube": "https://www.youtube.com/shorts/jUN0yzMVVrE"
+  }
  }
 ]
