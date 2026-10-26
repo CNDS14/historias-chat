@@ -108,5 +108,17 @@
   "#familia",
   "#divorcio",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1643796397345057",
+  "url": "https://www.facebook.com/reel/1643796397345057/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-26T07:47:05",
+  "voces": [
+   "es_MX-ald-medium",
+   "es_ES-sharvard-medium:1"
+  ],
+  "fondo": "carrera/atardecer",
+  "tema": "noche"
+ }
 }
