@@ -22,3 +22,5 @@ fecha_utc,id,serie,parte,genero,duracion_s,video_id,error
 2026-10-25T07:36:20,d005-firma-p1,Lo que firmó mamá,1,drama,56.6,2994070684278306,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-25T21:43:49,s004-piso13-p2,El piso 13,2,suspenso,63.7,1112124258191438,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-26T07:47:05,d005-firma-p2,Lo que firmó mamá,2,drama,61.7,1643796397345057,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
+2026-10-26T23:09:25,s005-campamento-p1,La foto del campamento,1,suspenso,55.1,1135552372462297,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
+2026-10-27T07:46:20,d005-firma-p3,Lo que firmó mamá,3,drama,63.5,2127590144537596,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
