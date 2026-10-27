@@ -108,5 +108,17 @@
   "#terror",
   "#campamento",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1499971048635935",
+  "url": "https://www.facebook.com/reel/1499971048635935/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-27T22:58:25",
+  "voces": [
+   "es_ES-sharvard-medium:1",
+   "es_MX-claude-high"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "verde"
+ }
 }
