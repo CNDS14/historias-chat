@@ -1,27 +1,5 @@
 [
  {
-  "archivo": "0019_d004-boda-p3.json",
-  "fecha_utc": "2026-10-24T07:16:31",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261024-071604-d004-boda-p3.mp4",
-  "textos": {
-   "tiktok": "Mi mejor amiga llegó a su boda… para decir que no 💍\nParte 3/3 · La boda de Sofi\n¿Hizo bien Sofi? 1: Sí, muy bien · 2: No, se equivocó\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Parte 3 de 3 · La boda de Sofi\n\nLlegó a la iglesia… y frente a todos dijo que no. Esto pasó esa noche.\n\n👇 Comenta 1 si: Sí, muy bien · 2 si: No, se equivocó\n\n#noctexto #historias #drama #boda #amigas #final",
-   "youtube": "Parte 3 de 3 · La boda de Sofi\n\nLlegó a la iglesia… y frente a todos dijo que no. Esto pasó esa noche.\n\n👇 Comenta 1 si: Sí, muy bien · 2 si: No, se equivocó\n\n#noctexto #historias #drama #boda #amigas #final"
-  },
-  "titulo": "Mi mejor amiga llegó a su boda… para decir que no (Parte 3/3) #shorts",
-  "posts": {
-   "tiktok": "6adc5b378b3d437ddca772e8",
-   "youtube": "6adc5b423d5b27036b70bdfe",
-   "instagram": "6adc5b44bd33ce99c30e7416"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7700129778015325460",
-   "instagram": "https://www.instagram.com/reel/De3kz80BDe-/",
-   "youtube": "https://www.youtube.com/shorts/2yR5GW-WIOU"
-  }
- },
- {
   "archivo": "0020_s004-piso13-p1.json",
   "fecha_utc": "2026-10-24T21:34:59",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261024-213433-s004-piso13-p1.mp4",
@@ -147,6 +125,10 @@
    "instagram": "6ae056c27724fdcea6deae02"
   },
   "intentos": {},
-  "listo": {}
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7701250095563558196",
+   "instagram": "https://www.instagram.com/reel/De_WpLYg9Nc/",
+   "youtube": "https://www.youtube.com/shorts/u257K6FYGGA"
+  }
  }
 ]
