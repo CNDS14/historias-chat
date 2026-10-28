@@ -24,3 +24,5 @@ fecha_utc,id,serie,parte,genero,duracion_s,video_id,error
 2026-10-26T07:47:05,d005-firma-p2,Lo que firmó mamá,2,drama,61.7,1643796397345057,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-26T23:09:25,s005-campamento-p1,La foto del campamento,1,suspenso,55.1,1135552372462297,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
 2026-10-27T07:46:20,d005-firma-p3,Lo que firmó mamá,3,drama,63.5,2127590144537596,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
+2026-10-27T22:58:25,s005-campamento-p2,La foto del campamento,2,suspenso,59.0,1499971048635935,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
+2026-10-28T08:23:13,d006-nombre-p1,Mi hermana usó mi nombre,1,drama,61.7,1767466334361105,OAuthException 200: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
