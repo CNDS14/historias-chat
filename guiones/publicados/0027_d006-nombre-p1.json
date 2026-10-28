@@ -109,5 +109,17 @@
   "#hermanas",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1767466334361105",
+  "url": "https://www.facebook.com/reel/1767466334361105/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-28T08:23:13",
+  "voces": [
+   "es_ES-sharvard-medium:1",
+   "es_MX-ald-medium"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "noche"
+ }
 }
