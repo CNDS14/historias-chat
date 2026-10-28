@@ -49,7 +49,7 @@ Guadalajara, Bogotá, Lima, Buenos Aires, Miami o Madrid.
   "final": {"pregunta": "¿Por qué no llegó a la iglesia?",          // parte intermedia
             "siguiente": "Mañana: lo que decía el mensaje"},
   // en la última parte: {"pregunta": "¿Hizo bien Sofi?", "accion": "comentar", "opciones": ["Sí, muy bien", "No, se equivocó"]}
-  "descripcion": "Texto del post: 1–2 frases que repiten la intriga. El sistema agrega solo la línea de 'Parte X de Y', la de la parte siguiente o la de votar 1/2.",
+  "descripcion": "Texto del post: 1–2 frases que repiten la intriga. El sistema arma el post así: gancho (primera línea, lo único que se ve sin 'ver más'), esta descripción, la pregunta del final invitando a comentar (o la votación 1/2) y la línea de 'Parte X de Y'. No repitas el gancho palabra por palabra aquí.",
   "hashtags": ["#historias", "#drama", "#chat"],
   "visual": {"tema": "rosa", "fondo": "carrera", "paleta": "atardecer"}   // opcional
 }
@@ -113,6 +113,10 @@ interacciones). Cada semana:
 - Compara drama contra suspenso y parte 1 contra partes siguientes.
 - Repite el tipo de premisa y de gancho de los 3 mejores; deja de usar el de los 3 peores.
 - Anota en `biblia/aprendizajes.md` qué cambiaste y por qué (una línea por semana).
+
+## Facebook orgánico
+- Cada turno publica el reel y, aparte, la portada como foto en el muro de la página con el gancho, la intriga, el enlace al reel y la pregunta. Así la página tiene actividad diaria sin anuncios ni invitaciones.
+- `registro/comentarios_facebook.csv` lista los comentarios de los reels; `respuestas = 0` es un comentario que nadie ha contestado. Adrian los contesta a mano (nada de respuestas automáticas). En el resumen semanal di cuántos hay sin respuesta.
 
 ## Marca en cada video (lo pone el sistema, no el guion)
 - Sonido de marca (tres notas) al arrancar, título con la tipografía de marca, ojos del búho en la isla del celular,

@@ -93,6 +93,13 @@ def corrida(prueba=False, respaldo=False):
                 try:
                     vid, url, est = facebook.publicar_reel(mp4, meta["descripcion"], avisar=log)
                     fb_ok = True
+                    jpg = os.path.splitext(mp4)[0] + ".jpg"
+                    if cfg.get("facebook_foto", True) and os.path.exists(jpg):
+                        try:   # la portada como foto en el muro: da actividad a la página y lleva al reel
+                            post = facebook.publicar_foto(jpg, producir.texto_foto(g, url))
+                            log(f"foto en el muro de Facebook: {post}")
+                        except Exception as e:
+                            resumen(f"⚠️ Facebook no aceptó la foto de portada de {nombre}: {e}")
                 except facebook.ErrorFacebook as e:
                     fb_ok = False
                     resumen(f"❌ Facebook respondió con error en {nombre}: {e}")
@@ -168,6 +175,29 @@ def limpiar_almacen():
             log(f"aviso: limpieza del almacén falló: {e}")
 
 
+def comentarios_facebook(filas):
+    """Anota los comentarios de los reels de Facebook para que Adrian los conteste a mano (sin bots).
+    Columna respuestas = 0 significa que nadie le ha contestado todavía."""
+    salida, pendientes = [], 0
+    for r in filas:
+        try:
+            cs = facebook.comentarios(r["video_id"])
+        except Exception as e:
+            log(f"aviso: comentarios de {r['id']}: {e}")
+            continue
+        for c in cs:
+            salida.append({"fecha_utc": c.get("created_time", ""), "serie": r["serie"], "parte": r["parte"],
+                           "comentario": (c.get("message") or "").replace("\n", " ")[:300],
+                           "respuestas": c.get("comment_count", 0), "enlace": c.get("permalink_url") or r.get("url", "")})
+            pendientes += not c.get("comment_count")
+    campos = ["fecha_utc", "serie", "parte", "comentario", "respuestas", "enlace"]
+    with open(os.path.join(RAIZ, "registro", "comentarios_facebook.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=campos)
+        w.writeheader()
+        w.writerows(sorted(salida, key=lambda x: x["fecha_utc"], reverse=True))
+    resumen(f"💬 Facebook: {len(salida)} comentarios, {pendientes} sin respuesta (registro/comentarios_facebook.csv).")
+
+
 def actualizar_metricas():
     filas = [r for r in registros() if r["estado"] == "publicado" and r["video_id"]]
     if not filas:
@@ -186,6 +216,7 @@ def actualizar_metricas():
         w.writeheader()
         w.writerows(datos)
     resumen(f"📊 Métricas de Facebook actualizadas de {len(datos)} reels.")
+    comentarios_facebook(filas[-30:])
     for d in datos[-5:]:
         resumen("Facebook · " + d["serie"] + f" p{d['parte']}: " + ", ".join(f"{k}={v}" for k, v in d.items() if k not in campos[:7]))
     if buffer.configurado():

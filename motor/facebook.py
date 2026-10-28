@@ -76,6 +76,26 @@ def publicar_reel(mp4, descripcion, page_id=None, token=None, avisar=print):
     return vid, url, st.get("video_status", "procesando")
 
 
+def publicar_foto(jpg, mensaje, page_id=None, token=None):
+    """Publica una foto con texto en el muro de la página (solo pages_manage_posts). Devuelve el id del post."""
+    if page_id is None:
+        page_id, token = credenciales()
+    with open(jpg, "rb") as fh:
+        j = _ok(requests.post(f"{G}/{page_id}/photos", data={"message": mensaje, "published": "true", "access_token": token},
+                              files={"source": (os.path.basename(jpg), fh, "image/jpeg")}, timeout=120))
+    return j.get("post_id") or j.get("id", "")
+
+
+def comentarios(objeto_id, token=None):
+    """Comentarios de un reel o post, con cuántas respuestas tiene cada uno (pages_read_engagement)."""
+    if token is None:
+        _, token = credenciales()
+    j = _ok(requests.get(f"{G}/{objeto_id}/comments", params={
+        "fields": "id,from,message,created_time,comment_count,permalink_url", "filter": "toplevel",
+        "order": "reverse_chronological", "limit": 50, "access_token": token}, timeout=30))
+    return j.get("data", [])
+
+
 def metricas(video_id, token=None):
     if token is None:
         _, token = credenciales()

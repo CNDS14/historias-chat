@@ -144,17 +144,31 @@ def cierre_de(g):
 
 
 def texto_publicacion(g):
+    """Texto del post (Facebook, Instagram, YouTube). La primera línea es lo único que se ve sin tocar
+    "ver más", así que va el gancho; luego la intriga y una pregunta concreta que invite a comentar."""
     c = cierre_de(g)
-    partes = []
-    if c["total"] > 1:
-        partes.append(f"Parte {c['parte']} de {c['total']} · {g.get('serie', '')}".strip(" ·"))
-    partes.append(g.get("descripcion", g["gancho"]))
+    partes = [g["gancho"], g.get("descripcion", "")]
     if c["accion"] == "comentar" and len(c["opciones"]) >= 2:
-        partes.append(f"👇 Comenta 1 si: {c['opciones'][0]} · 2 si: {c['opciones'][1]}")
-    elif c["continua"]:
-        partes.append(f"👉 La parte {c['parte'] + 1} sale mañana a esta misma hora. Sigue a {marca.usuario()} para no perdértela.")
+        partes.append(f"{c['pregunta']} 👇 Comenta 1 si: {c['opciones'][0]} · 2 si: {c['opciones'][1]}")
+    else:
+        partes.append(f"{c['pregunta']} Te leo en los comentarios 👇")
+    if c["total"] > 1:
+        linea = f"Parte {c['parte']} de {c['total']} · {g.get('serie', '')}".strip(" ·")
+        if c["continua"]:
+            linea += f"\n👉 La parte {c['parte'] + 1} sale mañana a esta misma hora. Sigue a {marca.usuario()} para no perdértela."
+        partes.append(linea)
     tags = " ".join([marca.hashtag()] + [h for h in g.get("hashtags", []) if h.lower() != marca.hashtag().lower()][:5])
-    return "\n\n".join(partes + ([tags] if tags else []))
+    return "\n\n".join([p for p in partes if p] + ([tags] if tags else []))
+
+
+def texto_foto(g, url_reel=""):
+    """Post de foto en la página de Facebook (la portada del reel): la pregunta abierta y el enlace al reel."""
+    c = cierre_de(g)
+    lineas = [g["gancho"], g.get("descripcion", "")]
+    if url_reel:
+        lineas.append(f"El chat completo, aquí 👉 {url_reel}")
+    lineas.append(f"{c['pregunta']} 👇")
+    return "\n\n".join(x for x in lineas if x)
 
 
 def producir(ruta_guion, salida, avisar=print):

@@ -15,9 +15,11 @@ Claude (tarea semanal)  →  guiones/cola/*.json  →  GitHub Actions 2×día  �
 |---|---|---|
 | `biblia/reglas.md` | — | Reglas de escritura, formato del guion y políticas que no se cruzan |
 | Tarea semanal de Claude | Nube de Claude | Lee métricas, escribe guiones nuevos hasta tener 16 en cola, los valida y hace commit |
-| `ejecutar.py` | GitHub Actions, 13:05 y 20:05 | Toma el primer guion de la cola, produce el video y lo publica como reel |
+| `ejecutar.py` | Reloj de Supabase (pg_cron) 19:05 y 02:05 UTC; GitHub Actions de respaldo | Toma el primer guion de la cola, produce el video y lo publica como reel |
 | `motor/` | dentro de ejecutar | Voces (Piper), fondo de juego generado, celular animado, música generada, mezcla |
 | `ejecutar.py --metricas` | GitHub Actions, 07:30 | Baja las métricas de cada reel a `registro/metricas.csv` |
+| Foto en el muro | dentro de ejecutar | Después de cada reel publica la portada como foto con el enlace al reel (`facebook_foto: false` en config.json la apaga) |
+| Comentarios | dentro de `--metricas` | `registro/comentarios_facebook.csv`: comentarios de Facebook y cuáles no tienen respuesta |
 
 ## Controles
 - **Pausar todo:** en `config.json` pon `"activo": false` y haz commit (se puede desde la web de GitHub).
