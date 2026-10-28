@@ -25,16 +25,8 @@
    "texto": "Yo no siento lo mismo"
   },
   {
-   "de": "yo",
-   "texto": "Nunca lo sentí"
-  },
-  {
    "de": "ellos",
    "texto": "Ya sé. Siempre lo supe"
-  },
-  {
-   "de": "ellos",
-   "texto": "Por eso nunca dije nada"
   },
   {
    "de": "yo",
@@ -105,8 +97,8 @@
   "pregunta": "¿Sofía debe aceptar su mitad?",
   "accion": "comentar",
   "opciones": [
-   "Sí, es suya",
-   "No, que renuncie"
+   "Yo la cobraba",
+   "Yo renunciaba"
   ]
  },
  "descripcion": "Ganaron la lotería juntos. Si ella cobra su parte, el matrimonio de su mejor amigo se acaba. 🍀",

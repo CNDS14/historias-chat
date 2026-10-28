@@ -30,10 +30,6 @@
   },
   {
    "de": "yo",
-   "texto": "Ya estoy adentro"
-  },
-  {
-   "de": "yo",
    "texto": "Me está tocando"
   },
   {
@@ -47,14 +43,6 @@
   {
    "de": "yo",
    "texto": "Dice que perdió su celular hoy en el gimnasio"
-  },
-  {
-   "de": "yo",
-   "texto": "Que no lo tiene desde la tarde"
-  },
-  {
-   "de": "yo",
-   "texto": "Espera"
   },
   {
    "de": "yo",
@@ -105,8 +93,8 @@
   "pregunta": "¿Deben mudarse de esa casa?",
   "accion": "comentar",
   "opciones": [
-   "Sí, mudarse ya",
-   "No, quedarse"
+   "Yo me mudaba",
+   "Yo me quedaba"
   ]
  },
  "descripcion": "El que escribía desde la puerta tenía el celular de su esposo… y la llave de su casa desde hace un mes. 🔑",

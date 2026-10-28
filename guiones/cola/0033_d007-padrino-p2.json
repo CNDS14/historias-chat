@@ -41,10 +41,6 @@
    "texto": "Nunca se lo contaste a nadie"
   },
   {
-   "de": "ellos",
-   "texto": "Ni a mamá"
-  },
-  {
    "de": "yo",
    "texto": "Para que mamá no te viera como yo te vi"
   },
@@ -81,10 +77,6 @@
    "texto": "Leo envió una foto"
   },
   {
-   "de": "yo",
-   "texto": "¿Qué es esto?"
-  },
-  {
    "de": "ellos",
    "texto": "La invitación. Todavía no la mando a imprimir"
   },
@@ -101,8 +93,8 @@
   "pregunta": "¿Mario debe ser el padrino?",
   "accion": "comentar",
   "opciones": [
-   "Sí, que vaya",
-   "No, que no vaya"
+   "Yo sí iría",
+   "Yo jamás iría"
   ]
  },
  "descripcion": "Su ex lo engañó con su hermano. Ahora se casan y el hermano solo se casa si él es el padrino. 💍",

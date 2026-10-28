@@ -25,10 +25,6 @@
    "texto": "No eres yo"
   },
   {
-   "de": "ellos",
-   "texto": "¿Ah, sí?"
-  },
-  {
    "de": "yo",
    "texto": "Lo que borraste anoche. Solo Marta estaba en el lago"
   },
@@ -46,10 +42,6 @@
   },
   {
    "de": "ellos",
-   "texto": "Elena"
-  },
-  {
-   "de": "ellos",
    "texto": "Sí. Soy yo"
   },
   {
@@ -59,10 +51,6 @@
   {
    "de": "yo",
    "texto": "Lo del elevador fue para que te creyera"
-  },
-  {
-   "de": "ellos",
-   "texto": "Necesitaba que me creyeras"
   },
   {
    "de": "yo",
@@ -101,8 +89,8 @@
   "pregunta": "¿Elena debe casarse con Daniel?",
   "accion": "comentar",
   "opciones": [
-   "Sí, que se case",
-   "No, que lo deje"
+   "Yo me casaba",
+   "Yo lo dejaba"
   ]
  },
  "descripcion": "No era su número del futuro: era su hermana. Y tenía una razón para que no se casara con Daniel. 💔",
