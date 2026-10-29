@@ -97,7 +97,8 @@ Guadalajara, Bogotá, Lima, Buenos Aires, Miami o Madrid.
 ## Voces (naturales, con emoción)
 - El motor usa voces naturales (config.json → "voces": "natural"; ver `voces_naturales/LEEME.md`). Banco: mujeres `sofia` (joven adulta),
   `joven_f` (veintitantos), `madura` (mamá, suegra, jefa); hombres `andres` (joven adulto), `joven_m` (veintitantos), `grave` (mayor:
-  papá, abogado, guardia, vagabundo). Elige el timbre con `"timbre"` en `contacto` o `yo` (por ejemplo `{"nombre": "Mamá", "voz": "f", "timbre": "madura"}`);
+  papá, abogado, guardia, vagabundo). Aprobadas por Adrian el 29/10/2026; sofia y andres son las favoritas, úsalas en los protagonistas.
+  Varía el timbre del otro personaje entre series para que no suenen todas igual. Elige el timbre con `"timbre"` en `contacto` o `yo` (por ejemplo `{"nombre": "Mamá", "voz": "f", "timbre": "madura"}`);
   si no lo pones, la protagonista es sofia/andres y el otro personaje toma otra voz. La voz se mantiene en todas las partes de la serie.
 - Cada línea se actúa con una emoción: grito, miedo, triste, duda, alegre o normal. El motor la deduce del texto (¡!, MAYÚSCULAS, "perdón",
   "no hagas ruido", "?", "…"); para forzarla pon `"emocion": "miedo"` en el mensaje. Úsalo en los mensajes clave (el borrado, el cliffhanger).
