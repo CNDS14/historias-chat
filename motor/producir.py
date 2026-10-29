@@ -21,7 +21,12 @@ def _semilla(gid):
 NATURALES = {"f": ["sofia", "joven_f", "madura"], "m": ["andres", "joven_m", "grave"]}
 
 
+_FORZAR_PIPER = False
+
+
 def _voces_naturales():
+    if _FORZAR_PIPER:
+        return False
     try:
         cfg = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "config.json"), encoding="utf-8"))
     except Exception:
@@ -298,12 +303,22 @@ def texto_foto(g, url_reel=""):
 def producir(ruta_guion, salida, avisar=print):
     g = json.load(open(ruta_guion, encoding="utf-8"))
     os.makedirs(salida, exist_ok=True)
-    vel = 1.12
-    for _ in range(4):
-        L = construir(g, vel)
-        if L["dur"] <= MAX_DUR:
+    global _FORZAR_PIPER
+    _FORZAR_PIPER = False
+    for _intento in range(2):
+        try:
+            vel = 1.12
+            for _ in range(4):
+                L = construir(g, vel)
+                if L["dur"] <= MAX_DUR:
+                    break
+                vel *= min(1.25, L["dur"] / MAX_DUR + 0.02)
             break
-        vel *= min(1.25, L["dur"] / MAX_DUR + 0.02)
+        except Exception as e:
+            if type(e).__name__ != "FaltaVoz" or _FORZAR_PIPER:
+                raise
+            avisar(f"voces naturales sin preparar ({e}); este video sale con Piper")
+            _FORZAR_PIPER = True
     if L["dur"] > MAX_DUR:
         raise ValueError(f"Guion demasiado largo: {L['dur']:.1f}s aun acelerando la voz")
     r = L["r"]

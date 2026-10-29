@@ -1,0 +1,59 @@
+name: Preparar voces
+
+# Genera con anticipación las voces naturales de los próximos guiones (Chatterbox tarda en CPU).
+# Publicar solo lee lo que deja este flujo; si algo falta, ese video sale con Piper.
+on:
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      cuantos:
+        description: "Guiones de la cola a preparar"
+        default: "4"
+
+concurrency:
+  group: preparar-voces
+  cancel-in-progress: false
+
+jobs:
+  preparar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Instalar dependencias
+        run: |
+          pip install -r requirements.txt
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install --no-deps chatterbox-tts
+          pip install -r requirements-voz.txt
+      - name: Modelo de voz en caché
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-mtl-v1
+      - name: Voces piper en caché
+        uses: actions/cache@v5
+        with:
+          path: voces
+          key: voces-piper-v1
+      - name: Voces ya preparadas
+        uses: actions/cache/restore@v5
+        with:
+          path: cache_voz
+          key: voz-nat-ninguna
+          restore-keys: voz-nat-
+      - name: Preparar
+        run: python herramientas/preparar_voces.py "${{ inputs.cuantos || '4' }}"
+      - name: Guardar voces
+        if: always()
+        uses: actions/cache/save@v5
+        with:
+          path: cache_voz
+          key: voz-nat-${{ github.run_id }}

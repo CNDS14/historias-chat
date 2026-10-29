@@ -3,3 +3,4 @@ voces/
 __pycache__/
 *.pyc
 .env
+cache_voz/

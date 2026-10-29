@@ -7,7 +7,7 @@ import numpy as np
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 BANCO_DIR = os.path.join(RAIZ, "voces_naturales")
-CACHE = os.path.join(RAIZ, "voces", "cache_natural")
+CACHE = os.path.join(RAIZ, "cache_voz")   # lo llena el flujo "Preparar voces"; publicar solo lo lee
 SR = 44100
 # voz: (archivo de referencia, ajuste de tono al final con rubberband: (pitch, tempo) o None)
 BANCO = {
@@ -27,7 +27,18 @@ EMOCION = {
 _MODELO = None
 
 
+class FaltaVoz(RuntimeError):
+    """Con NOCTEXTO_VOZ_SOLO_CACHE=1 (al publicar) una línea sin preparar no se genera: el motor vuelve a Piper."""
+
+
+def solo_cache():
+    return os.environ.get("NOCTEXTO_VOZ_SOLO_CACHE") == "1"
+
+
 def disponible():
+    banco = all(os.path.exists(os.path.join(BANCO_DIR, f)) for f, _ in BANCO.values())
+    if solo_cache():   # al publicar no hace falta el modelo: solo se leen las líneas ya preparadas
+        return banco
     try:
         import chatterbox  # noqa: F401
         return all(os.path.exists(os.path.join(BANCO_DIR, f)) for f, _ in BANCO.values())
@@ -99,7 +110,10 @@ def _base(texto, voz, emocion):
     clave = hashlib.md5(f"{voz}|{emo}|{limpio}".encode()).hexdigest()
     ruta = os.path.join(CACHE, clave + ".npy")
     if os.path.exists(ruta):
-        return np.load(ruta)
+        os.utime(ruta)   # marca de uso: la limpieza borra solo lo que nadie ha usado en días
+        return np.load(ruta).astype(np.float32) / (32767 if np.load(ruta, mmap_mode="r").dtype == np.int16 else 1)
+    if solo_cache():
+        raise FaltaVoz(f"sin preparar: {voz} · {emo} · {limpio[:40]}")
     ref, ajuste = BANCO[voz]
     ex, cfg, temp, tempo = EMOCION[emo]
     m = modelo()
@@ -118,5 +132,5 @@ def _base(texto, voz, emocion):
     if emo == "miedo":
         a = a * 0.8
     os.makedirs(CACHE, exist_ok=True)
-    np.save(ruta, a.astype(np.float32))
+    np.save(ruta, (np.clip(a, -1, 1) * 32767).astype(np.int16))
     return a.astype(np.float32)
