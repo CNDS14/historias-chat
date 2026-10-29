@@ -1,27 +1,5 @@
 [
  {
-  "archivo": "0023_d005-firma-p2.json",
-  "fecha_utc": "2026-10-26T07:47:05",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261026-074641-d005-firma-p2.mp4",
-  "textos": {
-   "tiktok": "Mamá vendió la casa sin decirle a nadie. Por fin me contestó 💔\nParte 2/3 · Lo que firmó mamá\n¿Qué hay en la caja del armario? La parte 3 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Parte 2 de 3 · Lo que firmó mamá\n\nTres años pagando renta por su propia casa sin que nadie lo supiera. Hoy firmó otra cosa.\n\n👉 La parte 3 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #divorcio #chat",
-   "youtube": "Parte 2 de 3 · Lo que firmó mamá\n\nTres años pagando renta por su propia casa sin que nadie lo supiera. Hoy firmó otra cosa.\n\n👉 La parte 3 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #divorcio #chat"
-  },
-  "titulo": "Mamá vendió la casa sin decirle a nadie. Por fin me contestó (Parte 2/3) #shorts",
-  "posts": {
-   "tiktok": "6adf0562c826641420e24a21",
-   "youtube": "6adf056d02196c238e5c3d94",
-   "instagram": "6adf056f02196c238e5c3de9"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7700879260621245702",
-   "instagram": "https://www.instagram.com/reel/De8x5dZuur_/",
-   "youtube": "https://www.youtube.com/shorts/jUN0yzMVVrE"
-  }
- },
- {
   "archivo": "0024_s005-campamento-p1.json",
   "fecha_utc": "2026-10-26T23:09:25",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261026-230857-s005-campamento-p1.mp4",
@@ -147,7 +125,11 @@
    "instagram": "6ae3033a9c8338621357bdbd"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7702003254430944564",
+   "instagram": "https://www.instagram.com/reel/DfEk0kwhGpz/",
+   "youtube": "https://www.youtube.com/shorts/ws1x6YyN2hc"
+  },
   "portada_ms": 25000
  }
 ]
