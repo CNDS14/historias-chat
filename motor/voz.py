@@ -49,8 +49,11 @@ def preparar_texto(t):
     return t.strip(" ,") or ""
 
 
-def sintetizar(texto, voz, velocidad=1.0):
+def sintetizar(texto, voz, velocidad=1.0, emocion=None):
     """Devuelve audio mono float32 a 44.1 kHz. voz = 'modelo' o 'modelo:hablante'."""
+    if voz.startswith("nat:"):   # voz natural (Chatterbox) con emoción
+        from . import voz_natural
+        return voz_natural.sintetizar(texto, voz[4:], emocion, velocidad)
     texto = preparar_texto(texto)
     if not texto:
         return np.zeros(int(SR * 0.2), dtype=np.float32)

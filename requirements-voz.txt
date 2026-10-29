@@ -1,0 +1,11 @@
+# dependencias de Chatterbox (se instala aparte con --no-deps para usar torch de CPU)
+conformer
+diffusers
+librosa
+omegaconf
+pyloudnorm
+resemble-perth
+s3tokenizer
+safetensors
+transformers
+soundfile

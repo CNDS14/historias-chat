@@ -94,6 +94,16 @@ Guadalajara, Bogotá, Lima, Buenos Aires, Miami o Madrid.
    la herencia, la boda, la terminal de autobuses, el turno de noche, la casa rentada, la foto del grupo
    familiar. Sin estereotipos que se burlen de un grupo.
 
+## Voces (naturales, con emoción)
+- El motor usa voces naturales (config.json → "voces": "natural"; ver `voces_naturales/LEEME.md`). Banco: mujeres `sofia` (joven adulta),
+  `joven_f` (veintitantos), `madura` (mamá, suegra, jefa); hombres `andres` (joven adulto), `joven_m` (veintitantos), `grave` (mayor:
+  papá, abogado, guardia, vagabundo). Elige el timbre con `"timbre"` en `contacto` o `yo` (por ejemplo `{"nombre": "Mamá", "voz": "f", "timbre": "madura"}`);
+  si no lo pones, la protagonista es sofia/andres y el otro personaje toma otra voz. La voz se mantiene en todas las partes de la serie.
+- Cada línea se actúa con una emoción: grito, miedo, triste, duda, alegre o normal. El motor la deduce del texto (¡!, MAYÚSCULAS, "perdón",
+  "no hagas ruido", "?", "…"); para forzarla pon `"emocion": "miedo"` en el mensaje. Úsalo en los mensajes clave (el borrado, el cliffhanger).
+- Las voces naturales hablan más lento que las anteriores: el video real dura ~1.14 × lo que estima el validador. Apunta a 50–58 s estimados
+  para caer en 57–66 s reales.
+
 ## Avance (lo pone el motor)
 - Cada video abre con un **avance**: el mensaje más fuerte de la historia en grande, con su voz, y luego "Minutos antes…" y el chat desde el principio. En partes intermedias es el último mensaje (el cliffhanger); en la última parte, el mensaje borrado o uno de en medio, para no regalar el final.
 - Si otro mensaje funciona mejor como avance, pon `"avance": N` (número de mensaje, desde 1) en el guion; `"avance": false` lo quita. El mensaje del avance debe entenderse solo y medir menos de 90 caracteres.

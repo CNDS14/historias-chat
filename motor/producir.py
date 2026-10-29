@@ -18,9 +18,34 @@ def _semilla(gid):
     return int(hashlib.md5(gid.encode()).hexdigest()[:8], 16)
 
 
+NATURALES = {"f": ["sofia", "joven_f", "madura"], "m": ["andres", "joven_m", "grave"]}
+
+
+def _voces_naturales():
+    try:
+        cfg = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "config.json"), encoding="utf-8"))
+    except Exception:
+        cfg = {}
+    if cfg.get("voces") != "natural":
+        return False
+    from . import voz_natural
+    return voz_natural.disponible()
+
+
 def _elegir_voces(g, r):
     gy = g.get("yo", {}).get("voz", "f")
     gc = g.get("contacto", {}).get("voz", "m")
+    if _voces_naturales():
+        # la misma voz en todas las partes de una serie; "timbre" en yo/contacto elige una voz del banco
+        rs = random.Random(_semilla(g.get("serie") or g["id"]))
+        ty, tc = g.get("yo", {}).get("timbre"), g.get("contacto", {}).get("timbre")
+        vy = ty if ty in NATURALES.get(gy, []) else NATURALES[gy][0]
+        if tc in NATURALES.get(gc, []) and tc != vy:
+            vc = tc
+        else:
+            libres = [v for v in NATURALES[gc] if v != vy]
+            vc = libres[0] if gc != gy else rs.choice(libres)
+        return "nat:" + vy, "nat:" + vc
     vy = r.choice(VOCES[gy])
     opciones = [v for v in VOCES[gc] if v != vy] or VOCES[gc]
     return vy, r.choice(opciones)
@@ -60,7 +85,7 @@ def construir(g, velocidad=1.12):
         # luego "Minutos antes…" y el chat empieza desde el principio
         k, m = pico
         mio = m["de"] == "yo"
-        a = voz.nivelar(voz.sintetizar(m["texto"], vy if mio else vc, velocidad * 1.02))
+        a = voz.nivelar(voz.sintetizar(m["texto"], vy if mio else vc, velocidad * 1.02, m.get("emocion")))
         fin = 0.3 + len(a) / voz.SR + 0.55
         av_items = [dict(t_in=0.25, tipo="msg", lado=m["de"], mio=mio, h0=0,
                          img=(lambda tt, m=m, mio=mio: tel.burbuja(-1, m["texto"], mio, horas[k])))]
@@ -76,6 +101,9 @@ def construir(g, velocidad=1.12):
         t += len(a) / voz.SR + 0.3
     # cada personaje habla a su propio ritmo
     vel_de = {"yo": velocidad * r.uniform(0.97, 1.03), "ellos": velocidad * r.uniform(0.97, 1.05)}
+    # con voces naturales la voz ya llena el tiempo: se escribe más rápido y se respira menos entre mensajes
+    nat = vy.startswith("nat:")
+    k_esc, k_pausa = (0.6, 0.5) if nat else (1.0, 1.0)
     prev = None
     for i, m in enumerate(msgs):
         de = m["de"]
@@ -89,7 +117,7 @@ def construir(g, velocidad=1.12):
         mio = de == "yo"
         rafaga = prev == de                       # varios mensajes seguidos de la misma persona
         if mio:
-            ti = min(1.1, max(0.4, 0.25 + 0.022 * len(txt))) * (0.7 if rafaga else 1.0)
+            ti = min(1.1, max(0.4, 0.25 + 0.022 * len(txt))) * (0.7 if rafaga else 1.0) * k_esc
             entradas.append((t, t + ti, txt))
             pistas.append((t, audio.sfx_teclas(ti, i), 1.0))
             t += ti
@@ -99,6 +127,7 @@ def construir(g, velocidad=1.12):
                 tt = r.uniform(0.3, 0.5) + 0.006 * len(txt)
             else:
                 tt = min(1.6, max(0.6, 0.55 + 0.011 * len(txt) + r.uniform(-0.1, 0.25)))
+            tt = max(0.35, tt * k_esc)
             # empieza a escribir mientras aún se escucha el mensaje anterior, como en un chat real
             inicio = t - (0.3 if prev is not None else 0)
             items.append(dict(t_in=inicio, t_out=inicio + tt, tipo="typing", lado="ellos", mio=False,
@@ -111,7 +140,7 @@ def construir(g, velocidad=1.12):
             factor = 1.07                          # grito o emoción: más rápido
         elif "..." in txt or "…" in txt:
             factor = 0.95                          # duda: más lento
-        a = voz.nivelar(voz.sintetizar(txt, vy if mio else vc, vel_de[de] * factor))
+        a = voz.nivelar(voz.sintetizar(txt, vy if mio else vc, vel_de[de] * factor, m.get("emocion")))
         dur_voz = len(a) / voz.SR
         t_del = t + dur_voz + 0.6 if m.get("eliminar") else None
         items.append(dict(t_in=t, tipo="msg", lado=de, mio=mio, h0=h0,
@@ -119,7 +148,7 @@ def construir(g, velocidad=1.12):
                                tel.burbuja(i, m["texto"], mio, horas[i], eliminado=(td is not None and tt >= td)))))
         pistas.append((t, audio.sfx_enviar() if mio else audio.sfx_recibir(), 0.8 if rafaga else 0.9))
         pistas.append((t + 0.1, a, 1.0))
-        pausa = 0.18 if rafaga else 0.26
+        pausa = (0.18 if rafaga else 0.26) * k_pausa
         if txt.rstrip().endswith(("...", "…")):
             pausa += 0.3
         t += 0.1 + dur_voz + pausa + (0.9 if m.get("eliminar") else 0)

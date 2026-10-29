@@ -20,6 +20,12 @@ LADA = re.compile(r"\+\d{1,3}\s?\d")
 PROHIBIDO = re.compile(r"\b(whatsapp|messenger|instagram|tiktok|telegram|iphone|samsung|coca[- ]?cola|oxxo|bimbo)\b", re.I)
 
 
+try:
+    NATURAL = json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8")).get("voces") == "natural"
+except Exception:
+    NATURAL = False
+
+
 def estimar_duracion(g):
     t = 0.6 + len(g["gancho"]) / 15
     for m in g["mensajes"]:
@@ -76,8 +82,9 @@ def revisar(ruta, ids_usados):
     if PROHIBIDO.search(g["gancho"] + " " + g["descripcion"]):
         e.append("gancho o descripción mencionan una marca o app real")
     d = estimar_duracion(g)
-    if d > 84:
-        e.append(f"duración estimada {d:.0f} s (máx 84): recorta mensajes")
+    tope = 76 if NATURAL else 84     # con voces naturales el video real dura ~1.14 × lo estimado
+    if d > tope:
+        e.append(f"duración estimada {d:.0f} s (máx {tope}): recorta mensajes")
     f = g["final"]
     if not isinstance(g.get("de_partes"), int) or not 1 <= g["parte"] <= g["de_partes"] <= 4:
         e.append("de_partes: entero de 1 a 4, y parte <= de_partes")
@@ -119,7 +126,8 @@ def main(rutas=None):
             for x in errores:
                 print(f"   - {x}")
         else:
-            print(f"✓ {os.path.basename(r)} · ~{estimar_duracion(g):.0f} s")
+            d = estimar_duracion(g)
+            print(f"✓ {os.path.basename(r)} · ~{d:.0f} s" + (f" (video real ~{d * 1.14:.0f} s con voces naturales)" if NATURAL else ""))
     print(f"\n{len(rutas) - malos}/{len(rutas)} guiones listos")
     return 1 if malos else 0
 
