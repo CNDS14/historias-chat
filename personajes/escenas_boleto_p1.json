@@ -1,0 +1,14 @@
+{
+ "modo": "editar",
+ "space": "mcp-tools/FLUX.1-Kontext-Dev",
+ "estilo": "Keep exactly the same character design, face, hairstyle, outfit colors and the same 1940s hand-drawn theatrical animation style with clean ink lines and cel shading. Vertical cinematic composition, rich painted background, dramatic telenovela lighting. No text.",
+ "escenas": {
+  "e1_sofia_ganamos": {"ref": "personajes/elenco_boleto/refs/sofia.png", "prompt": "Medium close-up of this woman at night in her small cozy living room lit by a warm lamp, holding the lottery ticket up near her face with both hands, eyes wide with shocked joy, mouth open."},
+  "e2_recuerdo": {"ref": "personajes/elenco_boleto/refs/sofia_andres.png", "prompt": "These two friends sitting together at a small round cafe table, laughing, she writes numbers on a lottery ticket while he points at it, warm sepia afternoon light through a window, nostalgic vintage feeling."},
+  "e3_andres_celular": {"ref": "personajes/elenco_boleto/refs/andres.png", "prompt": "This man sitting alone at night at a dim kitchen table, staring at his glowing phone screen with a guilty worried face, cold blue phone light on his face, dark shadows."},
+  "e4_sofia_escribe": {"ref": "personajes/elenco_boleto/refs/sofia.png", "prompt": "This woman sitting on her bed at night typing on her phone, frustrated and worried, phone glow on her face, rain on the window behind her, moody blue night colors."},
+  "e5_lucia_maleta": {"ref": "personajes/elenco_boleto/refs/lucia.png", "prompt": "This woman standing at the front door of an old house at night with a small burgundy suitcase, holding a lottery ticket between two gloved fingers, cold smug smile, warm porch light from above, dramatic long shadows."},
+  "e6_lucia_mesa": {"ref": "personajes/elenco_boleto/refs/lucia.png", "prompt": "This woman seated at a wooden table under a single hanging lamp, pressing a small blank white label onto the back of a lottery ticket with her gloved fingers, smirking, dark red and gold telenovela lighting."},
+  "e7_sofia_furia": {"ref": "personajes/elenco_boleto/refs/sofia.png", "prompt": "Extreme close-up of this woman's face, eyes full of tears and fury, jaw clenched, dramatic red rim light, dark background."}
+ }
+}
