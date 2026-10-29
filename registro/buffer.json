@@ -1,27 +1,5 @@
 [
  {
-  "archivo": "0024_s005-campamento-p1.json",
-  "fecha_utc": "2026-10-26T23:09:25",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261026-230857-s005-campamento-p1.mp4",
-  "textos": {
-   "tiktok": "En el campamento éramos seis. En la foto salimos siete 📸\nParte 1/3 · La foto del campamento\n¿Quién está en su tienda? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Parte 1 de 3 · La foto del campamento\n\nEran seis amigos en el bosque. En cada foto de la noche aparecía alguien más… cada vez más cerca. 📸\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #terror #campamento #chat",
-   "youtube": "Parte 1 de 3 · La foto del campamento\n\nEran seis amigos en el bosque. En cada foto de la noche aparecía alguien más… cada vez más cerca. 📸\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #terror #campamento #chat"
-  },
-  "titulo": "En el campamento éramos seis. En la foto salimos siete (Parte 1/3) #shorts",
-  "posts": {
-   "tiktok": "6adfdd8c9a87effac42b8e14",
-   "youtube": "6adfdd979a87effac42b8f90",
-   "instagram": "6adfdd9a786a2b5ea424b2cc"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7701117504613256455",
-   "instagram": "https://www.instagram.com/reel/De-bc51vIit/",
-   "youtube": "https://www.youtube.com/shorts/8c6sJQ3sDUw"
-  }
- },
- {
   "archivo": "0025_d005-firma-p3.json",
   "fecha_utc": "2026-10-27T07:46:20",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261027-074554-d005-firma-p3.mp4",
@@ -148,7 +126,11 @@
    "instagram": "6ae3d462a83a7fb63c823125"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7702233226546400533",
+   "instagram": "https://www.instagram.com/reel/DfGK9AUB6kz/",
+   "youtube": "https://www.youtube.com/shorts/maZ-86t04mY"
+  },
   "portada_ms": 25000
  }
 ]
