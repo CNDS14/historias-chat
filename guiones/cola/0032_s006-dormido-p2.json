@@ -104,5 +104,10 @@
   "#terror",
   "#pareja",
   "#chat"
- ]
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "cuarto",
+  "contacto": "porche"
+ }
 }

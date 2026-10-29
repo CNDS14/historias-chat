@@ -104,5 +104,10 @@
   "#drama",
   "#amistad",
   "#chat"
- ]
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "sala",
+  "contacto": "cocina"
+ }
 }

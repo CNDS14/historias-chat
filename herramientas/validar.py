@@ -102,6 +102,11 @@ def revisar(ruta, ids_usados):
             ops = f.get("opciones", [])
             if f.get("accion") != "comentar" or len(ops) != 2 or any(len(o) > 16 for o in ops):
                 e.append("parte final: accion 'comentar' con 2 opciones de máx 16 caracteres")
+    if g.get("formato", "chat") not in ("chat", "siluetas"):
+        e.append("formato: 'chat' o 'siluetas'")
+    for quien, lugar in (g.get("siluetas") or {}).items():
+        if quien not in ("yo", "contacto") or lugar not in ("cuarto", "sala", "cocina", "calle", "oficina", "porche"):
+            e.append(f"siluetas.{quien}: lugar '{lugar}' no existe (cuarto, sala, cocina, calle, oficina, porche)")
     if len(g["hashtags"]) > 6:
         e.append("máximo 6 hashtags")
     return e, g

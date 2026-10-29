@@ -92,7 +92,7 @@ def construir(g, velocidad=1.12):
         mio = m["de"] == "yo"
         a = voz.nivelar(voz.sintetizar(m["texto"], vy if mio else vc, velocidad * 1.02, m.get("emocion")))
         fin = 0.3 + len(a) / voz.SR + 0.55
-        av_items = [dict(t_in=0.25, tipo="msg", lado=m["de"], mio=mio, h0=0,
+        av_items = [dict(t_in=0.25, tipo="msg", lado=m["de"], mio=mio, h0=0, texto=m["texto"], voz_fin=0.3 + len(a) / voz.SR,
                          img=(lambda tt, m=m, mio=mio: tel.burbuja(-1, m["texto"], mio, horas[k])))]
         pistas.append((0.25, audio.sfx_enviar() if mio else audio.sfx_recibir(), 0.9))
         pistas.append((0.3, a, 1.0))
@@ -114,7 +114,7 @@ def construir(g, velocidad=1.12):
         de = m["de"]
         txt = m["texto"]
         if de == "sistema":
-            items.append(dict(t_in=t, tipo="sis", lado="sis", mio=False, img=(lambda tt, s=txt: tel.sistema(s))))
+            items.append(dict(t_in=t, tipo="sis", lado="sis", mio=False, texto=txt, img=(lambda tt, s=txt: tel.sistema(s))))
             pistas.append((t, audio.sfx_recibir() * 0.4, 1.0))
             t += 0.95
             prev = "sistema"
@@ -148,7 +148,7 @@ def construir(g, velocidad=1.12):
         a = voz.nivelar(voz.sintetizar(txt, vy if mio else vc, vel_de[de] * factor, m.get("emocion")))
         dur_voz = len(a) / voz.SR
         t_del = t + dur_voz + 0.6 if m.get("eliminar") else None
-        items.append(dict(t_in=t, tipo="msg", lado=de, mio=mio, h0=h0,
+        items.append(dict(t_in=t, tipo="msg", lado=de, mio=mio, h0=h0, texto=txt, eliminar=bool(m.get("eliminar")), voz_fin=t + 0.1 + dur_voz,
                           img=(lambda tt, i=i, m=m, mio=mio, td=t_del:
                                tel.burbuja(i, m["texto"], mio, horas[i], eliminado=(td is not None and tt >= td)))))
         pistas.append((t, audio.sfx_enviar() if mio else audio.sfx_recibir(), 0.8 if rafaga else 0.9))
@@ -326,6 +326,11 @@ def producir(ruta_guion, salida, avisar=print):
     estilo = vis.get("fondo") or r.choice(list(fondo.ESTILOS))
     paleta = vis.get("paleta") or r.choice(list(fondo.PALETAS))
     bg = fondo.crear(estilo, _semilla(g["id"]), paleta)
+    sil = None
+    if g.get("formato") == "siluetas":   # novela de siluetas: escenas dibujadas + el chat en primer plano
+        from . import siluetas
+        sil = siluetas.Render(g, L)
+        estilo, paleta = "siluetas", sil.descripcion
     base = g["id"]
     wav = os.path.join(salida, base + ".wav")
     mp4 = os.path.join(salida, base + ".mp4")
@@ -359,12 +364,16 @@ def producir(ruta_guion, salida, avisar=print):
         if t >= L["t_final"]:
             final = (min(1, (t - L["t_final"]) / 0.35), L["cierre"])
         av = L.get("avance")
-        if av and t < av["fin"]:
-            capa = L["tel"].render(t, [], L["estado"], "", None)
+        def capa_chat(t=t, estado=estado, entrada=entrada, final=final, av=av):
+            if av and t < av["fin"]:
+                return L["tel"].render(t, [], L["estado"], "", None)
+            return L["tel"].render(t, L["items"], estado, entrada, final)
+        if sil is not None:
+            cuadro = sil.cuadro(t, capa_chat)
         else:
-            capa = L["tel"].render(t, L["items"], estado, entrada, final)
-        cuadro = bg.frame(t).resize((1080, 1920), Image.BILINEAR)
-        cuadro.paste(capa, (0, 0), capa)
+            capa = capa_chat()
+            cuadro = bg.frame(t).resize((1080, 1920), Image.BILINEAR)
+            cuadro.paste(capa, (0, 0), capa)
         if av and t < av["fin"] + 0.9:
             cuadro = efecto_avance(cuadro, t, av)
         if g.get("parte", 1) > 1 and t < 4.5:

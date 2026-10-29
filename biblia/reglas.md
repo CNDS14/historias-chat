@@ -94,6 +94,17 @@ Guadalajara, Bogotá, Lima, Buenos Aires, Miami o Madrid.
    la herencia, la boda, la terminal de autobuses, el turno de noche, la casa rentada, la foto del grupo
    familiar. Sin estereotipos que se burlen de un grupo.
 
+## Dos formatos: chat y siluetas (prueba desde el 29/10/2026)
+- Cada serie completa sale en UN formato. Se alternan por serie dentro de cada carril: si la última serie del carril fue chat,
+  la siguiente es siluetas, y viceversa. Así se compara cómo lo recibe el público.
+- **chat** (por defecto): el celular de siempre.
+- **siluetas**: `"formato": "siluetas"` en todas las partes de la serie. El mismo guion se cuenta con escenas dibujadas: cada personaje
+  es una silueta a contraluz en su lugar, con subtítulo cuando habla; el celular aparece al inicio, en fotos, en el mensaje borrado y en
+  el final. Elige los lugares con `"siluetas": {"yo": "cuarto", "contacto": "calle"}` (cuarto, sala, cocina, calle, oficina, porche;
+  porche = alguien de pie frente a una puerta, de espaldas). Mismos lugares en todas las partes. La figura sale de la voz: mujer, hombre,
+  madura (chongo) o mayor (boina).
+- Al analizar métricas, compara chat contra siluetas (el formato está en cada guion de `guiones/publicados/`).
+
 ## Voces (naturales, con emoción)
 - El motor usa voces naturales (config.json → "voces": "natural"; ver `voces_naturales/LEEME.md`). Banco: mujeres `sofia` (joven adulta),
   `joven_f` (veintitantos), `madura` (mamá, suegra, jefa); hombres `andres` (joven adulto), `joven_m` (veintitantos), `grave` (mayor:
