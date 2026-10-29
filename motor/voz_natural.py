@@ -11,9 +11,11 @@ CACHE = os.path.join(RAIZ, "cache_voz")   # lo llena el flujo "Preparar voces"; 
 SR = 44100
 # voz: (archivo de referencia, ajuste de tono al final con rubberband: (pitch, tempo) o None)
 BANCO = {
-    "sofia": ("sofia.wav", None), "madura": ("madura.wav", None), "joven_f": ("joven_f.wav", None),
-    "andres": ("andres.wav", None), "grave": ("andres.wav", (0.82, 0.96)), "joven_m": ("andres.wav", (1.06, 1.03)),
+    "sofia": ("sofia.wav", None), "madura": ("sofia.wav", (0.86, 0.97)), "joven_f": ("joven_f.wav", None),
+    "andres": ("andres.wav", None), "grave": ("andres.wav", (0.82, 0.96)), "joven_m": ("joven_m.wav", None),
 }
+# subir la versión de una voz cuando cambia su referencia o su ajuste: invalida sus líneas ya preparadas
+VERSION = {"madura": "2", "joven_f": "2", "joven_m": "2", "grave": "2"}
 GENERO = {"sofia": "f", "madura": "f", "joven_f": "f", "andres": "m", "grave": "m", "joven_m": "m"}
 # emoción: (exaggeration, cfg_weight, temperature, tempo final)
 EMOCION = {
@@ -78,7 +80,10 @@ def _post(a, sr, pitch=None, tempo=1.0):
     """Ajuste final de tono/tempo con rubberband (conserva la naturalidad mejor que un cambio de tono simple)."""
     filtros = []
     if pitch or tempo != 1.0:
-        filtros.append(f"rubberband=pitch={pitch or 1.0}:tempo={tempo}:formant=shifted")
+        # ventana corta + calidad: sin la cola "de cuarto" que deja el cambio de tono
+        filtros.append(f"rubberband=pitch={pitch or 1.0}:tempo={tempo}:formant=shifted:window=short:pitchq=quality:transients=crisp")
+    if pitch:   # voces derivadas: se seca la cola de reverberación que queda tras bajar el tono
+        filtros.append("agate=threshold=0.015:ratio=2.5:attack=5:release=60,equalizer=f=2500:t=q:w=1:g=1.5")
     filtros.append(f"aresample={SR}")
     def correr(fs):
         p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
@@ -107,7 +112,7 @@ def _base(texto, voz, emocion):
     if not limpio:
         return np.zeros(int(SR * 0.2), dtype=np.float32)
     emo = emocion if emocion in EMOCION else emocion_de(texto)
-    clave = hashlib.md5(f"{voz}|{emo}|{limpio}".encode()).hexdigest()
+    clave = hashlib.md5((f"{voz}|{emo}|{limpio}" + (f"|v{VERSION[voz]}" if voz in VERSION else "")).encode()).hexdigest()
     ruta = os.path.join(CACHE, clave + ".npy")
     if os.path.exists(ruta):
         os.utime(ruta)   # marca de uso: la limpieza borra solo lo que nadie ha usado en días
