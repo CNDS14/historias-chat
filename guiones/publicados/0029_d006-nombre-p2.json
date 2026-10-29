@@ -112,5 +112,17 @@
   "#hermanas",
   "#pareja",
   "#final"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1670373267931033",
+  "url": "https://www.facebook.com/reel/1670373267931033/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-29T08:26:44",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "salto/dia",
+  "tema": "noche"
+ }
 }
