@@ -500,7 +500,7 @@ class Render:
             self._vin_img = Image.fromarray((np.repeat(self._vin, 3, axis=2) * 255).astype(np.uint8), "RGB")
             self._grano = []
             for _ in range(4):
-                ruido = g.normal(0, 6, (H // 2, W // 2)).repeat(2, 0).repeat(2, 1)
+                ruido = g.normal(0, 4, (H // 2, W // 2)).repeat(2, 0).repeat(2, 1)
                 mas = Image.fromarray(np.clip(ruido, 0, 255).astype(np.uint8)).convert("RGB")
                 menos = Image.fromarray(np.clip(-ruido, 0, 255).astype(np.uint8)).convert("RGB")
                 self._grano.append((mas, menos))
