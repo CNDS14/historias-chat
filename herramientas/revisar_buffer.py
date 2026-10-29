@@ -55,7 +55,7 @@ def main():
             elif st in ("error", "faltante"):
                 n = e["intentos"].get(red, 0)
                 if n < MAX_REINTENTOS and e.get("url_video") and edad < dt.timedelta(days=3):
-                    hechos, errores = buffer.publicar(e["url_video"], e["textos"], e.get("titulo", ""), avisar=out, solo=[red])
+                    hechos, errores = buffer.publicar(e["url_video"], e["textos"], e.get("titulo", ""), avisar=out, solo=[red], portada_ms=e.get("portada_ms", 1500))
                     e["intentos"][red] = n + 1
                     if red in hechos:
                         e["posts"][red] = hechos[red]

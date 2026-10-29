@@ -48,6 +48,19 @@ ACORDES = {
 }
 
 
+def sfx_rebobinar(dur=0.45, seed=5):
+    """Barrido de cinta hacia atrás para el corte del avance."""
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    r = np.random.default_rng(seed)
+    f = 1800 * (1 - t / dur) ** 2 + 200
+    tono = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.6
+    ruido = np.convolve(r.normal(0, 1, n), np.ones(12) / 12, "same") * 0.5
+    env = np.sin(np.pi * t / dur) ** 1.5
+    out = (tono + ruido) * env
+    return (out / max(1e-6, np.abs(out).max()) * 0.8).astype(np.float32)
+
+
 def base_musical(dur, ambiente="drama", seed=0):
     n = int(SR * dur)
     t = np.arange(n) / SR

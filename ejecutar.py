@@ -109,10 +109,10 @@ def corrida(prueba=False, respaldo=False):
                     url_pub = almacen.subir(mp4)
                     textos = {"tiktok": producir.texto_tiktok(g), "instagram": meta["descripcion"],
                               "youtube": meta["descripcion"]}
-                    bf, err = buffer.publicar(url_pub, textos, producir.titulo_youtube(g), avisar=log)
+                    bf, err = buffer.publicar(url_pub, textos, producir.titulo_youtube(g), avisar=log, portada_ms=meta.get("portada_ms", 1500))
                     for x in err:
                         resumen(f"⚠️ Buffer: {x}")
-                    pendiente_buffer(nombre, url_pub, textos, producir.titulo_youtube(g), bf)
+                    pendiente_buffer(nombre, url_pub, textos, producir.titulo_youtube(g), bf, meta.get("portada_ms", 1500))
                 except Exception as e:
                     resumen(f"⚠️ Buffer no recibió {nombre}: {e}")
             if tiktok.configurado() and "tiktok" not in bf:   # borradores solo si Buffer no publicó en TikTok
@@ -156,12 +156,12 @@ def corrida(prueba=False, respaldo=False):
     return 1
 
 
-def pendiente_buffer(nombre, url_video, textos, titulo, posts):
+def pendiente_buffer(nombre, url_video, textos, titulo, posts, portada_ms=1500):
     """Deja anotado lo que se mandó a Buffer para que herramientas/revisar_buffer.py confirme y reintente."""
     ruta = os.path.join(RAIZ, "registro", "buffer.json")
     datos = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else []
     datos.append(dict(archivo=nombre, fecha_utc=dt.datetime.utcnow().isoformat(timespec="seconds"), url_video=url_video,
-                      textos=textos, titulo=titulo, posts=posts, intentos={}, listo={}))
+                      textos=textos, titulo=titulo, posts=posts, intentos={}, listo={}, portada_ms=portada_ms))
     json.dump(datos, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

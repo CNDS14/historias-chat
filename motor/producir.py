@@ -53,10 +53,27 @@ def construir(g, velocidad=1.12):
     # sonido de marca: tres notas que abren cada video (se aprende a reconocer el canal de oído)
     pistas.append((0.0, marca.sonido(), 0.42))
     t = 0.5
-    # gancho narrado
-    a = voz.nivelar(voz.sintetizar(g.get("gancho_voz", g["gancho"]), vy, velocidad))
-    pistas.append((t, a, 1.0))
-    t += len(a) / voz.SR + 0.3
+    avance = None
+    pico = _pico(g)
+    if pico is not None:
+        # avance: el momento más fuerte de la historia abre el video (los primeros 3 s deciden si la gente se queda);
+        # luego "Minutos antes…" y el chat empieza desde el principio
+        k, m = pico
+        mio = m["de"] == "yo"
+        a = voz.nivelar(voz.sintetizar(m["texto"], vy if mio else vc, velocidad * 1.02))
+        fin = 0.3 + len(a) / voz.SR + 0.55
+        av_items = [dict(t_in=0.25, tipo="msg", lado=m["de"], mio=mio, h0=0,
+                         img=(lambda tt, m=m, mio=mio: tel.burbuja(-1, m["texto"], mio, horas[k])))]
+        pistas.append((0.25, audio.sfx_enviar() if mio else audio.sfx_recibir(), 0.9))
+        pistas.append((0.3, a, 1.0))
+        pistas.append((fin - 0.35, audio.sfx_rebobinar(), 0.55))
+        avance = dict(items=av_items, fin=fin)
+        t = fin + 0.45
+    else:
+        # gancho narrado
+        a = voz.nivelar(voz.sintetizar(g.get("gancho_voz", g["gancho"]), vy, velocidad))
+        pistas.append((t, a, 1.0))
+        t += len(a) / voz.SR + 0.3
     # cada personaje habla a su propio ritmo
     vel_de = {"yo": velocidad * r.uniform(0.97, 1.03), "ellos": velocidad * r.uniform(0.97, 1.05)}
     prev = None
@@ -121,7 +138,83 @@ def construir(g, velocidad=1.12):
     dur = t_final + max(2.6, 0.35 + len(a) / voz.SR + 0.8)
     estado_base = g["contacto"].get("estado", "en línea")
     return dict(tel=tel, items=items, typing=typing_iv, entradas=entradas, pistas=pistas, dur=dur,
-                t_final=t_final, cierre=c, estado=estado_base, voces=(vy, vc), tema=tema, r=r)
+                t_final=t_final, cierre=c, estado=estado_base, voces=(vy, vc), tema=tema, r=r, avance=avance)
+
+
+def _pico(g):
+    """Mensaje que abre el video como avance: el campo "avance" del guion (número de mensaje, desde 1, o false)
+    o, si no hay, el último mensaje de una persona (el pico donde termina la parte)."""
+    av = g.get("avance", True)
+    if av is False:
+        return None
+    msgs = g["mensajes"]
+    personas = [k for k, m in enumerate(msgs) if m["de"] in ("yo", "ellos") and len(m["texto"]) <= 90]
+    if not personas:
+        return None
+    if isinstance(av, int) and not isinstance(av, bool) and 1 <= av <= len(msgs) and msgs[av - 1]["de"] != "sistema":
+        return av - 1, msgs[av - 1]
+    if int(g.get("parte") or 1) < int(g.get("de_partes") or 1):
+        k = personas[-1]                     # parte intermedia: el cliffhanger con que termina
+    else:                                    # última parte: un giro de en medio, sin regalar el final
+        borr = [k for k in personas if msgs[k].get("eliminar")]
+        k = borr[0] if borr else min(personas, key=lambda j: abs(j - len(msgs) * 0.6))
+    return k, msgs[k]
+
+
+def efecto_avance(cuadro, t, av):
+    """Avance: el mensaje pico en grande sobre el celular apagado y desaturado; al final, destello y "Minutos antes…"."""
+    from PIL import ImageDraw, ImageEnhance, ImageFilter
+    fin = av["fin"]
+    if t < fin:
+        k = min(1, t / 0.25)
+        cuadro = ImageEnhance.Color(cuadro).enhance(1 - 0.45 * k)
+        cuadro = Image.blend(cuadro, Image.new("RGB", cuadro.size, (40, 0, 8)), 0.3 * k)
+        it = av["items"][0]
+        u = (t - it["t_in"]) / 0.35
+        if u > 0:
+            b = it["img"](t)
+            esc = 1.75 * (0.6 + 0.4 * min(1, u)) * (1 + 0.03 * max(0, t - it["t_in"] - 0.35))
+            esc = min(esc, 990 / b.width)
+            bb = b.resize((int(b.width * esc), int(b.height * esc)), Image.LANCZOS)
+            x, y = (cuadro.width - bb.width) // 2, 900 - bb.height // 2
+            sombra = Image.new("RGBA", cuadro.size, (0, 0, 0, 0))
+            ImageDraw.Draw(sombra).rounded_rectangle([x + 10, y + 18, x + bb.width + 10, y + bb.height + 18], 40, fill=(0, 0, 0, 160))
+            cuadro = Image.alpha_composite(cuadro.convert("RGBA"), sombra.filter(ImageFilter.GaussianBlur(18)))
+            cuadro.alpha_composite(bb, (x, y))
+            cuadro = cuadro.convert("RGB")
+    u = t - (fin - 0.25)
+    if u > 0:
+        if u < 0.25:   # destello de rebobinado
+            cuadro = Image.blend(cuadro, Image.new("RGB", cuadro.size, (255, 255, 255)), 0.55 * (1 - abs(u - 0.12) / 0.13))
+        a = min(1, u / 0.15) * min(1, max(0, (1.15 - u) / 0.3))
+        if a > 0:
+            capa = Image.new("RGBA", cuadro.size, (0, 0, 0, 0))
+            d = ImageDraw.Draw(capa)
+            f = marca.display(70, b"Black")
+            txt = "Minutos antes…"
+            w = d.textlength(txt, font=f)
+            x, y = (cuadro.width - w) / 2, 880
+            d.rounded_rectangle([x - 46, y - 30, x + w + 46, y + 110], 30, fill=(13, 11, 24, int(225 * a)))
+            d.text((x, y), txt, font=f, fill=marca.AMBAR + (int(255 * a),))
+            cuadro = Image.alpha_composite(cuadro.convert("RGBA"), capa).convert("RGB")
+    return cuadro
+
+
+def aviso_parte(cuadro, g, t):
+    """Partes 2+: "Parte N · la parte 1 está en el perfil", para quien llega a la mitad de la serie."""
+    from PIL import ImageDraw
+    a = min(1, max(0, (t - 0.2) / 0.3)) * min(1, max(0, (4.5 - t) / 0.4))
+    if a <= 0:
+        return cuadro
+    capa = Image.new("RGBA", cuadro.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    f = marca.display(34, b"Bold")
+    txt = f"Parte {g['parte']} · la parte 1 está en el perfil"
+    w = d.textlength(txt, font=f)
+    x, y = (cuadro.width - w) / 2, 610
+    d.rounded_rectangle([x - 30, y - 18, x + w + 30, y + 56], 37, fill=marca.AMBAR + (int(240 * a),))
+    d.text((x, y), txt, font=f, fill=(13, 11, 24, int(255 * a)))
+    return Image.alpha_composite(cuadro.convert("RGBA"), capa).convert("RGB")
 
 
 def cierre_de(g):
@@ -154,6 +247,8 @@ def texto_publicacion(g):
         partes.append(f"{c['pregunta']} Te leo en los comentarios 👇")
     if c["total"] > 1:
         linea = f"Parte {c['parte']} de {c['total']} · {g.get('serie', '')}".strip(" ·")
+        if c["parte"] > 1:
+            linea += "\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil."
         if c["continua"]:
             linea += f"\n👉 La parte {c['parte'] + 1} sale mañana a esta misma hora. Sigue a {marca.usuario()} para no perdértela."
         partes.append(linea)
@@ -206,6 +301,7 @@ def producir(ruta_guion, salida, avisar=print):
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     t0 = time.time()
     portada = None
+    t_portada = min(L["t_final"] * 0.45, 25)
     for i in range(n):
         t = i / FPS
         estado = L["estado"]
@@ -218,11 +314,19 @@ def producir(ruta_guion, salida, avisar=print):
         final = None
         if t >= L["t_final"]:
             final = (min(1, (t - L["t_final"]) / 0.35), L["cierre"])
-        capa = L["tel"].render(t, L["items"], estado, entrada, final)
+        av = L.get("avance")
+        if av and t < av["fin"]:
+            capa = L["tel"].render(t, [], L["estado"], "", None)
+        else:
+            capa = L["tel"].render(t, L["items"], estado, entrada, final)
         cuadro = bg.frame(t).resize((1080, 1920), Image.BILINEAR)
         cuadro.paste(capa, (0, 0), capa)
+        if av and t < av["fin"] + 0.9:
+            cuadro = efecto_avance(cuadro, t, av)
+        if g.get("parte", 1) > 1 and t < 4.5:
+            cuadro = aviso_parte(cuadro, g, t)
         p.stdin.write(cuadro.tobytes())
-        if portada is None and t >= min(L["t_final"] * 0.45, 25):
+        if portada is None and t >= t_portada:
             portada = cuadro.copy()
     p.stdin.close()
     if p.wait() != 0:
@@ -232,7 +336,7 @@ def producir(ruta_guion, salida, avisar=print):
     desc = texto_publicacion(g)
     meta = dict(id=g["id"], serie=g.get("serie"), parte=g.get("parte"), genero=g.get("genero"), duracion=round(L["dur"], 1),
                 descripcion=desc, voces=L["voces"], tema=L["tema"], fondo=f"{estilo}/{paleta}",
-                render_s=round(time.time() - t0, 1))
+                render_s=round(time.time() - t0, 1), portada_ms=int(t_portada * 1000))
     json.dump(meta, open(os.path.join(salida, base + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     avisar(f"OK {mp4} · {L['dur']:.1f}s · render {meta['render_s']}s · {estilo}/{paleta}/{L['tema']}")
     return mp4, meta
@@ -247,7 +351,7 @@ def texto_tiktok(g):
     c = cierre_de(g)
     lineas = [g["gancho"]]
     if c["total"] > 1:
-        lineas.append(f"Parte {c['parte']}/{c['total']} · {g.get('serie', '')}")
+        lineas.append(f"Parte {c['parte']}/{c['total']} · {g.get('serie', '')}" + (" · la parte 1 está en el perfil" if c["parte"] > 1 else ""))
     if c["accion"] == "comentar" and len(c["opciones"]) >= 2:
         lineas.append(f"{c['pregunta']} 1: {c['opciones'][0]} · 2: {c['opciones'][1]}")
     else:

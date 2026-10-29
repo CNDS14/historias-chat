@@ -94,6 +94,11 @@ Guadalajara, Bogotá, Lima, Buenos Aires, Miami o Madrid.
    la herencia, la boda, la terminal de autobuses, el turno de noche, la casa rentada, la foto del grupo
    familiar. Sin estereotipos que se burlen de un grupo.
 
+## Avance (lo pone el motor)
+- Cada video abre con un **avance**: el mensaje más fuerte de la historia en grande, con su voz, y luego "Minutos antes…" y el chat desde el principio. En partes intermedias es el último mensaje (el cliffhanger); en la última parte, el mensaje borrado o uno de en medio, para no regalar el final.
+- Si otro mensaje funciona mejor como avance, pon `"avance": N` (número de mensaje, desde 1) en el guion; `"avance": false` lo quita. El mensaje del avance debe entenderse solo y medir menos de 90 caracteres.
+- Las partes 2+ muestran "Parte N · la parte 1 está en el perfil" los primeros segundos y lo repiten en el texto del post.
+
 ## Lo que nunca va (políticas de Meta y anunciantes)
 - Personas reales, famosos, políticos, marcas o nombres de apps reales (el validador revisa algunas).
 - Menores en cualquier situación romántica o sexual; contenido sexual explícito.

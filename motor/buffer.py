@@ -53,7 +53,7 @@ def _metadata(servicio, titulo):
     return None
 
 
-def publicar(url_video, textos, titulo, avisar=print, solo=None):
+def publicar(url_video, textos, titulo, avisar=print, solo=None, portada_ms=1500):
     """textos: {servicio: texto}. Devuelve ({servicio: post_id}, [errores]). solo: lista de servicios a usar."""
     quiero = [s.lower() for s in (solo or _cfg().get("canales", ["tiktok", "instagram", "youtube"]))]
     hechos, errores = {}, []
@@ -65,9 +65,9 @@ def publicar(url_video, textos, titulo, avisar=print, solo=None):
         texto = textos.get(clave) or textos.get("general", "")
         m = """mutation { createPost(input: {
               text: %s, channelId: %s, schedulingType: automatic, mode: shareNow, needsApproval: false,
-              assets: [{ video: { url: %s, metadata: { thumbnailOffset: 1500 } } }]%s
+              assets: [{ video: { url: %s, metadata: { thumbnailOffset: %d } } }]%s
             }) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""" % (
-            json.dumps(texto, ensure_ascii=False), json.dumps(cid), json.dumps(url_video),
+            json.dumps(texto, ensure_ascii=False), json.dumps(cid), json.dumps(url_video), int(portada_ms),
             (", metadata: " + meta) if meta else "")
         try:
             res = _gql(m)["createPost"]
