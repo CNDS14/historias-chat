@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install gradio_client
+      - run: pip install gradio_client pillow
       - name: Generar
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
