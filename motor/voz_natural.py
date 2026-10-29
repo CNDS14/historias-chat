@@ -11,11 +11,11 @@ CACHE = os.path.join(RAIZ, "cache_voz")   # lo llena el flujo "Preparar voces"; 
 SR = 44100
 # voz: (archivo de referencia, ajuste de tono al final con rubberband: (pitch, tempo) o None)
 BANCO = {
-    "sofia": ("sofia.wav", None), "madura": ("sofia.wav", (0.86, 0.97)), "joven_f": ("joven_f.wav", None),
+    "sofia": ("sofia.wav", None), "madura": ("madura.wav", None), "joven_f": ("joven_f.wav", None),
     "andres": ("andres.wav", None), "grave": ("andres.wav", (0.82, 0.96)), "joven_m": ("joven_m.wav", None),
 }
 # subir la versión de una voz cuando cambia su referencia o su ajuste: invalida sus líneas ya preparadas
-VERSION = {"madura": "2", "joven_f": "2", "joven_m": "2", "grave": "2"}
+VERSION = {"madura": "3", "joven_f": "2", "joven_m": "2", "grave": "2"}
 GENERO = {"sofia": "f", "madura": "f", "joven_f": "f", "andres": "m", "grave": "m", "joven_m": "m"}
 # emoción: (exaggeration, cfg_weight, temperature, tempo final)
 EMOCION = {
