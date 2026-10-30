@@ -109,5 +109,17 @@
  "siluetas": {
   "yo": "cuarto",
   "contacto": "porche"
+ },
+ "_publicacion": {
+  "video_id": "2182456352342179",
+  "url": "https://www.facebook.com/reel/2182456352342179/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-30T23:00:37",
+  "voces": [
+   "nat:sofia",
+   "nat:andres"
+  ],
+  "fondo": "siluetas/cuarto/porche",
+  "tema": "verde"
  }
 }
