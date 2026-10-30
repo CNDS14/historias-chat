@@ -1,0 +1,17 @@
+{
+ "modo": "editar",
+ "space": "mcp-tools/FLUX.1-Kontext-Dev",
+ "estilo": "Keep exactly the same character design, face, hairstyle, outfit and the same 1940s hand-drawn theatrical animation style with clean ink lines and cel shading. Plain flat light grey background, every piece clearly separated with empty space around it, nothing overlapping, no shadows on the background, no text.",
+ "escenas": {
+  "andres_titere": {
+   "ref": "personajes/elenco_boleto/refs/andres.png",
+   "prompt": "Turn this character into a 2D cut-out animation puppet: draw the separate pieces laid out apart on the page - the head with neck, facing three-quarter view, neutral expression; the torso without arms; the left upper arm; the left forearm with an open hand; the right upper arm; the right forearm with an open hand; the hips with both legs and shoes.",
+   "seed": 501
+  },
+  "lucia_titere": {
+   "ref": "personajes/elenco_boleto/refs/lucia.png",
+   "prompt": "Turn this character into a 2D cut-out animation puppet: draw the separate pieces laid out apart on the page - the head with neck, facing three-quarter view, neutral expression; the torso without arms; the left upper arm; the left forearm with an open hand; the right upper arm; the right forearm with an open hand; the hips with both legs and shoes.",
+   "seed": 502
+  }
+ }
+}

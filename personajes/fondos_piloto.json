@@ -1,0 +1,8 @@
+{
+ "estilo": "Background painting for a 1940s classic hand-drawn animated drama, vertical composition, no people, no text.",
+ "negativo": "people, person, character, text, watermark, blurry, photorealistic, 3d render",
+ "formato": "9:16",
+ "personajes": {
+  "fondo_oficina": "An empty corporate office at night: a large wooden desk in the middle ground, two chairs facing each other, a window with city lights behind, a filing cabinet, a desk lamp with warm light, dramatic film-noir lighting, enough empty floor space in the foreground for two standing characters."
+ }
+}
