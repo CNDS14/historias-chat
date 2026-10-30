@@ -1,0 +1,22 @@
+{
+ "modo": "animar",
+ "space": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+ "estilo": "Keep the exact same 1940s hand-drawn animation style, same character design and colors, subtle natural motion, no camera cuts, no text.",
+ "clips": {
+  "c7_sofia_llora": {
+   "imagen": "personajes/escenas_boleto_p1/e7_sofia_furia.png",
+   "segundos": 3.5,
+   "prompt": "The woman cries: her lips tremble, she blinks slowly and tears roll down her cheeks, her shoulders shake slightly as she breathes in, her hair moves softly."
+  },
+  "c1_sofia_ganamos": {
+   "imagen": "personajes/escenas_boleto_p1/e1_sofia_ganamos.png",
+   "segundos": 3.5,
+   "prompt": "The woman gasps in joy, her eyes widen, she lifts the lottery ticket closer to her face and shakes it with excitement, her earrings swing, warm lamp light flickers."
+  },
+  "c5_lucia_maleta": {
+   "imagen": "personajes/escenas_boleto_p1/e5_lucia_maleta.png",
+   "segundos": 3.5,
+   "prompt": "The elegant woman slowly turns her head toward the camera with a cold smile, waves the lottery ticket between her fingers, then lifts her suitcase."
+  }
+ }
+}

@@ -13,6 +13,25 @@ salida = os.path.splitext(ruta)[0]
 os.makedirs(salida, exist_ok=True)
 c = Client(lote.get("space", "mcp-tools/Qwen-Image"), token=os.environ.get("HF_TOKEN") or None, verbose=False)
 fallos = 0
+if lote.get("modo") == "animar":   # clip corto de video a partir de una escena (Wan 2.2 image-to-video)
+    from gradio_client import handle_file
+    import shutil
+    items = list(lote["clips"].items())
+    for i, (nombre, e) in enumerate(items):
+        destino = os.path.join(salida, nombre + ".mp4")
+        if os.path.exists(destino):
+            print("·", nombre, "ya existe"); continue
+        try:
+            vid, _ = c.predict(input_image=handle_file(e["imagen"]), prompt=e["prompt"] + " " + lote.get("estilo", ""),
+                               steps=e.get("pasos", 6), duration_seconds=e.get("segundos", 3.5), guidance_scale=1, guidance_scale_2=1,
+                               seed=e.get("seed", 42), randomize_seed=False, api_name="/generate_video")
+            vid = vid.get("video") if isinstance(vid, dict) else vid
+            shutil.copy(vid, destino)
+            print("✅", nombre)
+        except Exception as x:
+            fallos += 1
+            print("❌", nombre, x)
+    sys.exit(1 if fallos == len(items) else 0)
 if lote.get("modo") == "editar":   # escena a partir de una referencia del personaje (FLUX.1 Kontext)
     from gradio_client import handle_file
     items = list(lote["escenas"].items())
