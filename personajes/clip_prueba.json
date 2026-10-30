@@ -1,0 +1,13 @@
+{
+ "modo": "animar",
+ "space": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+ "estilo": "Keep the exact same 1940s hand-drawn animation style, same character design and colors, subtle natural motion, no camera cuts, no text.",
+ "clips": {
+  "prueba_c7_llora": {
+   "imagen": "personajes/escenas_boleto_p1/e7_sofia_furia.png",
+   "segundos": 2.0,
+   "prompt": "The woman cries: her lips tremble, she blinks slowly and tears roll down her cheeks, her shoulders shake slightly as she breathes in, her hair moves softly.",
+   "pasos": 4
+  }
+ }
+}
