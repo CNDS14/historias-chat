@@ -13,7 +13,7 @@ W, H, FPS = 1080, 1920, 30
 AQUI = os.path.join(RAIZ, "salida")
 ESC = os.path.join(RAIZ, "personajes", "escenas_boleto_p1")
 FUENTES = os.path.join(RAIZ, "fuentes")
-ELLA, EL = "es_AR-daniela-high", "es_MX-claude-high"
+ELLA, EL = "nat:sofia", "nat:andres"   # voces naturales con emoción
 ORO = (255, 196, 92)
 
 
@@ -43,9 +43,9 @@ GUION = [
     ("e6_lucia_mesa", ELLA, "Atrás tiene mi letra, Andrés. Yo anoté los números.", ["mi letra"], False),
     ("e6_lucia_mesa", EL, "Ya no. Le pegó su nombre encima.", ["su nombre"], True),
 ]
-FOCO = {  # punto de la cara (fracción del cuadro) para los acercamientos; se ajusta al ver las escenas
-    "e1_sofia_ganamos": (0.5, 0.33), "e2_recuerdo": (0.5, 0.4), "e3_andres_celular": (0.5, 0.35),
-    "e4_sofia_escribe": (0.5, 0.35), "e5_lucia_maleta": (0.5, 0.3), "e6_lucia_mesa": (0.5, 0.35), "e7_sofia_furia": (0.5, 0.42),
+FOCO = {  # punto de la cara (fracción del cuadro) para los acercamientos
+    "e1_sofia_ganamos": (0.5, 0.27), "e2_recuerdo": (0.62, 0.3), "e3_andres_celular": (0.45, 0.38),
+    "e4_sofia_escribe": (0.55, 0.33), "e5_lucia_maleta": (0.42, 0.14), "e6_lucia_mesa": (0.55, 0.22), "e7_sofia_furia": (0.5, 0.3),
 }
 GANCHO = "Ganamos la lotería con mi mejor amigo. Dejó de contestarme"
 
@@ -71,6 +71,7 @@ def boleto():
     y = np.linspace(0, 1, H)[:, None]
     x = np.linspace(0, 1, W)[None, :]
     plieg = 0.55 + 0.45 * np.cos(x * math.pi * 14) ** 2
+    plieg = np.broadcast_to(plieg, (H, W))
     base = np.stack([150 * plieg * (1 - .5 * y), 18 * plieg, 30 * plieg], -1)
     im = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
     d = ImageDraw.Draw(im)
@@ -206,7 +207,7 @@ def construir():
     t = 1.2                      # deja respirar el sonido de marca y el gancho
     lineas, golpes = [], []
     for esc, v, txt, oro, golpe in GUION:
-        a = voz.nivelar(voz.sintetizar(txt, v, 1.08))
+        a = voz.nivelar(voz.sintetizar(txt, v, 1.12))
         d = len(a) / audio.SR
         lineas.append(dict(esc=esc, voz=v, txt=txt, oro=oro, t0=t, t1=t + d, audio=a))
         t += d + (0.35 if v == ELLA else 0.3)
