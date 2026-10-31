@@ -108,5 +108,17 @@
   "#suspenso",
   "#misterio",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1821743212175418",
+  "url": "https://www.facebook.com/reel/1821743212175418/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-31T19:09:11",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "salto/nieve",
+  "tema": "claro"
+ }
 }
