@@ -1,27 +1,5 @@
 [
  {
-  "archivo": "0027_d006-nombre-p1.json",
-  "fecha_utc": "2026-10-28T08:23:13",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261028-082247-d006-nombre-p1.mp4",
-  "textos": {
-   "tiktok": "Un desconocido dice que llevamos 8 meses de novios 😳\nParte 1/2 · Mi hermana usó mi nombre\n¿Por qué lo hizo Elena? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Parte 1 de 2 · Mi hermana usó mi nombre\n\nOcho meses de novios con su nombre y sus fotos. Ella nunca lo había visto… pero conocía la voz del audio.\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #hermanas #pareja #chat",
-   "youtube": "Parte 1 de 2 · Mi hermana usó mi nombre\n\nOcho meses de novios con su nombre y sus fotos. Ella nunca lo había visto… pero conocía la voz del audio.\n\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #hermanas #pareja #chat"
-  },
-  "titulo": "Un desconocido dice que llevamos 8 meses de novios (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6ae1b0da074a2fccd98812bd",
-   "youtube": "6ae1b0e445e232dcee586ada",
-   "instagram": "6ae1b0e746856e876545a026"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7701631298036862229",
-   "instagram": "https://www.instagram.com/reel/DfB_p0xN6Th/",
-   "youtube": "https://www.youtube.com/shorts/D2Nm3eXkqkk"
-  }
- },
- {
   "archivo": "0028_s005-campamento-p3.json",
   "fecha_utc": "2026-10-28T23:10:17",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261028-230950-s005-campamento-p3.mp4",
@@ -151,7 +129,11 @@
    "instagram": "6ae5a5eaeaa24d6f9a632f54"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7702745129009925396",
+   "instagram": "https://www.instagram.com/reel/DfJuQwOIVGw/",
+   "youtube": "https://www.youtube.com/shorts/XsmE03P8Y7E"
+  },
   "portada_ms": 25000
  }
 ]
