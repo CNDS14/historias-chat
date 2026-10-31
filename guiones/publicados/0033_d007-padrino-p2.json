@@ -104,5 +104,17 @@
   "#hermanos",
   "#boda",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1128908893428714",
+  "url": "https://www.facebook.com/reel/1128908893428714/",
+  "tiktok": null,
+  "fecha_utc": "2026-10-31T08:25:24",
+  "voces": [
+   "nat:andres",
+   "nat:grave"
+  ],
+  "fondo": "salto/neon",
+  "tema": "rosa"
+ }
 }
