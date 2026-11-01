@@ -123,11 +123,23 @@ def _base(texto, voz, emocion):
     ex, cfg, temp, tempo = EMOCION[emo]
     m = modelo()
     maximo = 1.2 + len(limpio) / 9.0          # segundos razonables para la línea; más = el modelo divagó
-    for intento in range(3):
-        w = m.generate(limpio, language_id="es", audio_prompt_path=os.path.join(BANCO_DIR, ref),
-                       exaggeration=ex, cfg_weight=cfg + 0.1 * intento, temperature=max(0.5, temp - 0.15 * intento)).squeeze(0).numpy()
+    # el modelo a veces truena en líneas muy cortas ("¿Qué?", "Nadie"): se reintenta con la frase ligeramente cambiada
+    variantes = [limpio, limpio + ".", limpio.rstrip("?!.¿¡ ") + "...", "Mmm, " + limpio]
+    w, error = None, None
+    for intento in range(4):
+        try:
+            import torch
+            torch.manual_seed(1234 + intento)
+            w = m.generate(variantes[intento], language_id="es", audio_prompt_path=os.path.join(BANCO_DIR, ref),
+                           exaggeration=ex, cfg_weight=cfg + 0.1 * min(intento, 2),
+                           temperature=max(0.5, temp - 0.15 * min(intento, 2))).squeeze(0).numpy()
+        except Exception as e:   # error interno del modelo: otra variante
+            error = e
+            continue
         if len(w) / m.sr <= maximo:
             break
+    if w is None:
+        raise RuntimeError(f"Chatterbox no pudo leer «{limpio}»: {error}")
     pitch = ajuste[0] if ajuste else None
     tempo = tempo * (ajuste[1] if ajuste else 1.0)
     a = _post(w, m.sr, pitch, tempo)
