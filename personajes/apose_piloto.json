@@ -1,0 +1,17 @@
+{
+ "modo": "editar",
+ "space": "mcp-tools/FLUX.1-Kontext-Dev",
+ "estilo": "Keep exactly the same character design, face, hairstyle, outfit and the same 1940s hand-drawn theatrical animation style with clean ink lines and cel shading. Single character only, full body from head to shoes, centered, plain flat light grey background, no shadow, no text.",
+ "escenas": {
+  "andres_apose": {
+   "ref": "personajes/elenco_boleto/refs/andres.png",
+   "prompt": "Show this same character standing straight, front view, in a relaxed A-pose: both arms straight down and held slightly away from the body with a clear gap between each arm and the torso, open hands, feet slightly apart, neutral calm expression, mouth closed.",
+   "seed": 611
+  },
+  "lucia_apose": {
+   "ref": "personajes/elenco_boleto/refs/lucia.png",
+   "prompt": "Show this same character standing straight, front view, in a relaxed A-pose: both arms straight down and held slightly away from the body with a clear gap between each arm and the torso, open hands, feet slightly apart, neutral calm expression, mouth closed.",
+   "seed": 612
+  }
+ }
+}
