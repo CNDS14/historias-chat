@@ -1,0 +1,112 @@
+{
+ "id": "s008-llaves-p2",
+ "serie": "Las llaves de mi casa",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Un hombre vive en mi casa cuando viajamos. Mi hermano lo encontró 😶",
+ "gancho_voz": "Un hombre vive en mi casa cuando viajamos. Mi hermano lo encontró.",
+ "hora": "23:57",
+ "contacto": {
+  "nombre": "Leo 🧢",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Leo, contéstame"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel ya llamó a la policía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sigo encerrado en el cuarto de visitas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía, aquí vive alguien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay ropa en el clóset. Un cepillo de dientes"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese es nuestro calendario de viajes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tiene todas sus fechas. Hasta las de diciembre"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es ese hombre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay cartas con su nombre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es el señor que les vendió la casa"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "Nunca se fue…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya llegó la policía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él ya no está"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dejó una nota en la mesa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Nos vemos en su próximo viaje"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Se quedan en esa casa?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la vendía",
+   "Yo me quedaba"
+  ]
+ },
+ "descripcion": "El hombre que les vendió la casa nunca se fue: vive ahí cada vez que ellos viajan. Y ya sabe cuándo es el próximo viaje. 🔑",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#casa",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "sala",
+  "contacto": "cuarto"
+ }
+}

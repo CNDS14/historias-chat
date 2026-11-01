@@ -1,0 +1,104 @@
+{
+ "id": "d009-universidad-p2",
+ "serie": "La universidad de mi primo",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá pagó la universidad de mi primo. Es mi hermano y nadie me dijo 💔",
+ "gancho_voz": "Papá pagó la universidad de mi primo. Es mi hermano y nadie me dijo.",
+ "hora": "20:40",
+ "contacto": {
+  "nombre": "Papá",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿Mamá lo sabe?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde antes de que naciera"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrés es dos años menor que yo"
+  },
+  {
+   "de": "yo",
+   "texto": "O sea que engañaste a mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y ella decidió quedarse"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y la tía Marta?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo crio desde que murió su mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y mi carrera, papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Solo alcanzaba para uno"
+  },
+  {
+   "de": "yo",
+   "emocion": "triste",
+   "texto": "Y lo elegiste a él"
+  },
+  {
+   "de": "ellos",
+   "texto": "No, hija. Yo te elegí a ti"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Fue tu mamá la que me pidió que fuera él"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dijo que tú me tenías todos los días"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Y que él nunca tuvo a su papá"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Su mamá hizo bien?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la entendía",
+   "Fue injusto"
+  ]
+ },
+ "descripcion": "Su papá tuvo un hijo fuera del matrimonio y le pagó la universidad a él. Lo que nadie esperaba es quién lo decidió. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

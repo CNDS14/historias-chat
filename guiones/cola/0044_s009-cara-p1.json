@@ -1,0 +1,103 @@
+{
+ "id": "s009-cara-p1",
+ "serie": "La que tiene mi cara",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi mejor amiga me vio en la terminal. Yo estaba en mi casa 👀",
+ "gancho_voz": "Mi mejor amiga me vio en la terminal. Yo estaba en mi casa.",
+ "hora": "19:20",
+ "contacto": {
+  "nombre": "Vale 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué me ignoraste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te grité tres veces en la terminal"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuál terminal? Estoy en mi casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "No juegues. Traías un abrigo verde"
+  },
+  {
+   "de": "sistema",
+   "texto": "Vale envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa soy yo…"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero yo no tengo ese abrigo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es de hace cinco minutos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Compró un boleto al pueblo de tu abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y dijo su nombre en la taquilla"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lucía. Como tú"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Me dijo: salúdame a Luchi"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo vi antes de que lo borraras"
+  },
+  {
+   "de": "yo",
+   "texto": "Así solo me dice mi abuela"
+  },
+  {
+   "de": "yo",
+   "texto": "Vale, no la sigas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tarde"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Voy dos asientos detrás de ella"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es la otra Lucía?",
+  "siguiente": "Mañana: a quién va a ver"
+ },
+ "descripcion": "Su mejor amiga la vio en la terminal de autobuses, con su cara y su nombre. Pero ella nunca salió de su casa. 👀",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#gemelas",
+  "#chat"
+ ]
+}

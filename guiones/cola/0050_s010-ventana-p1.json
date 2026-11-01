@@ -1,0 +1,110 @@
+{
+ "id": "s010-ventana-p1",
+ "serie": "La ventana del abuelo",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi abuelo dice que lo saludo cada noche por su ventana. Vivo lejos 👀",
+ "gancho_voz": "Mi abuelo dice que lo saludo cada noche por su ventana. Vivo lejos.",
+ "hora": "23:05",
+ "contacto": {
+  "nombre": "Abuelo 👴🏻",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hoy no pasaste a saludarme"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Saludarte?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por la ventana. Como cada noche"
+  },
+  {
+   "de": "ellos",
+   "texto": "A las once en punto"
+  },
+  {
+   "de": "yo",
+   "texto": "Abuelo, vivo a seis horas de ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "No te burles de tu abuelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya llegaste. Te estoy viendo"
+  },
+  {
+   "de": "sistema",
+   "texto": "Abuelo envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa es mi gorra roja"
+  },
+  {
+   "de": "yo",
+   "texto": "La dejé en tu casa en diciembre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. Siempre la traes"
+  },
+  {
+   "de": "yo",
+   "texto": "Abuelo, cierra la cortina"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "¡ESE NO SOY YO!"
+  },
+  {
+   "de": "ellos",
+   "texto": "Claro que eres tú"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Dice que hoy quiere entrar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Ya está tocando la puerta"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién saluda al abuelo?",
+  "siguiente": "Mañana: quién estaba en la ventana"
+ },
+ "descripcion": "Su abuelo dice que cada noche a las once él pasa a saludarlo por la ventana. Él vive a seis horas. Y hoy el de la ventana quiere entrar. 👀",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#abuelo",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "cuarto",
+  "contacto": "sala"
+ }
+}

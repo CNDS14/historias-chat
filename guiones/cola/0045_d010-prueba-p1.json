@@ -1,0 +1,110 @@
+{
+ "id": "d010-prueba-p1",
+ "serie": "La prueba de papá",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Le regalamos a papá una prueba de ADN. Dice que no soy su hijo 🧬",
+ "gancho_voz": "Le regalamos a papá una prueba de ADN. Dice que no soy su hijo.",
+ "hora": "18:30",
+ "contacto": {
+  "nombre": "Elena 🌻",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Mario, ¿ya viste los resultados?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Los de la prueba que le regalamos a papá"
+  },
+  {
+   "de": "yo",
+   "texto": "No. ¿Salió algo raro?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá y yo: padre e hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá y tú…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nada"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que nada?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cero parentesco"
+  },
+  {
+   "de": "yo",
+   "texto": "Está mal. Hay que repetirla"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Mamá me pidió que no te dijera"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "Elena, lo leí"
+  },
+  {
+   "de": "sistema",
+   "texto": "Elena envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es el que sale abajo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice: medio hermano. Leo Ruiz"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Ruiz? Como Ramón, el amigo de papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es su hijo, Mario"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Y papá acaba de leerlo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Papá ya lo sabía?",
+  "siguiente": "Mañana: lo que dijo papá"
+ },
+ "descripcion": "Le regalaron a su papá una prueba de ADN por su cumpleaños. El resultado dice que su hermano no es su hijo… y que su mejor amigo sí tiene uno. 🧬",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "oficina",
+  "contacto": "cocina"
+ }
+}

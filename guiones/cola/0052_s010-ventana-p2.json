@@ -1,0 +1,109 @@
+{
+ "id": "s010-ventana-p2",
+ "serie": "La ventana del abuelo",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Alguien se hace pasar por mí con mi abuelo cada noche. Ya entró 😶",
+ "gancho_voz": "Alguien se hace pasar por mí con mi abuelo cada noche. Ya entró.",
+ "hora": "23:20",
+ "contacto": {
+  "nombre": "Abuelo 👴🏻",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Abuelo, contéstame"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya le llamé a la vecina"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya entró"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está haciendo té"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mario. El de la casa de al lado"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué trae mi gorra?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Viene cada noche desde que enterramos a tu abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se la pone para que me ría"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Tú sabías que no era yo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde la primera noche"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Entonces por qué me asustaste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque así me contestaste en un minuto"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Otras veces tardas tres días"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él viene cada noche"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Tú nunca vienes"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Daniel debe volver?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo me regresaba",
+   "Yo le llamaba"
+  ]
+ },
+ "descripcion": "El que saludaba al abuelo cada noche no era un extraño. Y lo que el abuelo le confesó a su nieto dolió más que el susto. 👴🏻",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#abuelo",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "cuarto",
+  "contacto": "sala"
+ }
+}

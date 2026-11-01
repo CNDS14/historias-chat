@@ -1,0 +1,113 @@
+{
+ "id": "d010-prueba-p3",
+ "serie": "La prueba de papá",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi papá supo 30 años que no soy su hijo y nunca dijo nada 💔",
+ "gancho_voz": "Mi papá supo 30 años que no soy su hijo y nunca dijo nada.",
+ "hora": "19:10",
+ "contacto": {
+  "nombre": "Elena 🌻",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Elena, ¿qué dice la carta?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es de papá. Para ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "La escribió el día que se enteró"
+  },
+  {
+   "de": "ellos",
+   "texto": "«Hoy supe que no eres mío»"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "«Y hoy decidí que sí lo eres»"
+  },
+  {
+   "de": "yo",
+   "texto": "Elena, no puedo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay más"
+  },
+  {
+   "de": "ellos",
+   "texto": "«Si algún día lo sabes, no culpes a tu mamá»"
+  },
+  {
+   "de": "ellos",
+   "texto": "«Yo también le fallé»"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y Ramón?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá dice que Ramón nunca supo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y que no quiere que lo sepa"
+  },
+  {
+   "de": "yo",
+   "texto": "Tengo un hermano que no sabe que existo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sabe"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Leo te acaba de escribir"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te mandó un mensaje hace un minuto"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Mario le contesta a Leo?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le contestaba",
+   "Yo lo ignoraba"
+  ]
+ },
+ "descripcion": "Su papá supo durante treinta años que no era su hijo y lo crio igual. Ahora su medio hermano le escribió, y su papá le pidió silencio. 🧬",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "oficina",
+  "contacto": "cocina"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "d009-universidad-p1",
+ "serie": "La universidad de mi primo",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá le pagó la universidad a mi primo. A mí me dijo que no podía 🎓",
+ "gancho_voz": "Papá le pagó la universidad a mi primo. A mí me dijo que no podía.",
+ "hora": "20:15",
+ "contacto": {
+  "nombre": "Papá",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Papá, ¿ya viste el grupo de la familia?"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrés se graduó"
+  },
+  {
+   "de": "yo",
+   "texto": "Y escribió: «Gracias, tío Luis. Sin ti no lo logro»"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ay, hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "Déjame explicarte"
+  },
+  {
+   "de": "yo",
+   "texto": "Cuatro años de universidad, papá"
+  },
+  {
+   "de": "yo",
+   "texto": "A mí me dijiste que no alcanzaba"
+  },
+  {
+   "de": "yo",
+   "emocion": "triste",
+   "texto": "Yo tuve que dejar la carrera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y no hay un día que no me pese"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Entonces por qué él sí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se lo prometí a su mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿A la tía Marta?"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Marta no es su mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo vi antes de que lo borraras"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés no es tu primo, hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es tu hermano"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Su mamá lo sabía?",
+  "siguiente": "Mañana: lo que sabía su mamá"
+ },
+ "descripcion": "Ella dejó la carrera porque no había dinero. Hoy su primo le agradeció a su papá por pagarle la suya… y no es su primo. 🎓",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

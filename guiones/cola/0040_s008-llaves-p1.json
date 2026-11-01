@@ -1,0 +1,105 @@
+{
+ "id": "s008-llaves-p1",
+ "serie": "Las llaves de mi casa",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi hermano dice que mi esposo le abrió. Mi esposo está conmigo 😨",
+ "gancho_voz": "Mi hermano dice que mi esposo le abrió. Mi esposo está conmigo.",
+ "hora": "23:48",
+ "contacto": {
+  "nombre": "Leo 🧢",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Oye, ¿por qué no me dijiste que cambiaron la sala?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que la sala? Leo, ¿dónde estás?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En tu casa. Vine de sorpresa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Daniel me abrió"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel está aquí conmigo. Estamos en la costa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me acaba de servir café"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese es el suéter de Daniel"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "Pero ese no es Daniel"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Dice que siempre cuida la casa cuando ustedes viajan"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué lo borraste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque me está viendo escribir"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, sal de ahí. Ya"
+  },
+  {
+   "de": "ellos",
+   "texto": "No puedo"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Cerró la puerta con llave. Por fuera"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién tiene sus llaves?",
+  "siguiente": "Mañana: quién vive en su casa"
+ },
+ "descripcion": "Ella está de viaje con su esposo. Su hermano llegó de sorpresa a su casa… y un hombre con el suéter de su esposo le abrió. 🔑",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#casa",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "sala",
+  "contacto": "cuarto"
+ }
+}

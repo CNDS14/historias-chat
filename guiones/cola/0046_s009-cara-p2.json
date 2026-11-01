@@ -1,0 +1,103 @@
+{
+ "id": "s009-cara-p2",
+ "serie": "La que tiene mi cara",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Una mujer con mi cara y mi nombre fue a ver a mi abuela 😶",
+ "gancho_voz": "Una mujer con mi cara y mi nombre fue a ver a mi abuela.",
+ "hora": "21:05",
+ "contacto": {
+  "nombre": "Vale 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya llegamos al pueblo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Caminó directo a casa de tu abuela"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Sin preguntarle a nadie?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Como si conociera el camino"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi mamá no me contesta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya tocó la puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu abuela abrió"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y la abrazó, Lucía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Como te abraza a ti"
+  },
+  {
+   "de": "yo",
+   "texto": "Porque cree que soy yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "No"
+  },
+  {
+   "de": "ellos",
+   "texto": "La llamó Marta"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Marta? Así se iba a llamar mi hermana"
+  },
+  {
+   "de": "yo",
+   "emocion": "triste",
+   "texto": "La bebé que mamá perdió"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu abuela está llorando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que tu mamá nunca la perdió"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Que la regaló el día que naciste tú"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué la regalaron?",
+  "siguiente": "Mañana: lo que trae Marta"
+ },
+ "descripcion": "La mujer con su cara fue directo a casa de su abuela. Su abuela no la confundió: la llamó por otro nombre. 😶",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#gemelas",
+  "#chat"
+ ]
+}

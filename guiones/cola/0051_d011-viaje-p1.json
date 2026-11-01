@@ -1,0 +1,95 @@
+{
+ "id": "d011-viaje-p1",
+ "serie": "Mamá volvió sola",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mis papás se fueron de viaje por sus 35 años. Mamá volvió sola ✈️",
+ "gancho_voz": "Mis papás se fueron de viaje por sus 35 años. Mamá volvió sola.",
+ "hora": "16:20",
+ "contacto": {
+  "nombre": "Mamá 🌺",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya llegué, hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "No vayas por mí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que ya? Era hasta el domingo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se quedó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que no va a volver"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "MAMÁ, ¿QUÉ PASÓ?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nada malo. Está bien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Rentó un cuarto frente al mar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Se pelearon?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No. Fue una cena bonita"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Ahí le pedí el divorcio"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, lo leí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿El divorcio? Llevan treinta y cinco años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Treinta y cinco años esperando el momento"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué esperaba su mamá?",
+  "siguiente": "Mañana: lo que mamá nunca dijo"
+ },
+ "descripcion": "Se fueron de viaje para celebrar 35 años de casados. Su mamá volvió sola, y su papá dice que ya no regresa. ✈️",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#pareja",
+  "#chat"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "d010-prueba-p2",
+ "serie": "La prueba de papá",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "La prueba de ADN dice que mi papá no es mi papá. Él ya la leyó 💔",
+ "gancho_voz": "La prueba de ADN dice que mi papá no es mi papá. Él ya la leyó.",
+ "hora": "18:45",
+ "contacto": {
+  "nombre": "Elena 🌻",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿Qué dijo papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se fue al patio con una caja"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuál caja?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Una que tenía escondida en el clóset"
+  },
+  {
+   "de": "sistema",
+   "texto": "Elena envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esas son mis fotos de bebé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Abajo de las fotos había esto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Una prueba de paternidad"
+  },
+  {
+   "de": "ellos",
+   "texto": "De hace treinta años"
+  },
+  {
+   "de": "yo",
+   "emocion": "duda",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo mismo que la de hoy"
+  },
+  {
+   "de": "yo",
+   "emocion": "triste",
+   "texto": "Él ya lo sabía…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde que tenías dos meses"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y mamá?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Mamá no sabe que él lo sabe"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué se calló papá?",
+  "siguiente": "Mañana: la carta de la caja"
+ },
+ "descripcion": "Una prueba de ADN reveló que su papá no es su papá. Pero en una caja escondida había otra prueba igual… de hace treinta años. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "oficina",
+  "contacto": "cocina"
+ }
+}

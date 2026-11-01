@@ -1,0 +1,107 @@
+{
+ "id": "s009-cara-p3",
+ "serie": "La que tiene mi cara",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Tengo una gemela y nadie me lo dijo. Mi amiga está con ella 💔",
+ "gancho_voz": "Tengo una gemela y nadie me lo dijo. Mi amiga está con ella.",
+ "hora": "22:30",
+ "contacto": {
+  "nombre": "Vale 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Vale, pásale el celular"
+  },
+  {
+   "de": "ellos",
+   "texto": "No quiere. Dice que tú decides"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué la regaló mi mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eran muy pobres"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y tu tía Elena no podía tener hijos"
+  },
+  {
+   "de": "yo",
+   "texto": "La tía Elena se fue lejos cuando yo nací"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con Marta"
+  },
+  {
+   "de": "yo",
+   "emocion": "triste",
+   "texto": "Todos lo sabían…"
+  },
+  {
+   "de": "ellos",
+   "texto": "Marta trae una carta"
+  },
+  {
+   "de": "sistema",
+   "texto": "Vale envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Es la letra de mi mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice: perdónenme las dos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Marta vino a conocerte"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Pero tu mamá le hizo jurar que nunca te buscaría"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo leí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso no se acerca"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te está esperando en la terminal"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Lucía debe ir a verla?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo iba",
+   "Yo no iba"
+  ]
+ },
+ "descripcion": "Su mamá regaló a su gemela el día que nacieron y le hizo jurar que nunca la buscaría. Hoy la está esperando en la terminal. 💔",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#gemelas",
+  "#chat"
+ ]
+}

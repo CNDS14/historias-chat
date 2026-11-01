@@ -1,0 +1,101 @@
+{
+ "id": "d011-viaje-p2",
+ "serie": "Mamá volvió sola",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mamá le pidió el divorcio a papá en su viaje de aniversario 💔",
+ "gancho_voz": "Mamá le pidió el divorcio a papá en su viaje de aniversario.",
+ "hora": "16:45",
+ "contacto": {
+  "nombre": "Mamá 🌺",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿Esperando qué, mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "A que tú y tu hermano crecieran"
+  },
+  {
+   "de": "ellos",
+   "texto": "Luego, a que tu abuela se fuera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Siempre había algo"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero ustedes se quieren"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nos queremos. Como amigos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace mucho"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y papá qué dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que ya lo sabía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que él también estaba esperando"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué no se fue él primero?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque la del miedo era yo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Miedo de qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "De empezar de cero a los sesenta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no tengo miedo, hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mañana firmo el contrato de mi casa nueva"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Su mamá hizo bien?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la apoyaba",
+   "Yo la detenía"
+  ]
+ },
+ "descripcion": "Treinta y cinco años de casados y una cena frente al mar. Su mamá pidió el divorcio… y su papá también lo estaba esperando. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#pareja",
+  "#chat"
+ ]
+}
