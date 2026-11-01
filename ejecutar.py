@@ -71,8 +71,15 @@ def corrida(prueba=False, respaldo=False):
         if any(f > turno for f in fechas):
             resumen(f"Este turno (desde {turno:%d/%m %H:%M} UTC) ya se publicó. Se omite.")
             return 0
-        if sum(f > ahora - dt.timedelta(hours=20) for f in fechas) >= cfg.get("max_por_dia", 2):
-            resumen(f"Ya hay {cfg.get('max_por_dia', 2)} publicaciones en las últimas 20 h. Se omite.")
+        # Un disparo que llega muy tarde (respaldo de GitHub, horas después) ya no publica: soltaría el video
+        # a deshoras (p. ej. 2–3 a. m. en México) y además empujaría al turno siguiente.
+        if ahora - turno > dt.timedelta(hours=cfg.get("tolerancia_turno_h", 3)):
+            resumen(f"Disparo tardío ({ahora:%H:%M} UTC, turno {turno + dt.timedelta(minutes=10):%H:%M}). Se omite.")
+            return 0
+        # Separación mínima entre dos videos (antes era «máx. 2 en 20 h», que con un video tardío
+        # bloqueaba el turno de las 02:05 y dejaba todo corrido para siempre).
+        if any(f > ahora - dt.timedelta(hours=4) for f in fechas):
+            resumen("Hubo una publicación hace menos de 4 h. Se omite.")
             return 0
     cola = sorted(glob.glob(os.path.join(COLA, "*.json")))
     if not cola:
