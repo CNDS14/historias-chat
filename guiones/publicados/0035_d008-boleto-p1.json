@@ -109,5 +109,17 @@
  "siluetas": {
   "yo": "sala",
   "contacto": "cocina"
+ },
+ "_publicacion": {
+  "video_id": "2143174152959344",
+  "url": "https://www.facebook.com/reel/2143174152959344/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-01T19:10:49",
+  "voces": [
+   "nat:sofia",
+   "nat:andres"
+  ],
+  "fondo": "siluetas/sala/cocina",
+  "tema": "rosa"
  }
 }
