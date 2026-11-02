@@ -96,5 +96,17 @@
   "#suspenso",
   "#misterio",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1865710924437981",
+  "url": "https://www.facebook.com/reel/1865710924437981/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-02T02:09:38",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "carrera/dia",
+  "tema": "claro"
+ }
 }
