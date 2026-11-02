@@ -27,6 +27,14 @@
   },
   {
    "de": "yo",
+   "texto": "¿Y nunca me dijeron nada?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella no quiso. Y yo la obedecí"
+  },
+  {
+   "de": "yo",
    "texto": "Andrés es dos años menor que yo"
   },
   {
@@ -74,6 +82,11 @@
   {
    "de": "yo",
    "texto": "¿Mamá?"
+  },
+  {
+   "de": "yo",
+   "emocion": "triste",
+   "texto": "Mamá me abrazó cuando dejé la carrera"
   },
   {
    "de": "ellos",

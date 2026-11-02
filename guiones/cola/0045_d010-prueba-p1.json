@@ -55,6 +55,10 @@
    "texto": "Está mal. Hay que repetirla"
   },
   {
+   "de": "yo",
+   "texto": "Esas pruebas se equivocan todo el tiempo"
+  },
+  {
    "de": "ellos",
    "eliminar": true,
    "texto": "Mamá me pidió que no te dijera"
@@ -63,6 +67,14 @@
    "de": "yo",
    "emocion": "miedo",
    "texto": "Elena, lo leí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mamá sabe algo de esto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá se encerró en su cuarto"
   },
   {
    "de": "sistema",

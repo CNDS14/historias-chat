@@ -43,6 +43,10 @@
   },
   {
    "de": "yo",
+   "texto": "¿Cómo que no va a volver? ¿Está bien?"
+  },
+  {
+   "de": "yo",
    "emocion": "grito",
    "texto": "MAMÁ, ¿QUÉ PASÓ?"
   },
@@ -55,12 +59,20 @@
    "texto": "Rentó un cuarto frente al mar"
   },
   {
+   "de": "ellos",
+   "texto": "Dice que siempre quiso despertar oyendo las olas"
+  },
+  {
    "de": "yo",
    "texto": "¿Se pelearon?"
   },
   {
    "de": "ellos",
    "texto": "No. Fue una cena bonita"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pedimos lo mismo que en nuestra boda"
   },
   {
    "de": "ellos",

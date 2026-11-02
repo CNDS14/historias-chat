@@ -27,6 +27,10 @@
    "texto": "Ya le llamé a la vecina"
   },
   {
+   "de": "yo",
+   "texto": "No le abras a nadie, por favor"
+  },
+  {
    "de": "ellos",
    "texto": "Ya entró"
   },
@@ -43,6 +47,10 @@
    "texto": "Mario. El de la casa de al lado"
   },
   {
+   "de": "ellos",
+   "texto": "El hijo de doña Marta"
+  },
+  {
    "de": "yo",
    "texto": "¿Y por qué trae mi gorra?"
   },
@@ -53,6 +61,10 @@
   {
    "de": "ellos",
    "texto": "Se la pone para que me ría"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me cuenta cómo le fue en el trabajo"
   },
   {
    "de": "yo",

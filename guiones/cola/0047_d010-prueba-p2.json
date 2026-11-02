@@ -28,6 +28,14 @@
   },
   {
    "de": "ellos",
+   "texto": "Leyó el resultado dos veces"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se sentó y no dijo una palabra"
+  },
+  {
+   "de": "ellos",
    "texto": "Se fue al patio con una caja"
   },
   {
@@ -37,6 +45,10 @@
   {
    "de": "ellos",
    "texto": "Una que tenía escondida en el clóset"
+  },
+  {
+   "de": "ellos",
+   "texto": "Arriba de todo, detrás de las mantas"
   },
   {
    "de": "sistema",
@@ -75,6 +87,14 @@
   {
    "de": "ellos",
    "texto": "Desde que tenías dos meses"
+  },
+  {
+   "de": "yo",
+   "texto": "Y nunca me trató distinto que a ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nunca"
   },
   {
    "de": "yo",

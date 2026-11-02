@@ -51,6 +51,14 @@
    "texto": "Todos lo sabían…"
   },
   {
+   "de": "yo",
+   "texto": "Mi abuela, mi tía, mi mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Menos tú y ella"
+  },
+  {
    "de": "ellos",
    "texto": "Marta trae una carta"
   },
@@ -65,6 +73,10 @@
   {
    "de": "ellos",
    "texto": "Dice: perdónenme las dos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y que nunca dejó de pensar en ella"
   },
   {
    "de": "ellos",
