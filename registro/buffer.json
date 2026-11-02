@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0030_s006-dormido-p1.json",
-  "fecha_utc": "2026-10-29T23:19:08",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261029-231840-s006-dormido-p1.mp4",
-  "textos": {
-   "tiktok": "Mi esposo me pidió que le abriera. Estaba dormido a mi lado 😨\nParte 1/2 · Dormido a mi lado\n¿Quién está en la cama? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Mi esposo me pidió que le abriera. Estaba dormido a mi lado 😨\n\nA las 2:41 su esposo le pidió que le abriera la puerta. Pero él estaba dormido a su lado… 😨\n\n¿Quién está en la cama? Te leo en los comentarios 👇\n\nParte 1 de 2 · Dormido a mi lado\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #terror #pareja #chat",
-   "youtube": "Mi esposo me pidió que le abriera. Estaba dormido a mi lado 😨\n\nA las 2:41 su esposo le pidió que le abriera la puerta. Pero él estaba dormido a su lado… 😨\n\n¿Quién está en la cama? Te leo en los comentarios 👇\n\nParte 1 de 2 · Dormido a mi lado\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #terror #pareja #chat"
-  },
-  "titulo": "Mi esposo me pidió que le abriera. Estaba dormido a mi lado (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6ae3d455a83a7fb63c822eff",
-   "youtube": "6ae3d45fa83a7fb63c82309f",
-   "instagram": "6ae3d462a83a7fb63c823125"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7702233226546400533",
-   "instagram": "https://www.instagram.com/reel/DfGK9AUB6kz/",
-   "youtube": "https://www.youtube.com/shorts/maZ-86t04mY"
-  },
-  "portada_ms": 25000
- },
- {
   "archivo": "0031_d007-padrino-p1.json",
   "fecha_utc": "2026-10-30T08:35:03",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261030-083438-d007-padrino-p1.mp4",
@@ -153,7 +130,11 @@
    "instagram": "6ae7f0d848ce42a6b43ba1f4"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7703390453177060628",
+   "instagram": "https://www.instagram.com/reel/DfOM2RJv83S/",
+   "youtube": "https://www.youtube.com/shorts/ZHfBf0mIuDA"
+  },
   "portada_ms": 25000
  }
 ]
