@@ -99,5 +99,17 @@
   "#suspenso",
   "#hermanas",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1125485490457164",
+  "url": "https://www.facebook.com/reel/1125485490457164/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-03T02:09:04",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "claro"
+ }
 }
