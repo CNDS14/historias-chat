@@ -107,5 +107,17 @@
   "#familia",
   "#secretos",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1028991210218180",
+  "url": "https://www.facebook.com/reel/1028991210218180/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-04T19:08:52",
+  "voces": [
+   "nat:sofia",
+   "nat:grave"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "rosa"
+ }
 }
