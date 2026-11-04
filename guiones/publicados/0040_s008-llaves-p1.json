@@ -109,5 +109,17 @@
  "siluetas": {
   "yo": "sala",
   "contacto": "cuarto"
+ },
+ "_publicacion": {
+  "video_id": "2375538026611649",
+  "url": "https://www.facebook.com/reel/2375538026611649/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-04T02:09:01",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "siluetas/sala/cuarto",
+  "tema": "claro"
  }
 }
