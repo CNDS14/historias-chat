@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0035_d008-boleto-p1.json",
-  "fecha_utc": "2026-11-01T19:10:49",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261101-191022-d008-boleto-p1.mp4",
-  "textos": {
-   "tiktok": "Ganamos la lotería con mi mejor amigo. Dejó de contestarme 🍀\nParte 1/3 · El boleto de los lunes\n¿Andrés va a defenderla? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Ganamos la lotería con mi mejor amigo. Dejó de contestarme 🍀\n\nNueve años jugando los mismos números con su mejor amigo. Ganaron… y la esposa de él se quedó el boleto. 🍀\n\n¿Andrés va a defenderla? Te leo en los comentarios 👇\n\nParte 1 de 3 · El boleto de los lunes\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #amistad #chat",
-   "youtube": "Ganamos la lotería con mi mejor amigo. Dejó de contestarme 🍀\n\nNueve años jugando los mismos números con su mejor amigo. Ganaron… y la esposa de él se quedó el boleto. 🍀\n\n¿Andrés va a defenderla? Te leo en los comentarios 👇\n\nParte 1 de 3 · El boleto de los lunes\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #amistad #chat"
-  },
-  "titulo": "Ganamos la lotería con mi mejor amigo. Dejó de contestarme (Parte 1/3) #shorts",
-  "posts": {
-   "tiktok": "6ae78ea1411773964797a848",
-   "youtube": "6ae78eac1e69de2cfc10288f",
-   "instagram": "6ae78eaeb7d22b897a0a2b0c"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7703282523882654997",
-   "instagram": "https://www.instagram.com/reel/DfNc6rPJga-/",
-   "youtube": "https://www.youtube.com/shorts/LKmQy-jUpmI"
-  },
-  "portada_ms": 24696
- },
- {
   "archivo": "0036_s007-futuro-p2.json",
   "fecha_utc": "2026-11-02T02:09:38",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261102-020912-s007-futuro-p2.mp4",
@@ -153,7 +130,11 @@
    "instagram": "6aeb82ba600b02e62722ac33"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7704395244447468808",
+   "instagram": "https://www.instagram.com/reel/DfVLEwKhm0J/",
+   "youtube": "https://www.youtube.com/shorts/dBNP-nK2yqE"
+  },
   "portada_ms": 25000
  }
 ]
