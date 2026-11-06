@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0038_s007-futuro-p3.json",
-  "fecha_utc": "2026-11-03T02:09:04",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261103-020836-s007-futuro-p3.mp4",
-  "textos": {
-   "tiktok": "Mi número del futuro no quería que me casara. Ya sé quién es 😤\nParte 3/3 · Mi número del futuro · la parte 1 está en el perfil\n¿Elena debe casarse con Daniel? 1: Yo me casaba · 2: Yo lo dejaba\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Mi número del futuro no quería que me casara. Ya sé quién es 😤\n\nNo era su número del futuro: era su hermana. Y tenía una razón para que no se casara con Daniel. 💔\n\n¿Elena debe casarse con Daniel? 👇 Comenta 1 si: Yo me casaba · 2 si: Yo lo dejaba\n\nParte 3 de 3 · Mi número del futuro\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #hermanas #chat",
-   "youtube": "Mi número del futuro no quería que me casara. Ya sé quién es 😤\n\nNo era su número del futuro: era su hermana. Y tenía una razón para que no se casara con Daniel. 💔\n\n¿Elena debe casarse con Daniel? 👇 Comenta 1 si: Yo me casaba · 2 si: Yo lo dejaba\n\nParte 3 de 3 · Mi número del futuro\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #hermanas #chat"
-  },
-  "titulo": "Mi número del futuro no quería que me casara. Ya sé quién es (Parte 3/3) #shorts",
-  "posts": {
-   "tiktok": "6ae94227186a5afbce7b0b0d",
-   "youtube": "6ae942320d3397810d08a6c3",
-   "instagram": "6ae9423641f57fdb742d7f7f"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7703761381522312468",
-   "instagram": "https://www.instagram.com/reel/DfQxk0FpXfX/",
-   "youtube": "https://www.youtube.com/shorts/kZ2JTVfrb6w"
-  },
-  "portada_ms": 23673
- },
- {
   "archivo": "0039_d008-boleto-p3.json",
   "fecha_utc": "2026-11-03T19:10:39",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261103-191008-d008-boleto-p3.mp4",
@@ -153,7 +130,11 @@
    "instagram": "6aed36af7b7e47e8f400324e"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7704874612508691732",
+   "instagram": "https://www.instagram.com/reel/DfYf8tJh-Vm/",
+   "youtube": "https://www.youtube.com/shorts/gVcqU4tcLEE"
+  },
   "portada_ms": 25000
  }
 ]
