@@ -107,5 +107,17 @@
   "#misterio",
   "#gemelas",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1780379663046612",
+  "url": "https://www.facebook.com/reel/1780379663046612/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-06T02:08:57",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
