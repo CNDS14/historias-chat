@@ -122,5 +122,17 @@
  "siluetas": {
   "yo": "oficina",
   "contacto": "cocina"
+ },
+ "_publicacion": {
+  "video_id": "1117531694218968",
+  "url": "https://www.facebook.com/reel/1117531694218968/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-07T19:09:52",
+  "voces": [
+   "nat:andres",
+   "nat:sofia"
+  ],
+  "fondo": "siluetas/oficina/cocina",
+  "tema": "noche"
  }
 }
