@@ -1,0 +1,113 @@
+{
+ "id": "s013-llamada-p1",
+ "serie": "La llamada que no hice",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mamá dice que la llamé llorando 12 veces. Mi celular estaba apagado 📵",
+ "gancho_voz": "Mamá dice que la llamé llorando 12 veces. Mi celular estaba apagado.",
+ "hora": "15:40",
+ "contacto": {
+  "nombre": "Mamá 💐",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Ya estás mejor, hija?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya hice lo que me pediste"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué te pedí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me llamaste doce veces llorando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde el hospital"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, yo no te llamé. Estuve en junta"
+  },
+  {
+   "de": "yo",
+   "texto": "Con el celular apagado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Era tu voz, hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me dijiste \"mami\", como de niña"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y qué te pedí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que le diera a un señor la llave de tu casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que tú no podías ir por ella"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Se la diste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace una hora. Vino en moto"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "Mamá, ¡esa no era yo!"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sabía el nombre de tu perro"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Me dijo que ibas a decir que no eras tú"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Me está llamando otra vez. Con tu voz"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién tiene la voz de su hija?",
+  "siguiente": "Mañana: lo que dijo la llamada"
+ },
+ "descripcion": "Su mamá recibió doce llamadas de ella, llorando, pidiendo la llave de su casa. Ella tuvo el celular apagado toda la mañana. 📵",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#mamá",
+  "#chat"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "s012-autobus-p1",
+ "serie": "El hombre del autobús",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi hermana vio a un hombre en el autobús con mi foto de fondo 📱",
+ "gancho_voz": "Mi hermana vio a un hombre en el autobús con mi foto de fondo.",
+ "hora": "21:37",
+ "contacto": {
+  "nombre": "Vale 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "El señor de adelante tiene tu foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué foto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "De fondo de pantalla"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tú, en el parque, con tu abrigo verde"
+  },
+  {
+   "de": "yo",
+   "texto": "Ha de ser alguien que se parece"
+  },
+  {
+   "de": "ellos",
+   "texto": "No. Estoy viendo su galería"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay cientos de fotos tuyas"
+  },
+  {
+   "de": "sistema",
+   "texto": "Vale envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa es mi puerta"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa es la ventana de mi sala"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y tú saliendo del trabajo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Todas son de este mes"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo es él?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Gorra gris, unos cincuenta años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae un sobre amarillo en las piernas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya tocó el timbre para bajar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿En qué parada?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En la tuya"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo voy a seguir"
+  },
+  {
+   "de": "yo",
+   "texto": "Vale, no"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Va caminando hacia tu casa"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es el de la gorra gris?",
+  "siguiente": "Mañana: lo que trae el sobre"
+ },
+ "descripcion": "Su hermana vio en el autobús a un hombre con cientos de fotos de ella: su puerta, su ventana, su salida del trabajo. Y se bajó en su parada. 📱",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#hermanas",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "sala",
+  "contacto": "calle"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "d014-restaurante-p1",
+ "serie": "El restaurante de los dos",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi socio y mejor amigo cerró nuestro restaurante sin avisarme 🔑",
+ "gancho_voz": "Mi socio y mejor amigo cerró nuestro restaurante sin avisarme.",
+ "hora": "08:10",
+ "contacto": {
+  "nombre": "Leo 🍳",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿Por qué hay un candado en el restaurante?"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, contesta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya entregué el local"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que lo entregaste?"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "¡Es de los dos!"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé. Perdóname"
+  },
+  {
+   "de": "yo",
+   "texto": "Diez años, Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "Desde que cocinábamos en la cochera de tu mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no había dinero"
+  },
+  {
+   "de": "yo",
+   "texto": "Si los sábados se llenaba"
+  },
+  {
+   "de": "ellos",
+   "texto": "Faltaba dinero cada semana"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace un año"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué no me dijiste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque sabía quién lo sacaba"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me hagas decirlo"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Las cámaras de la caja lo grabaron todo"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió un video"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese es mi suéter"
+  },
+  {
+   "de": "yo",
+   "emocion": "duda",
+   "texto": "Leo… ese es mi hermano"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué Tomás sacaba el dinero?",
+  "siguiente": "Mañana: lo que Leo calló un año"
+ },
+ "descripcion": "Diez años construyendo un restaurante con su mejor amigo. Una mañana encontró un candado en la puerta, y un video de la caja. 🔑",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#amistad",
+  "#familia",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "calle",
+  "contacto": "oficina"
+ }
+}

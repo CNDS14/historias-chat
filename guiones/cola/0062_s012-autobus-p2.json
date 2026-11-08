@@ -1,0 +1,128 @@
+{
+ "id": "s012-autobus-p2",
+ "serie": "El hombre del autobús",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Un hombre con cientos de fotos mías dejó un sobre en mi puerta ✉️",
+ "gancho_voz": "Un hombre con cientos de fotos mías dejó un sobre en mi puerta.",
+ "hora": "21:58",
+ "contacto": {
+  "nombre": "Vale 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Se detuvo en tu puerta"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo estoy viendo por la ventana"
+  },
+  {
+   "de": "yo",
+   "texto": "No tocó. Solo está parado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dejó el sobre en el piso"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya se va. Lo sigo"
+  },
+  {
+   "de": "yo",
+   "texto": "No, Vale. Ven para acá"
+  },
+  {
+   "de": "yo",
+   "texto": "Voy a abrirlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Espera a que llegue"
+  },
+  {
+   "de": "yo",
+   "texto": "Son fotos mías. Todas"
+  },
+  {
+   "de": "yo",
+   "texto": "Y una carta"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "yo",
+   "texto": "\"Señora, su esposo me paga para seguirla\""
+  },
+  {
+   "de": "yo",
+   "texto": "\"Ya no quiero hacerlo. Usted no hace nada malo\""
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Mario?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Tu Mario?"
+  },
+  {
+   "de": "yo",
+   "texto": "Aquí están los recibos"
+  },
+  {
+   "de": "yo",
+   "texto": "Con su firma"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya llegué. Estoy en la esquina"
+  },
+  {
+   "de": "sistema",
+   "texto": "Nuevo mensaje de Mario"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario me acaba de escribir"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "\"Ya voy para la casa. ¿Te llegó algo hoy?\""
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le dice a Mario que lo sabe?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo enfrentaba",
+   "Yo me callaba"
+  ]
+ },
+ "descripcion": "El hombre del autobús dejó un sobre con fotos de ella y una carta. Lo que dice la carta cambia todo lo que creía de su casa. ✉️",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#hermanas",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "sala",
+  "contacto": "calle"
+ }
+}

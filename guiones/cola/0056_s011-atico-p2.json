@@ -1,0 +1,119 @@
+{
+ "id": "s011-atico-p2",
+ "serie": "Alguien en el ático",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Alguien baja del ático a ver a mi hija cuando dormimos 😶",
+ "gancho_voz": "Alguien baja del ático a ver a mi hija cuando dormimos.",
+ "hora": "00:31",
+ "contacto": {
+  "nombre": "Daniel 💙",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya subí al ático"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel, alguien vive aquí"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cómo que vive?"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay una cobija doblada"
+  },
+  {
+   "de": "yo",
+   "texto": "Latas de comida. Una vela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Bájate de ahí. Voy para allá"
+  },
+  {
+   "de": "yo",
+   "texto": "Espera"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay dibujos pegados en la pared"
+  },
+  {
+   "de": "sistema",
+   "texto": "Enviaste una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Esos son los dibujos de Lucía"
+  },
+  {
+   "de": "yo",
+   "texto": "Todos dicen \"para Mari\""
+  },
+  {
+   "de": "yo",
+   "texto": "Y hay una foto vieja de esta casa"
+  },
+  {
+   "de": "yo",
+   "texto": "Con una señora en la puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le escribí al dueño"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que es su mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que vivió ahí cuarenta años"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y dónde está ella?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En un asilo, del otro lado de la ciudad"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace un año"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel…"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "La vela todavía está caliente"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Cómo entra Mari a la casa?",
+  "siguiente": "Mañana: quién es Mari"
+ },
+ "descripcion": "En el ático hay una cobija, comida y los dibujos de su hija para una tal Mari. La dueña de esa foto vive en un asilo desde hace un año. 🕯️",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#casa",
+  "#chat"
+ ]
+}

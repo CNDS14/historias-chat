@@ -1,0 +1,111 @@
+{
+ "id": "s011-atico-p1",
+ "serie": "Alguien en el ático",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi esposo vio en el monitor a nuestra hija hablando con alguien 😨",
+ "gancho_voz": "Mi esposo vio en el monitor a nuestra hija hablando con alguien.",
+ "hora": "23:48",
+ "contacto": {
+  "nombre": "Daniel 💙",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Quién está en el cuarto de Lucía?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La estoy viendo en el monitor"
+  },
+  {
+   "de": "yo",
+   "texto": "Nadie. Está dormida"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo estoy en la sala"
+  },
+  {
+   "de": "ellos",
+   "texto": "No está dormida"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está sentada en la cama, hablando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mira hacia el techo y se ríe"
+  },
+  {
+   "de": "ellos",
+   "texto": "Acaba de decir \"ya bájate\""
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sube. Ahora"
+  },
+  {
+   "de": "sistema",
+   "texto": "Daniel envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mira el techo del pasillo"
+  },
+  {
+   "de": "ellos",
+   "texto": "La tapa del ático está abierta"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa tapa no se abre desde que llegamos"
+  },
+  {
+   "de": "yo",
+   "texto": "Ni siquiera tenemos escalera"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que su amiga le trae dulces"
+  },
+  {
+   "de": "yo",
+   "texto": "Que baja cuando nos dormimos"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué amiga?"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "Hay una escalera colgando del ático. No es nuestra"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién baja del ático?",
+  "siguiente": "Mañana: lo que había en el ático"
+ },
+ "descripcion": "Su esposo trabaja de noche y vio en el monitor a su hija hablando con alguien en el techo. La tapa del ático estaba abierta. 😨",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#casa",
+  "#chat"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "d012-renuncia-p2",
+ "serie": "Sale a trabajar cada mañana",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi esposo renunció a escondidas y va al hospital cada mañana 🏥",
+ "gancho_voz": "Mi esposo renunció a escondidas y va al hospital cada mañana.",
+ "hora": "10:40",
+ "contacto": {
+  "nombre": "Andrés ❤️",
+  "voz": "m",
+  "timbre": "andres",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Es tu papá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mi papá?"
+  },
+  {
+   "de": "yo",
+   "texto": "No hablo con él desde hace cinco años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé. Él también lo sabe"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me llamó hace cuatro meses"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le encontraron algo en la sangre"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué te llamó a ti?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque no tenía a nadie más"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y me pidió que no te dijera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dijo que no quería que lo vieras así"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que preferías recordarlo enojado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Las sesiones son cada mañana"
+  },
+  {
+   "de": "ellos",
+   "texto": "Alguien tenía que traerlo"
+  },
+  {
+   "de": "yo",
+   "texto": "Gastaste nuestros ahorros en él"
+  },
+  {
+   "de": "ellos",
+   "texto": "En tu papá, amor"
+  },
+  {
+   "de": "yo",
+   "texto": "Me mentiste cuatro meses"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Hoy por primera vez preguntó por ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está en la cama doce. Te está esperando"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Andrés hizo bien en mentir?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo perdonaba",
+   "Yo me divorciaba"
+  ]
+ },
+ "descripcion": "Renunció a su trabajo y gastó los ahorros sin decirle nada. Todo por alguien que ella no ve desde hace cinco años. 🏥",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#pareja",
+  "#secretos",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "cocina",
+  "contacto": "calle"
+ }
+}

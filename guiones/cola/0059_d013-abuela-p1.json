@@ -1,0 +1,101 @@
+{
+ "id": "d013-abuela-p1",
+ "serie": "Abuela se casa el sábado",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi abuela de 80 años me pidió ser testigo de su boda. Mamá no sabe 💍",
+ "gancho_voz": "Mi abuela de 80 años me pidió ser testigo de su boda. Mamá no sabe.",
+ "hora": "18:20",
+ "contacto": {
+  "nombre": "Abuela Elena 🌹",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Necesito que seas mi testigo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me caso el sábado"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué? ¿Con quién?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con Ernesto, el de la panadería"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nos vemos cada mañana desde hace un año"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "Abuela, ¡tienes ochenta años!"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá no puede saber"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque ya me lo prohibió una vez. Hace cincuenta años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ernesto fue mi novio antes que tu abuelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá tenía cinco años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y me vio subir a su carro con mi maleta"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Me iba a ir con él. Y la iba a llevar conmigo"
+  },
+  {
+   "de": "yo",
+   "texto": "Abuela, alcancé a leerlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá lloró tanto que deshice la maleta"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Y me quedé cincuenta años con un hombre que no quería"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Debe saberlo su mamá?",
+  "siguiente": "Mañana: mamá descubre la boda"
+ },
+ "descripcion": "Su abuela se casa el sábado con el señor de la panadería. Es el mismo hombre por el que casi se fue hace cincuenta años. 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#abuela",
+  "#chat"
+ ]
+}

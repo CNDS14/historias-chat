@@ -1,0 +1,119 @@
+{
+ "id": "s013-llamada-p2",
+ "serie": "La llamada que no hice",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Alguien llama a mamá con mi voz. Ya tiene la llave de mi casa 🔑",
+ "gancho_voz": "Alguien llama a mamá con mi voz. Ya tiene la llave de mi casa.",
+ "hora": "15:52",
+ "contacto": {
+  "nombre": "Mamá 💐",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Contesté. Puse el altavoz"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que la del chat es una impostora"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que no te crea nada"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, pregúntale algo"
+  },
+  {
+   "de": "yo",
+   "texto": "Algo que solo yo sepa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le pregunté cómo te decía tu abuelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Contestó bien"
+  },
+  {
+   "de": "yo",
+   "texto": "Eso está en mis fotos viejas"
+  },
+  {
+   "de": "yo",
+   "texto": "Pregúntale la clave"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cuál clave?"
+  },
+  {
+   "de": "yo",
+   "texto": "La que inventamos cuando era niña"
+  },
+  {
+   "de": "yo",
+   "texto": "Por si alguien iba por mí a la escuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "\"Galleta de luna\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya se la pregunté"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se quedó callada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y colgó"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Ves? No era yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija… antes de colgar dijo algo"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Que ya está en tu sala. Y que dejaste prendida la luz de la cocina"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Vuelve a su casa esta noche?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo volvía",
+   "Yo no regresaba"
+  ]
+ },
+ "descripcion": "La voz que llama a su mamá sabe todo de ella menos una cosa: la clave que inventaron cuando era niña. Y ya tiene la llave. 🔑",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#mamá",
+  "#chat"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "d012-renuncia-p1",
+ "serie": "Sale a trabajar cada mañana",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi esposo renunció hace cuatro meses. Sigue saliendo a las 7 💼",
+ "gancho_voz": "Mi esposo renunció hace cuatro meses. Sigue saliendo a las 7.",
+ "hora": "10:15",
+ "contacto": {
+  "nombre": "Andrés ❤️",
+  "voz": "m",
+  "timbre": "andres",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿Dónde estás de verdad, Andrés?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En la oficina, amor. ¿Por qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Hoy fui a dejarte el almuerzo"
+  },
+  {
+   "de": "yo",
+   "texto": "El que olvidaste en la mesa"
+  },
+  {
+   "de": "yo",
+   "texto": "Marta me abrió"
+  },
+  {
+   "de": "yo",
+   "texto": "Me dijo que renunciaste"
+  },
+  {
+   "de": "yo",
+   "texto": "Hace cuatro meses"
+  },
+  {
+   "de": "ellos",
+   "texto": "Marta se confundió"
+  },
+  {
+   "de": "yo",
+   "texto": "Me enseñó tu carta de renuncia"
+  },
+  {
+   "de": "yo",
+   "texto": "Con tu firma"
+  },
+  {
+   "de": "ellos",
+   "texto": "Déjame explicarte en la noche"
+  },
+  {
+   "de": "yo",
+   "texto": "Cada mes llega tu sueldo a la cuenta"
+  },
+  {
+   "de": "yo",
+   "texto": "¿De dónde sale ese dinero?"
+  },
+  {
+   "de": "ellos",
+   "texto": "De nuestros ahorros"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Los de la casa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y a dónde vas todos los días a las siete?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te mando la ubicación"
+  },
+  {
+   "de": "sistema",
+   "texto": "Andrés envió su ubicación"
+  },
+  {
+   "de": "yo",
+   "emocion": "duda",
+   "texto": "Andrés… ¿qué haces en el hospital?"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué hace Andrés en el hospital?",
+  "siguiente": "Mañana: por qué renunció Andrés"
+ },
+ "descripcion": "Él sale a trabajar cada mañana y cada mes llega su sueldo. Pero renunció hace cuatro meses, y su ubicación marca un hospital. 💼",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#pareja",
+  "#secretos",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "cocina",
+  "contacto": "calle"
+ }
+}

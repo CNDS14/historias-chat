@@ -1,0 +1,117 @@
+{
+ "id": "d014-restaurante-p2",
+ "serie": "El restaurante de los dos",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hermano robó nuestro restaurante. Mi socio lo cerró para salvarme 💔",
+ "gancho_voz": "Mi hermano robó nuestro restaurante. Mi socio lo cerró para salvarme.",
+ "hora": "08:35",
+ "contacto": {
+  "nombre": "Leo 🍳",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Tomás trabaja con nosotros desde los dieciocho"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuánto se llevó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Todo lo de este año"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y pidió préstamos a nombre del restaurante"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Con mi firma?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con tu firma. Copiada"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo lo sabes?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde marzo"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "¿Y te callaste siete meses?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Quise que él te lo dijera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ayer llegó el aviso del banco"
+  },
+  {
+   "de": "ellos",
+   "texto": "Si no cerrábamos, te quitaban la casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y tú qué perdiste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mi parte. Ya la usé para pagar"
+  },
+  {
+   "de": "ellos",
+   "texto": "El abogado dice que hay que denunciarlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Si no, la deuda es tuya"
+  },
+  {
+   "de": "yo",
+   "texto": "Es mi hermano"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Yo también era tu hermano. Él no lo pensó dos veces"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Denuncia a su hermano?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo denunciaba",
+   "Yo lo protegía"
+  ]
+ },
+ "descripcion": "Su mejor amigo perdió su parte del negocio para que él no perdiera su casa. Ahora tiene que decidir qué hace con su propio hermano. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#amistad",
+  "#familia",
+  "#chat"
+ ],
+ "formato": "siluetas",
+ "siluetas": {
+  "yo": "calle",
+  "contacto": "oficina"
+ }
+}

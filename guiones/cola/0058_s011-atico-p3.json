@@ -1,0 +1,111 @@
+{
+ "id": "s011-atico-p3",
+ "serie": "Alguien en el ático",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Una señora entra cada noche al ático de mi casa. Ya sé quién es 💔",
+ "gancho_voz": "Una señora entra cada noche al ático de mi casa. Ya sé quién es.",
+ "hora": "02:05",
+ "contacto": {
+  "nombre": "Daniel 💙",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Daniel, la tengo enfrente"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿A quién?"
+  },
+  {
+   "de": "yo",
+   "texto": "A Mari. Bajó por la escalera"
+  },
+  {
+   "de": "yo",
+   "texto": "Es una señora de pelo blanco"
+  },
+  {
+   "de": "yo",
+   "texto": "No da miedo. Está temblando"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que esta es su casa"
+  },
+  {
+   "de": "yo",
+   "texto": "Que viene a ver si su niña ya cenó"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Su niña?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El dueño dice que tuvo una hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "Murió muy chiquita. En ese cuarto"
+  },
+  {
+   "de": "yo",
+   "texto": "Cree que Lucía es ella"
+  },
+  {
+   "de": "yo",
+   "texto": "Entra por la azotea del vecino"
+  },
+  {
+   "de": "yo",
+   "texto": "Se escapa del asilo cada noche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya le avisé a su hijo. Viene en camino"
+  },
+  {
+   "de": "yo",
+   "texto": "Lucía la está abrazando"
+  },
+  {
+   "de": "yo",
+   "texto": "Le dice \"no te vayas, Mari\""
+  },
+  {
+   "de": "ellos",
+   "texto": "El hijo pregunta si queremos denunciarla"
+  },
+  {
+   "de": "yo",
+   "emocion": "triste",
+   "texto": "Daniel… lleva un año escapándose para cuidar a nuestra hija"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué hacen con Mari?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la recibía",
+   "Yo la denunciaba"
+  ]
+ },
+ "descripcion": "La señora que bajaba del ático cada noche vivió cuarenta años en esa casa. Y cree que la hija de ellos es la suya. 💔",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#casa",
+  "#chat"
+ ]
+}

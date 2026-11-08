@@ -1,0 +1,115 @@
+{
+ "id": "d013-abuela-p2",
+ "serie": "Abuela se casa el sábado",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi abuela se casa con su novio de hace 50 años. Mamá ya lo sabe 😳",
+ "gancho_voz": "Mi abuela se casa con su novio de hace 50 años. Mamá ya lo sabe.",
+ "hora": "19:05",
+ "contacto": {
+  "nombre": "Abuela Elena 🌹",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Tu mamá ya lo sabe"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo no le dije nada, abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ernesto le llevó pan a su casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con la invitación adentro"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vino hecha una furia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que la estoy humillando"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y tú qué le dijiste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La verdad"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que me quedé por ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y que ya cumplí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se fue sin decir nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ernesto dice que cancelemos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que no quiere separarme de mi hija otra vez"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y tú qué quieres?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya esperé cincuenta años, hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "No voy a esperar a que tu mamá me dé permiso"
+  },
+  {
+   "de": "sistema",
+   "texto": "Abuela envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Ese es tu vestido de novia?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Tu mamá lo acaba de dejar en mi puerta. Con una nota: \"No cuentes conmigo\""
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién tiene razón?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo iba a la boda",
+   "Yo con mamá"
+  ]
+ },
+ "descripcion": "La abuela por fin le dijo a su hija por qué se quedó cincuenta años en un matrimonio sin amor. La respuesta llegó en una caja. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#abuela",
+  "#chat"
+ ]
+}
