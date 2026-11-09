@@ -103,5 +103,17 @@
   "#familia",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2940198233017219",
+  "url": "https://www.facebook.com/reel/2940198233017219/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-09T19:21:35",
+  "voces": [
+   "nat:sofia",
+   "nat:madura"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "rosa"
+ }
 }
