@@ -117,5 +117,17 @@
  "siluetas": {
   "yo": "cuarto",
   "contacto": "sala"
+ },
+ "_publicacion": {
+  "video_id": "1606023794628598",
+  "url": "https://www.facebook.com/reel/1606023794628598/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-10T02:14:05",
+  "voces": [
+   "nat:andres",
+   "nat:grave"
+  ],
+  "fondo": "siluetas/cuarto/sala",
+  "tema": "noche"
  }
 }
