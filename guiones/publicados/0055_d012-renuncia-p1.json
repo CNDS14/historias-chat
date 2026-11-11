@@ -116,5 +116,17 @@
  "siluetas": {
   "yo": "cocina",
   "contacto": "calle"
+ },
+ "_publicacion": {
+  "video_id": "3074196056268370",
+  "url": "https://www.facebook.com/reel/3074196056268370/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-11T19:11:31",
+  "voces": [
+   "nat:sofia",
+   "nat:andres"
+  ],
+  "fondo": "siluetas/cocina/calle",
+  "tema": "noche"
  }
 }
