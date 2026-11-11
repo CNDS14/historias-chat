@@ -107,5 +107,17 @@
   "#misterio",
   "#casa",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "985055970831274",
+  "url": "https://www.facebook.com/reel/985055970831274/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-11T02:07:56",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "salto/neon",
+  "tema": "verde"
+ }
 }
