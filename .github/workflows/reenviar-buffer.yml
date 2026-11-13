@@ -1,0 +1,55 @@
+name: Reenviar a Buffer
+
+# Manual: manda a TikTok/Instagram/YouTube un video que ya salió en Facebook pero que Buffer rechazó.
+# archivo = nombre del guion en guiones/publicados; run_id = id de la corrida de "Publicar historia" que lo produjo
+# (el video se baja de su artefacto, que dura 14 días).
+on:
+  workflow_dispatch:
+    inputs:
+      archivo:
+        description: "Guion (ej. 0054_s011-atico-p1.json)"
+        required: true
+      run_id:
+        description: "Id de la corrida original de Publicar historia"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  reenviar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v5
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: salida
+          merge-multiple: true
+      - name: Reenviar
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          ls -la salida
+          ID=$(echo "${{ inputs.archivo }}" | sed -E 's/^[0-9]{4}_//; s/\.json$//')
+          python herramientas/reenviar_buffer.py "${{ inputs.archivo }}" "salida/$ID.mp4"
+      - name: Guardar el registro
+        if: always()
+        run: |
+          git config user.name "historias-bot"
+          git config user.email "historias-bot@users.noreply.github.com"
+          git add -A registro
+          git diff --cached --quiet || git commit -m "Reenvío a Buffer: ${{ inputs.archivo }}"
+          git pull --rebase -q && git push
