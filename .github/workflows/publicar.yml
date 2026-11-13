@@ -33,7 +33,14 @@ jobs:
           cache: pip
 
       - name: Instalar ffmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        # El 12/11 apt se colgó 30 min y la corrida de las 02:05 no publicó: cada intento tiene tope de 4 min.
+        timeout-minutes: 13
+        run: |
+          for i in 1 2 3; do
+            timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg && exit 0
+            echo "apt falló o se colgó (intento $i), reintento"; sleep 10
+          done
+          exit 1
 
       - name: Instalar dependencias
         run: pip install -r requirements.txt

@@ -17,6 +17,7 @@ FALLO = os.path.join(RAIZ, "guiones", "fallidos")
 REG = os.path.join(RAIZ, "registro", "publicaciones.csv")
 MET = os.path.join(RAIZ, "registro", "metricas.csv")
 SAL = os.path.join(RAIZ, "salida")
+DIAS_METRICAS = 7   # métricas de Buffer: solo se vuelven a pedir los posts de esta última semana
 CAMPOS = ["fecha_utc", "archivo", "id", "serie", "parte", "genero", "duracion_s", "video_id", "url", "estado", "tiktok", "telegram", "buffer"]
 
 
@@ -227,14 +228,33 @@ def actualizar_metricas():
     for d in datos[-5:]:
         resumen("Facebook · " + d["serie"] + f" p{d['parte']}: " + ", ".join(f"{k}={v}" for k, v in d.items() if k not in campos[:7]))
     if buffer.configurado():
+        # Cada post es una llamada a la API de Buffer y el límite es por cliente: si se piden todos los posts en cada
+        # corrida, la cuenta se queda sin cupo y las publicaciones de las 19:05 y 02:05 fallan con "Too many requests".
+        # Solo se refrescan los posts de los últimos DIAS_METRICAS días; los demás conservan su última lectura buena.
+        ruta_redes = os.path.join(RAIZ, "registro", "metricas_redes.csv")
+        previas = {}
+        if os.path.exists(ruta_redes):
+            with open(ruta_redes, encoding="utf-8") as fh:
+                for x in csv.DictReader(fh):
+                    if not x.get("error"):
+                        previas[x["post_id"]] = {k: v for k, v in x.items()
+                                                 if k not in ("fecha_utc", "id", "serie", "parte", "genero", "red", "post_id") and v != ""}
+        limite = (dt.datetime.utcnow() - dt.timedelta(days=DIAS_METRICAS)).isoformat()
+        sin_cupo = False
         bfilas, bclaves = [], set()
         for r in registros()[-120:]:
             for par in (r.get("buffer") or "").split():
                 red, pid = par.split(":", 1)
-                try:
-                    m = buffer.metricas(pid)
-                except Exception as e:
-                    m = {"error": str(e)[:200]}
+                if sin_cupo or (r["fecha_utc"] < limite and pid in previas):
+                    m = previas.get(pid) or {"error": "sin leer (Buffer sin cupo)"}
+                else:
+                    try:
+                        m = buffer.metricas(pid)
+                    except Exception as e:
+                        if "too many requests" in str(e).lower():
+                            sin_cupo = True       # no seguir gastando: se queda la última lectura buena
+                            resumen("⚠️ Buffer sin cupo de API: se dejan las métricas anteriores.")
+                        m = previas.get(pid) or {"error": str(e)[:200]}
                 fila = {"fecha_utc": r["fecha_utc"], "id": r["id"], "serie": r["serie"], "parte": r["parte"], "genero": r["genero"],
                         "red": red, "post_id": pid, **m}
                 bclaves.update(m)
