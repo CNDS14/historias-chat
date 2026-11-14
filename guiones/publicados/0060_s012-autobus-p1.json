@@ -120,5 +120,17 @@
  "siluetas": {
   "yo": "sala",
   "contacto": "calle"
+ },
+ "_publicacion": {
+  "video_id": "1552227894631417",
+  "url": "https://www.facebook.com/reel/1552227894631417/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-14T19:11:21",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "siluetas/sala/calle",
+  "tema": "claro"
  }
 }
