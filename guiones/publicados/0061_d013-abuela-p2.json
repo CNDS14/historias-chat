@@ -111,5 +111,17 @@
   "#familia",
   "#abuela",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "29632993629725017",
+  "url": "https://www.facebook.com/reel/29632993629725017/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-15T02:09:12",
+  "voces": [
+   "nat:sofia",
+   "nat:madura"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
