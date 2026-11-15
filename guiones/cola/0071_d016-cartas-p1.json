@@ -1,0 +1,115 @@
+{
+ "id": "d016-cartas-p1",
+ "serie": "Las cartas de los jueves",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi abuelo le escribe cada jueves a una mujer. Lleva 42 años ✉️",
+ "gancho_voz": "Mi abuelo le escribe cada jueves a una mujer. Lleva 42 años.",
+ "hora": "10:20",
+ "contacto": {
+  "nombre": "Abuelo Ramón 🧓",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Mija, hoy es jueves"
+  },
+  {
+   "de": "ellos",
+   "texto": "Necesito que lleves una carta"
+  },
+  {
+   "de": "yo",
+   "texto": "Abuelo, estás en el hospital"
+  },
+  {
+   "de": "yo",
+   "texto": "Descansa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso te la pido a ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está en mi saco, en la bolsa de adentro"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya la tengo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es Inés?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llévala, por favor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Calle de los Naranjos, la casa azul"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo mandas cartas?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde antes de casarme con tu abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cada jueves"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuarenta años?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cuarenta y dos"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya llegué. Me abrió una señora"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene tus ojos, abuelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Te dijo algo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Que me esperaba desde hace mucho"
+  },
+  {
+   "de": "yo",
+   "emocion": "duda",
+   "texto": "Abuelo… me dijo \"tú debes ser mi sobrina\""
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es Inés para el abuelo?",
+  "siguiente": "Mañana: lo que guardaba Inés"
+ },
+ "descripcion": "Desde el hospital, su abuelo le pidió entregar la carta de cada jueves. La señora que abrió la puerta tenía sus mismos ojos. ✉️",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#abuelo",
+  "#chat"
+ ]
+}

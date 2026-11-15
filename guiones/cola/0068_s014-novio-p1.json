@@ -1,0 +1,120 @@
+{
+ "id": "s014-novio-p1",
+ "serie": "Mi novio conoce la casa",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Llevé a mi novio a casa de mis papás. Ya conocía cada rincón 🏠",
+ "gancho_voz": "Llevé a mi novio a casa de mis papás. Ya conocía cada rincón.",
+ "hora": "20:15",
+ "contacto": {
+  "nombre": "Caro 👀",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Cómo sabe tu novio dónde está la llave?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué llave?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La de la maceta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llegó antes que tú y abrió solo"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo nunca le dije"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y fue directo al baño de arriba"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sin preguntar"
+  },
+  {
+   "de": "yo",
+   "texto": "Caro, me estás asustando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Espera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se paró frente a tu cuarto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y dijo \"aquí dormía yo\""
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Es la primera vez que va"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tocó la marca de la puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "La de las estaturas"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Dónde está papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Acaba de llegar"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Daniel le dijo \"don Mario\" y papá se puso pálido"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Papá le preguntó qué hace aquí. Lo conoce"
+  }
+ ],
+ "final": {
+  "pregunta": "¿De dónde conoce papá a Daniel?",
+  "siguiente": "Mañana: quién dormía en su cuarto"
+ },
+ "descripcion": "Su novio iba por primera vez a casa de sus papás. Abrió con la llave escondida y dijo que en ese cuarto dormía él. 🏠",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#novios",
+  "#chat"
+ ]
+}

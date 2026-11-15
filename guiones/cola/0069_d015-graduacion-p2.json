@@ -1,0 +1,115 @@
+{
+ "id": "d015-graduacion-p2",
+ "serie": "La graduación de mi hija",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hija invitó a su graduación al papá que la abandonó, no a mí 🎓",
+ "gancho_voz": "Mi hija invitó a su graduación al papá que la abandonó, no a mí.",
+ "hora": "07:50",
+ "contacto": {
+  "nombre": "Vale 🎓",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Papá, ¿es cierto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Que le devolvías mis cartas?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Eso te dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que tú no lo dejabas verme"
+  },
+  {
+   "de": "yo",
+   "texto": "Vale, nunca hubo cartas"
+  },
+  {
+   "de": "yo",
+   "texto": "Él vino una sola vez"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y qué quería?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dinero"
+  },
+  {
+   "de": "yo",
+   "texto": "Para firmar los papeles de adopción"
+  },
+  {
+   "de": "yo",
+   "texto": "Para que yo pudiera darte mi apellido"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cuánto le diste?"
+  },
+  {
+   "de": "yo",
+   "texto": "Todo lo que tenía ahorrado"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Por qué nunca me lo dijiste?"
+  },
+  {
+   "de": "yo",
+   "texto": "Porque no quería que supieras que te vendió"
+  },
+  {
+   "de": "sistema",
+   "texto": "Vale envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿De dónde sacaste ese papel?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo tenía mamá en un cajón"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya se lo enseñé a él"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Se fue antes de la ceremonia. Te guardé su lugar, papá"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Debió decírselo antes?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo se lo decía",
+   "Yo me callaba"
+  ]
+ },
+ "descripcion": "El hombre que volvió después de diecinueve años le contó su versión. Su papá, el que la crió, guardaba la otra en un cajón. 🎓",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papá",
+  "#chat"
+ ]
+}

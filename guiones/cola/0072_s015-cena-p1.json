@@ -1,0 +1,115 @@
+{
+ "id": "s015-cena-p1",
+ "serie": "La cena donde no estuve",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi esposo jura que no fui a la cena con sus papás. Yo estuve ahí 📸",
+ "gancho_voz": "Mi esposo jura que no fui a la cena con sus papás. Yo estuve ahí.",
+ "hora": "09:12",
+ "contacto": {
+  "nombre": "Julián ❤️",
+  "voz": "m",
+  "timbre": "andres",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué no llegaste anoche a la cena?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mis papás te esperaron"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dices?"
+  },
+  {
+   "de": "yo",
+   "texto": "Me senté junto a tu mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo llevé el flan"
+  },
+  {
+   "de": "ellos",
+   "texto": "Amor, no estabas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te llamé cinco veces"
+  },
+  {
+   "de": "yo",
+   "texto": "Julián, no es gracioso"
+  },
+  {
+   "de": "sistema",
+   "texto": "Julián envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mira. Es de anoche"
+  },
+  {
+   "de": "yo",
+   "texto": "Ahí no estoy"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero ese es el flan que yo hice"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo compró mi mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te está pasando otra vez"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Otra vez qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Como el cumpleaños de tu hermana"
+  },
+  {
+   "de": "ellos",
+   "texto": "Como lo de las llaves"
+  },
+  {
+   "de": "yo",
+   "texto": "Voy a buscar mis fotos de anoche"
+  },
+  {
+   "de": "yo",
+   "texto": "Tomé como diez"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "Julián… mi galería está vacía desde el lunes"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién borró sus fotos?",
+  "siguiente": "Mañana: lo que encontró su hermana"
+ },
+ "descripcion": "Ella recuerda la cena con sus suegros, el flan, el lugar junto a su suegra. Su esposo dice que nunca llegó, y sus fotos ya no existen. 📸",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#pareja",
+  "#chat"
+ ]
+}

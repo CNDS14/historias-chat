@@ -1,0 +1,120 @@
+{
+ "id": "s016-ubicacion-p2",
+ "serie": "Mi ubicación a las 2",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Alguien con mi celular viejo tocó en casa de mi mejor amiga a las 2 📍",
+ "gancho_voz": "Alguien con mi celular viejo tocó en casa de mi mejor amiga a las 2.",
+ "hora": "02:31",
+ "contacto": {
+  "nombre": "Andrea 💜",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Abrí"
+  },
+  {
+   "de": "yo",
+   "texto": "¡Te dije que no abrieras!"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tenía que saber"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Perdóname"
+  },
+  {
+   "de": "yo",
+   "texto": "Andrea, ¿quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es Gabriel"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi esposo está dormido a mi lado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Revisa"
+  },
+  {
+   "de": "yo",
+   "emocion": "miedo",
+   "texto": "Debajo de la sábana hay dos almohadas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lleva meses viniendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Siempre con ese celular"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pensé que eras tú cuando vi tu ubicación"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que ya lo sabías todo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Saber qué, Andrea?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hoy le dije que se terminó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y vino a rogarme"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué me lo cuentas ahora?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque me dijo que tú nunca revisas nada"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Y yo te conozco desde los seis años. Ya va para tu casa"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Perdona a Andrea?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la perdonaba",
+   "Yo con ninguno"
+  ]
+ },
+ "descripcion": "Su celular viejo apareció en la puerta de su mejor amiga a las dos de la mañana. Quien lo traía debía estar dormido a su lado. 📍",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#amigas",
+  "#chat"
+ ]
+}

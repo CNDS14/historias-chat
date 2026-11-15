@@ -1,0 +1,115 @@
+{
+ "id": "s015-cena-p3",
+ "serie": "La cena donde no estuve",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi esposo me hizo creer que olvido todo. Ya sé por qué 📸",
+ "gancho_voz": "Mi esposo me hizo creer que olvido todo. Ya sé por qué.",
+ "hora": "14:25",
+ "contacto": {
+  "nombre": "Julián ❤️",
+  "voz": "m",
+  "timbre": "andres",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya estoy afuera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ábreme"
+  },
+  {
+   "de": "yo",
+   "texto": "No"
+  },
+  {
+   "de": "yo",
+   "texto": "Primero dime qué querías que firmara"
+  },
+  {
+   "de": "ellos",
+   "texto": "La casa de tu abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya tengo quién la compre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tú nunca ibas a aceptar"
+  },
+  {
+   "de": "yo",
+   "texto": "Porque es de mi abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu abuela ya no se acuerda ni de ti"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por eso me hiciste creer que yo tampoco?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Solo necesitaba que dudaras un poco"
+  },
+  {
+   "de": "yo",
+   "texto": "Tu mamá me acaba de escribir"
+  },
+  {
+   "de": "yo",
+   "texto": "Me mandó una foto de la cena"
+  },
+  {
+   "de": "yo",
+   "texto": "Estoy yo, sirviendo el flan"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que tú le pediste que mintiera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mi mamá exagera"
+  },
+  {
+   "de": "yo",
+   "texto": "Lucía ya llamó a un abogado. Al mío"
+  },
+  {
+   "de": "ellos",
+   "texto": "Amor, abre y hablamos"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "No. La única que no olvida nada aquí soy yo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Lo perdona o lo denuncia?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo perdonaba",
+   "Yo lo denunciaba"
+  ]
+ },
+ "descripcion": "Él borró las fotos, fingió su firma y convenció a todos de que ella olvidaba las cosas. Ahora está en la puerta pidiendo hablar. 📸",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#pareja",
+  "#chat"
+ ]
+}

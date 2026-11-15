@@ -1,0 +1,113 @@
+{
+ "id": "s016-ubicacion-p1",
+ "serie": "Mi ubicación a las 2",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi mejor amiga ve mi ubicación en su puerta. Yo estoy en mi cama 📍",
+ "gancho_voz": "Mi mejor amiga ve mi ubicación en su puerta. Yo estoy en mi cama.",
+ "hora": "02:07",
+ "contacto": {
+  "nombre": "Andrea 💜",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué estás afuera de mi casa?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Estoy acostada, Andrea"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu ubicación dice que estás en mi puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace veinte minutos"
+  },
+  {
+   "de": "yo",
+   "texto": "Debe estar fallando"
+  },
+  {
+   "de": "sistema",
+   "texto": "Andrea envió una captura"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese no es mi celular"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice \"celular viejo\""
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cuál celular viejo?"
+  },
+  {
+   "de": "yo",
+   "texto": "El que dejé en un cajón cuando me cambié"
+  },
+  {
+   "de": "yo",
+   "texto": "Voy a buscarlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Apúrate"
+  },
+  {
+   "de": "ellos",
+   "texto": "Alguien acaba de tocar"
+  },
+  {
+   "de": "yo",
+   "texto": "No está en el cajón"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "¡No abras!"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Ya vi por la mirilla. No es un desconocido"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "miedo",
+   "texto": "Trae puesto tu abrigo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién tiene el celular viejo?",
+  "siguiente": "Mañana: quién está en la puerta"
+ },
+ "descripcion": "A las dos de la mañana, su mejor amiga vio su ubicación en la puerta de su casa. Ella estaba en su cama, y su celular viejo ya no estaba en el cajón. 📍",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#amigas",
+  "#chat"
+ ]
+}

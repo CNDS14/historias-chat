@@ -1,0 +1,116 @@
+{
+ "id": "d017-suegro-p1",
+ "serie": "Lo que hizo mi suegro",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi suegro confesó que me quitó el trabajo de mi vida hace 10 años 💼",
+ "gancho_voz": "Mi suegro confesó que me quitó el trabajo de mi vida hace 10 años.",
+ "hora": "21:50",
+ "contacto": {
+  "nombre": "Don Arturo",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Tengo que decirte algo sin que Paula esté"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Está bien, don Arturo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Te acuerdas del trabajo en el extranjero?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace diez años"
+  },
+  {
+   "de": "yo",
+   "texto": "El que me quitaron a última hora"
+  },
+  {
+   "de": "ellos",
+   "texto": "No te lo quitaron"
+  },
+  {
+   "de": "ellos",
+   "texto": "Fui yo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que fue usted?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Conocía al director"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le dije que tenías deudas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que eras un riesgo"
+  },
+  {
+   "de": "yo",
+   "emocion": "grito",
+   "texto": "¡Yo no tenía deudas!"
+  },
+  {
+   "de": "yo",
+   "texto": "Nadie me contrató en un año"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé. Y me pesa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué lo hizo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para que mi hija no se fuera tan lejos"
+  },
+  {
+   "de": "yo",
+   "texto": "Eso no le tocaba a usted"
+  },
+  {
+   "de": "ellos",
+   "texto": "No fue idea mía"
+  },
+  {
+   "de": "yo",
+   "texto": "¿De quién?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Paula me lo pidió llorando. Me hizo jurar que nunca te lo diría"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué Paula no quería irse?",
+  "siguiente": "Mañana: lo que Paula escondía"
+ },
+ "descripcion": "Hace diez años perdió el trabajo de su vida a última hora. Su suegro acaba de confesar quién lo hizo y a pedido de quién. 💼",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#suegro",
+  "#chat"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "d017-suegro-p2",
+ "serie": "Lo que hizo mi suegro",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi esposa le pidió a su papá que me quitara mi trabajo soñado 💼",
+ "gancho_voz": "Mi esposa le pidió a su papá que me quitara mi trabajo soñado.",
+ "hora": "08:05",
+ "contacto": {
+  "nombre": "Don Arturo",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Ya hablaste con Paula?"
+  },
+  {
+   "de": "yo",
+   "texto": "Toda la noche"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que usted miente"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pregúntale por el hospital"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué hospital?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cuando te ofrecieron ese trabajo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella estaba en tratamiento"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le habían encontrado algo en un estudio"
+  },
+  {
+   "de": "yo",
+   "texto": "Nunca me dijo nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "No quería que dejaras el trabajo por ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y ella no podía irse lejos de sus doctores"
+  },
+  {
+   "de": "yo",
+   "texto": "Entonces decidió por mí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Decidió por los dos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y ya está bien?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace ocho años que está sana"
+  },
+  {
+   "de": "yo",
+   "texto": "A mí sí me importa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Va para tu casa ahora"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Me pidió que te dijera que, si quieres irte ahora, no te va a detener"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Perdona a Paula?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la perdonaba",
+   "Yo me iba"
+  ]
+ },
+ "descripcion": "Su esposa hizo que perdiera el trabajo de su vida. La razón la guardó diez años, y su papá se la acaba de contar. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#pareja",
+  "#chat"
+ ]
+}

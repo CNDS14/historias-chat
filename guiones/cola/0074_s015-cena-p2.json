@@ -1,0 +1,119 @@
+{
+ "id": "s015-cena-p2",
+ "serie": "La cena donde no estuve",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Mi esposo jura que falté a la cena. Alguien borró todas mis fotos 📸",
+ "gancho_voz": "Mi esposo jura que falté a la cena. Alguien borró todas mis fotos.",
+ "hora": "13:40",
+ "contacto": {
+  "nombre": "Julián ❤️",
+  "voz": "m",
+  "timbre": "andres",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "¿Por qué tu celular entra a mi nube?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿De qué hablas?"
+  },
+  {
+   "de": "yo",
+   "texto": "Lucía revisó mi cuenta"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay un aparato conectado desde marzo"
+  },
+  {
+   "de": "yo",
+   "texto": "Se llama \"Celular de Julián\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Me lo pediste tú, para las fotos de la boda"
+  },
+  {
+   "de": "yo",
+   "texto": "Todo se borró el lunes a las 3:10"
+  },
+  {
+   "de": "yo",
+   "texto": "Desde ese aparato"
+  },
+  {
+   "de": "ellos",
+   "texto": "Amor, estás muy cansada"
+  },
+  {
+   "de": "yo",
+   "texto": "No me digas cansada"
+  },
+  {
+   "de": "yo",
+   "texto": "Lucía encontró algo más"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué cosa?"
+  },
+  {
+   "de": "yo",
+   "texto": "Un correo del abogado de tu papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Con un papel que dice que olvido las cosas"
+  },
+  {
+   "de": "yo",
+   "texto": "Que no puedo firmar nada sola"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es para cuidarte"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene mi firma, Julián"
+  },
+  {
+   "de": "yo",
+   "texto": "Y yo nunca lo firmé"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Lucía está contigo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Aquí a mi lado"
+  },
+  {
+   "de": "ellos",
+   "emocion": "grito",
+   "texto": "Dile que no se meta. Ya voy para allá"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Para qué quiere él esa firma?",
+  "siguiente": "Mañana: lo que quería quitarle"
+ },
+ "descripcion": "Su hermana revisó la cuenta donde se borraron las fotos de la cena. Encontró quién las borró, y un papel con una firma falsa. 📸",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#pareja",
+  "#chat"
+ ]
+}

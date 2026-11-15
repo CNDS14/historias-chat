@@ -1,0 +1,120 @@
+{
+ "id": "d015-graduacion-p1",
+ "serie": "La graduación de mi hija",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hija me pidió que no vaya a su graduación. Yo la crié 🎓",
+ "gancho_voz": "Mi hija me pidió que no vaya a su graduación. Yo la crié.",
+ "hora": "22:40",
+ "contacto": {
+  "nombre": "Vale 🎓",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Papá, no vayas mañana a mi graduación"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por favor"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya tengo el traje planchado, Vale"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé. Perdóname"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Hice algo mal?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No, tú nunca haces nada mal"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ese es el problema"
+  },
+  {
+   "de": "yo",
+   "texto": "No te entiendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Solo me dieron dos lugares"
+  },
+  {
+   "de": "yo",
+   "texto": "Uno para tu mamá y uno para mí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Uno es para mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "El otro ya lo di"
+  },
+  {
+   "de": "yo",
+   "texto": "¿A quién?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace un año me buscó"
+  },
+  {
+   "de": "yo",
+   "texto": "Te llevé a tu primer día de escuela, Vale"
+  },
+  {
+   "de": "yo",
+   "texto": "Te enseñé a manejar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién te buscó?"
+  },
+  {
+   "de": "ellos",
+   "eliminar": true,
+   "texto": "Dice que tú nunca lo dejaste verme"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Va a ir mi papá. El de verdad"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué le contó ese hombre?",
+  "siguiente": "Mañana: el papel que él firmó"
+ },
+ "descripcion": "La crió desde los tres años. La noche antes de su graduación, ella le pidió que no fuera: el otro lugar ya tenía dueño. 🎓",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papá",
+  "#chat"
+ ]
+}

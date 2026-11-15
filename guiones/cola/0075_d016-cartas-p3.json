@@ -1,0 +1,107 @@
+{
+ "id": "d016-cartas-p3",
+ "serie": "Las cartas de los jueves",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi abuela le escribió 42 años en secreto a la hija de mi abuelo ✉️",
+ "gancho_voz": "Mi abuela le escribió 42 años en secreto a la hija de mi abuelo.",
+ "hora": "11:30",
+ "contacto": {
+  "nombre": "Abuelo Ramón 🧓",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Qué decían las cartas de tu abuela?"
+  },
+  {
+   "de": "yo",
+   "texto": "Inés me dejó leer la última"
+  },
+  {
+   "de": "yo",
+   "texto": "Es de una semana antes de que muriera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Léemela"
+  },
+  {
+   "de": "yo",
+   "texto": "\"Inés, Ramón nunca supo que yo te escribía\""
+  },
+  {
+   "de": "yo",
+   "texto": "\"Él te quiso desde el primer día\""
+  },
+  {
+   "de": "yo",
+   "texto": "\"Yo le pedí que no te buscara\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso no es cierto"
+  },
+  {
+   "de": "yo",
+   "texto": "\"Tenía miedo de que se fuera con ustedes\""
+  },
+  {
+   "de": "yo",
+   "texto": "\"Perdóname. Ve a verlo antes de que sea tarde\""
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y por qué nunca vino?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que nadie la invitó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dile que la invito yo"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá se acaba de enterar"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que si llevo a Inés, ella no vuelve a pisar el hospital"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá tiene derecho a enojarse"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Pero Inés me esperó cuarenta y dos años. Tráela, mija"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Lleva a Inés al hospital?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la llevaba",
+   "Yo esperaba"
+  ]
+ },
+ "descripcion": "La última carta de la abuela, escrita una semana antes de morir, explicaba por qué Inés nunca conoció a su papá. 💔",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#abuelo",
+  "#chat"
+ ]
+}

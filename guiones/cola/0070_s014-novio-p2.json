@@ -1,0 +1,111 @@
+{
+ "id": "s014-novio-p2",
+ "serie": "Mi novio conoce la casa",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi novio entró a casa de mis papás como si fuera suya. Lo era 🏠",
+ "gancho_voz": "Mi novio entró a casa de mis papás como si fuera suya. Lo era.",
+ "hora": "21:02",
+ "contacto": {
+  "nombre": "Caro 👀",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya se fue"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué pasó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá lo sacó al patio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Daniel le enseñó una foto vieja"
+  },
+  {
+   "de": "sistema",
+   "texto": "Caro envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa es la casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es el niño en la puerta?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vivió ahí hasta los siete años"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá dijo que la compró al banco"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso nos dijo a todos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá acaba de contarme la verdad"
+  },
+  {
+   "de": "ellos",
+   "texto": "La abuela de Daniel le pidió un préstamo a papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y cuando no pudo pagar, papá se quedó con la casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Daniel lo sabía cuando me conoció?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que al principio sí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que luego se enamoró de verdad"
+  },
+  {
+   "de": "ellos",
+   "emocion": "triste",
+   "texto": "Y que te va a pedir que escojas: él o papá"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le cree a Daniel?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le creía",
+   "Yo lo dejaba"
+  ]
+ },
+ "descripcion": "Su novio conocía cada rincón de la casa de sus papás. La foto que le enseñó a su papá en el patio explica por qué. 🏠",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#novios",
+  "#chat"
+ ]
+}

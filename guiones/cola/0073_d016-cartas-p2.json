@@ -1,0 +1,103 @@
+{
+ "id": "d016-cartas-p2",
+ "serie": "Las cartas de los jueves",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "La mujer de las cartas de mi abuelo dice que es su hija ✉️",
+ "gancho_voz": "La mujer de las cartas de mi abuelo dice que es su hija.",
+ "hora": "10:48",
+ "contacto": {
+  "nombre": "Abuelo Ramón 🧓",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Abuelo, ¿tienes otra hija?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Siéntate, mija"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene una caja llena de tus cartas"
+  },
+  {
+   "de": "yo",
+   "texto": "Ninguna está abierta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ni una en cuarenta y dos años"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que su mamá se llamaba Rosa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Rosa fue mi novia antes que tu abuela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me fui a trabajar lejos. Nunca me dijo que estaba esperando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cuando lo supe, ya me había casado"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y la abuela?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se enteró el primer jueves"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y te dejó seguir escribiendo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella misma me compraba los sobres"
+  },
+  {
+   "de": "yo",
+   "texto": "Inés solo abría la que llegaba cada diciembre"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cuál de diciembre?"
+  },
+  {
+   "de": "yo",
+   "texto": "La que firmaba tu esposa"
+  },
+  {
+   "de": "yo",
+   "emocion": "duda",
+   "texto": "Abuelo… la abuela le escribía a Inés a escondidas de ti"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué la abuela le escribía?",
+  "siguiente": "Mañana: la última carta de la abuela"
+ },
+ "descripcion": "Cuarenta y dos años de cartas cerradas en una caja. Pero había otras, las de cada diciembre, y no las firmaba su abuelo. ✉️",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#abuelo",
+  "#chat"
+ ]
+}
