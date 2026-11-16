@@ -121,5 +121,17 @@
  "siluetas": {
   "yo": "calle",
   "contacto": "oficina"
+ },
+ "_publicacion": {
+  "video_id": "1857303895452582",
+  "url": "https://www.facebook.com/reel/1857303895452582/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-16T02:11:05",
+  "voces": [
+   "nat:andres",
+   "nat:joven_m"
+  ],
+  "fondo": "siluetas/calle/oficina",
+  "tema": "rosa"
  }
 }
