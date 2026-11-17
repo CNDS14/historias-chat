@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0060_s012-autobus-p1.json",
-  "fecha_utc": "2026-11-14T19:11:21",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261114-191054-s012-autobus-p1.mp4",
-  "textos": {
-   "tiktok": "Mi hermana vio a un hombre en el autobús con mi foto de fondo 📱\nParte 1/2 · El hombre del autobús\n¿Quién es el de la gorra gris? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Mi hermana vio a un hombre en el autobús con mi foto de fondo 📱\n\nSu hermana vio en el autobús a un hombre con cientos de fotos de ella: su puerta, su ventana, su salida del trabajo. Y se bajó en su parada. 📱\n\n¿Quién es el de la gorra gris? Te leo en los comentarios 👇\n\nParte 1 de 2 · El hombre del autobús\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #hermanas #chat",
-   "youtube": "Mi hermana vio a un hombre en el autobús con mi foto de fondo 📱\n\nSu hermana vio en el autobús a un hombre con cientos de fotos de ella: su puerta, su ventana, su salida del trabajo. Y se bajó en su parada. 📱\n\n¿Quién es el de la gorra gris? Te leo en los comentarios 👇\n\nParte 1 de 2 · El hombre del autobús\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #hermanas #chat"
-  },
-  "titulo": "Mi hermana vio a un hombre en el autobús con mi foto de fondo (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6af8b24176c23bf1c735dfd0",
-   "youtube": "6af8b24c76c23bf1c735e26b",
-   "instagram": "6af8b24fc5b364e0620f8187"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7708106789518150933",
-   "instagram": "https://www.instagram.com/reel/Dfu7T3Bz3cB/",
-   "youtube": "https://www.youtube.com/shorts/KYlSELd0ic8"
-  },
-  "portada_ms": 22580
- },
- {
   "archivo": "0061_d013-abuela-p2.json",
   "fecha_utc": "2026-11-15T02:09:12",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261115-020846-d013-abuela-p2.mp4",
@@ -153,7 +130,11 @@
    "instagram": "6afca610f7b04ce25b55b079"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7709219208978058517",
+   "instagram": "https://www.instagram.com/reel/Df2paveyG1_/",
+   "youtube": "https://www.youtube.com/shorts/XDOLdNk154g"
+  },
   "portada_ms": 25000
  }
 ]
