@@ -115,5 +115,17 @@
   "#misterio",
   "#mamá",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2645331065907377",
+  "url": "https://www.facebook.com/reel/2645331065907377/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-17T19:08:10",
+  "voces": [
+   "nat:sofia",
+   "nat:madura"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
