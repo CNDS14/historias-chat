@@ -116,5 +116,17 @@
   "#familia",
   "#papá",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "986878700674219",
+  "url": "https://www.facebook.com/reel/986878700674219/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-18T02:09:08",
+  "voces": [
+   "nat:andres",
+   "nat:joven_f"
+  ],
+  "fondo": "carrera/atardecer",
+  "tema": "noche"
+ }
 }
