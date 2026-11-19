@@ -107,5 +107,17 @@
   "#misterio",
   "#novios",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1431410446726166",
+  "url": "https://www.facebook.com/reel/1431410446726166/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-19T19:09:11",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "verde"
+ }
 }
