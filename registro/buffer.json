@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0063_d014-restaurante-p1.json",
-  "fecha_utc": "2026-11-16T02:11:05",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261116-021031-d014-restaurante-p1.mp4",
-  "textos": {
-   "tiktok": "Mi socio y mejor amigo cerró nuestro restaurante sin avisarme 🔑\nParte 1/2 · El restaurante de los dos\n¿Por qué Tomás sacaba el dinero? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi socio y mejor amigo cerró nuestro restaurante sin avisarme 🔑\n\nDiez años construyendo un restaurante con su mejor amigo. Una mañana encontró un candado en la puerta, y un video de la caja. 🔑\n\n¿Por qué Tomás sacaba el dinero? Te leo en los comentarios 👇\n\nParte 1 de 2 · El restaurante de los dos\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #amistad #familia #chat",
-   "youtube": "Mi socio y mejor amigo cerró nuestro restaurante sin avisarme 🔑\n\nDiez años construyendo un restaurante con su mejor amigo. Una mañana encontró un candado en la puerta, y un video de la caja. 🔑\n\n¿Por qué Tomás sacaba el dinero? Te leo en los comentarios 👇\n\nParte 1 de 2 · El restaurante de los dos\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #amistad #familia #chat"
-  },
-  "titulo": "Mi socio y mejor amigo cerró nuestro restaurante sin avisarme (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6afa661aff465c57dac8513b",
-   "youtube": "6afa6624a869c35e5baf6a82",
-   "instagram": "6afa662fd7e5fee6389525a2"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7708585979606650130",
-   "instagram": "https://www.instagram.com/reel/DfyQOKdA4PK/",
-   "youtube": "https://www.youtube.com/shorts/YCbPRw3-Iuo"
-  },
-  "portada_ms": 23565
- },
- {
   "archivo": "0064_s013-llamada-p1.json",
   "fecha_utc": "2026-11-16T19:09:32",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261116-190906-s013-llamada-p1.mp4",
@@ -149,11 +126,16 @@
   "titulo": "Mi hija invitó a su graduación al papá que la abandonó, no a mí (Parte 2/2) #shorts",
   "posts": {
    "tiktok": "6afe5a2bb16549e9b818bb11",
-   "youtube": "6afe5a35f6b6aa0cd4944c11",
+   "youtube": "6afe62c1b16549e9b81b7ef3",
    "instagram": "6afe5a3746636f319e7dccb3"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7709698183483411764",
+   "instagram": "https://www.instagram.com/reel/Df5-TDoqzsd/"
+  },
   "portada_ms": 22568
  }
 ]
