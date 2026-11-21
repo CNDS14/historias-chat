@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0067_d015-graduacion-p1.json",
-  "fecha_utc": "2026-11-18T02:09:08",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261118-020842-d015-graduacion-p1.mp4",
-  "textos": {
-   "tiktok": "Mi hija me pidió que no vaya a su graduación. Yo la crié 🎓\nParte 1/2 · La graduación de mi hija\n¿Qué le contó ese hombre? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi hija me pidió que no vaya a su graduación. Yo la crié 🎓\n\nLa crió desde los tres años. La noche antes de su graduación, ella le pidió que no fuera: el otro lugar ya tenía dueño. 🎓\n\n¿Qué le contó ese hombre? Te leo en los comentarios 👇\n\nParte 1 de 2 · La graduación de mi hija\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #papá #chat",
-   "youtube": "Mi hija me pidió que no vaya a su graduación. Yo la crié 🎓\n\nLa crió desde los tres años. La noche antes de su graduación, ella le pidió que no fuera: el otro lugar ya tenía dueño. 🎓\n\n¿Qué le contó ese hombre? Te leo en los comentarios 👇\n\nParte 1 de 2 · La graduación de mi hija\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #papá #chat"
-  },
-  "titulo": "Mi hija me pidió que no vaya a su graduación. Yo la crié (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6afd08acaa3b065dd9670362",
-   "youtube": "6afd08b793fa11d37dfca3b4",
-   "instagram": "6afd08babb12698d158e0925"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7709327640536026376",
-   "instagram": "https://www.instagram.com/reel/Df3ZgjsBIoZ/",
-   "youtube": "https://www.youtube.com/shorts/IgpebbpBIVI"
-  },
-  "portada_ms": 25000
- },
- {
   "archivo": "0068_s014-novio-p1.json",
   "fecha_utc": "2026-11-18T19:09:15",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261118-190840-s014-novio-p1.mp4",
@@ -159,8 +136,13 @@
    "tiktok": "6b00fd419ffbc8503cef79ce",
    "instagram": "6b00fd4c9ffbc8503cef7bcd"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7710441023725489415",
+   "instagram": "https://www.instagram.com/reel/Df_H974BTnd/"
+  },
   "portada_ms": 24577
  }
 ]
