@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0068_s014-novio-p1.json",
-  "fecha_utc": "2026-11-18T19:09:15",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261118-190840-s014-novio-p1.mp4",
-  "textos": {
-   "tiktok": "Llevé a mi novio a casa de mis papás. Ya conocía cada rincón 🏠\nParte 1/2 · Mi novio conoce la casa\n¿De dónde conoce papá a Daniel? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Llevé a mi novio a casa de mis papás. Ya conocía cada rincón 🏠\n\nSu novio iba por primera vez a casa de sus papás. Abrió con la llave escondida y dijo que en ese cuarto dormía él. 🏠\n\n¿De dónde conoce papá a Daniel? Te leo en los comentarios 👇\n\nParte 1 de 2 · Mi novio conoce la casa\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #novios #chat",
-   "youtube": "Llevé a mi novio a casa de mis papás. Ya conocía cada rincón 🏠\n\nSu novio iba por primera vez a casa de sus papás. Abrió con la llave escondida y dijo que en ese cuarto dormía él. 🏠\n\n¿De dónde conoce papá a Daniel? Te leo en los comentarios 👇\n\nParte 1 de 2 · Mi novio conoce la casa\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #novios #chat"
-  },
-  "titulo": "Llevé a mi novio a casa de mis papás. Ya conocía cada rincón (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6afdf7bbbadbce99d005d3fe",
-   "youtube": "6afdf7c6ad38b37352faca6c",
-   "instagram": "6afdf7d1badbce99d005df73"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7709590509588712725",
-   "instagram": "https://www.instagram.com/reel/Df5OST8sjnJ/",
-   "youtube": "https://www.youtube.com/shorts/a4nxZA1tChk"
-  },
-  "portada_ms": 23595
- },
- {
   "archivo": "0069_d015-graduacion-p2.json",
   "fecha_utc": "2026-11-19T02:09:05",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261119-020841-d015-graduacion-p2.mp4",
@@ -163,7 +140,11 @@
    "instagram": "6b01ec57d5eabfb8cc54a2c8"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7710703824646130965",
+   "instagram": "https://www.instagram.com/reel/DgA8pRkBKCH/",
+   "youtube": "https://www.youtube.com/shorts/bLXU2ulGS00"
+  },
   "portada_ms": 25000
  }
 ]
