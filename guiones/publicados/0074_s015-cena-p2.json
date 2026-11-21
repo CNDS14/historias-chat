@@ -115,5 +115,17 @@
   "#misterio",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1117420294618607",
+  "url": "https://www.facebook.com/reel/1117420294618607/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-21T19:09:21",
+  "voces": [
+   "nat:sofia",
+   "nat:andres"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
