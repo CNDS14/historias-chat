@@ -1,0 +1,119 @@
+{
+ "id": "d018-beca-p2",
+ "serie": "La beca de mi hija",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hija dejó su beca para cuidarme. Los estudios no eran míos 📄",
+ "gancho_voz": "Mi hija dejó su beca para cuidarme. Los estudios no eran míos.",
+ "hora": "19:42",
+ "contacto": {
+  "nombre": "Caro 📚",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya vi el nombre"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué nombre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El de la hoja"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá la dejó en el auto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y qué dice?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice Mario"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Tu papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí, mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "No puede ser"
+  },
+  {
+   "de": "yo",
+   "texto": "Anoche me dijo que el doctor lo vio bien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nos mintió a las dos"
+  },
+  {
+   "de": "ellos",
+   "texto": "A ti te dijo que estaba bien"
+  },
+  {
+   "de": "ellos",
+   "texto": "A mí, que la enferma eras tú"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Para qué haría eso?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para que yo no me fuera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y para que tú no te asustaras"
+  },
+  {
+   "de": "yo",
+   "texto": "Voy a hablar con él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Espera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya me contestó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice: perdóname, hija. No quería pasar esto sin ti en la casa",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Caro debe tomar la beca?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo me iba",
+   "Yo me quedaba"
+  ]
+ },
+ "descripcion": "La hija por fin leyó el nombre en los estudios. Su papá les mintió a las dos para que ella no se fuera de casa. 📄",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#hija",
+  "#chat"
+ ]
+}

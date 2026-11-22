@@ -1,0 +1,120 @@
+{
+ "id": "d019-anillo-p1",
+ "serie": "El anillo de Elena",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi hermana vio a mi esposa vender su anillo de bodas 💍",
+ "gancho_voz": "Mi hermana vio a mi esposa vender su anillo de bodas.",
+ "hora": "13:20",
+ "contacto": {
+  "nombre": "Marta (hermana)",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué Elena vendió su anillo de bodas?"
+  },
+  {
+   "de": "yo",
+   "texto": "No lo vendió"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo llevó a limpiar"
+  },
+  {
+   "de": "ellos",
+   "texto": "La vi salir de la joyería"
+  },
+  {
+   "de": "ellos",
+   "texto": "Contando billetes"
+  },
+  {
+   "de": "yo",
+   "texto": "Marta, por favor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Revísalo cuando llegue"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya llegó"
+  },
+  {
+   "de": "yo",
+   "texto": "Trae el anillo puesto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pídele que te lo preste"
+  },
+  {
+   "de": "yo",
+   "texto": "Es una copia"
+  },
+  {
+   "de": "yo",
+   "texto": "No pesa nada"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Para qué querría ese dinero?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La seguí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se lo dio a un muchacho en el parque"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se abrazaron llorando"
+  },
+  {
+   "de": "sistema",
+   "texto": "Marta envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Marta..."
+  },
+  {
+   "de": "ellos",
+   "texto": "Le dijo que era para la universidad",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es Leo. Mi hijo. Tu esposa le dio el dinero a mi hijo",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué Elena le dio el dinero?",
+  "siguiente": "Mañana: lo que Leo le dijo a Marta"
+ },
+ "descripcion": "Su esposa cambió el anillo de bodas por una copia. Su hermana la siguió y vio a quién le dio el dinero. 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

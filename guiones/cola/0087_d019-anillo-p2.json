@@ -1,0 +1,107 @@
+{
+ "id": "d019-anillo-p2",
+ "serie": "El anillo de Elena",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi esposa vendió su anillo para dárselo a mi sobrino. Lloraban 💍",
+ "gancho_voz": "Mi esposa vendió su anillo para dárselo a mi sobrino. Lloraban.",
+ "hora": "20:05",
+ "contacto": {
+  "nombre": "Marta (hermana)",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya hablé con Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué te dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que no me metiera"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y el dinero?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es para la universidad"
+  },
+  {
+   "de": "ellos",
+   "texto": "Elena le paga desde el año pasado"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué ella?"
+  },
+  {
+   "de": "yo",
+   "texto": "Si quería ayudar, me hubiera dicho"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso le pregunté"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se quedó callado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Luego le sonó el celular"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y contestó: hola, mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Era Elena"
+  },
+  {
+   "de": "yo",
+   "texto": "Tú lo adoptaste a los tres días de nacido"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso no entiendo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Nunca supiste quién era la mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nunca. Era confidencial"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hermano, Leo me enseñó su papel de adopción. La mamá firmó como Elena. Con su letra",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Elena es la mamá de Leo?",
+  "siguiente": "Mañana: el día que Elena llegó"
+ },
+ "descripcion": "Su sobrino recibe el dinero del anillo y le dice mamá a su esposa. Su hermana lo adoptó hace veinte años. 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

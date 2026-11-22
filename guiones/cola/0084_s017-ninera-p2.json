@@ -1,0 +1,107 @@
+{
+ "id": "s017-ninera-p2",
+ "serie": "La niñera dice que ya llegué",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Una mujer con mi abrigo entró al cuarto de mis hijos. Yo no estaba 👀",
+ "gancho_voz": "Una mujer con mi abrigo entró al cuarto de mis hijos. Yo no estaba.",
+ "hora": "22:03",
+ "contacto": {
+  "nombre": "Lucía niñera",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya la vi de frente"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se parece a usted"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pero mayor"
+  },
+  {
+   "de": "yo",
+   "texto": "Dime cómo es"
+  },
+  {
+   "de": "ellos",
+   "texto": "Canas. Un lunar en la mejilla"
+  },
+  {
+   "de": "ellos",
+   "texto": "Les está leyendo un cuento"
+  },
+  {
+   "de": "yo",
+   "texto": "Es mi mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "No le hablo hace ocho años"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y cómo tiene llave?"
+  },
+  {
+   "de": "yo",
+   "texto": "Esta casa era suya"
+  },
+  {
+   "de": "yo",
+   "texto": "Se la compré cuando nos peleamos"
+  },
+  {
+   "de": "yo",
+   "texto": "Los abrigos se los regalé a las dos esa Navidad"
+  },
+  {
+   "de": "ellos",
+   "texto": "El niño dice que viene todos los jueves"
+  },
+  {
+   "de": "yo",
+   "texto": "Los jueves salgo a cenar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Les pidió que no le dijeran a usted"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que usted le quitó a sus nietos. Y que ella solo vino por lo que es suyo",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Deja que su mamá los vea?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la dejaba",
+   "Cambio la llave"
+  ]
+ },
+ "descripcion": "La mujer del abrigo rojo lleva meses visitando a sus hijos cada jueves. Tiene llave porque esa casa fue suya. 👀",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#terror",
+  "#chat"
+ ]
+}

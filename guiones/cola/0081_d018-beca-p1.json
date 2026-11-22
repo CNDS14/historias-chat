@@ -1,0 +1,112 @@
+{
+ "id": "d018-beca-p1",
+ "serie": "La beca de mi hija",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hija rechazó la beca de su vida para cuidarme. No estoy enferma 📄",
+ "gancho_voz": "Mi hija rechazó la beca de su vida para cuidarme. No estoy enferma.",
+ "hora": "19:10",
+ "contacto": {
+  "nombre": "Caro 📚",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Mamá, rechacé la beca"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Carolina, esperaste dos años esa beca"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me quedo para cuidarte"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuidarme de qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No finjas, mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé todo"
+  },
+  {
+   "de": "yo",
+   "texto": "Hija, estoy perfecta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá me dijo que dirías eso"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué te dijo tu papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que no querías preocuparme"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que el tratamiento empieza en enero"
+  },
+  {
+   "de": "yo",
+   "texto": "Caro, no tengo nada"
+  },
+  {
+   "de": "sistema",
+   "texto": "Caro envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me enseñó tus estudios"
+  },
+  {
+   "de": "yo",
+   "texto": "Ahí no viene ningún nombre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo tapó con el dedo. Dijo que no podía ni leerlo",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá, papá lloró cuando me los enseñó. No me mientas tú también",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿De quién son esos estudios?",
+  "siguiente": "Mañana: el nombre en la hoja"
+ },
+ "descripcion": "Esperó dos años esa beca y la rechazó en un correo. Su papá le enseñó unos estudios médicos, pero su mamá jura que está sana. 📄",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#hija",
+  "#chat"
+ ]
+}

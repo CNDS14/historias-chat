@@ -1,0 +1,119 @@
+{
+ "id": "s018-diario-p1",
+ "serie": "El diario que perdí de niño",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mamá encontró mi diario de niño en su buzón. Con una página de ayer 📓",
+ "gancho_voz": "Mamá encontró mi diario de niño en su buzón. Con una página de ayer.",
+ "hora": "23:05",
+ "contacto": {
+  "nombre": "Mamá 💛",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hijo, ¿por qué dejaste tu diario de niño en mi buzón?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mi qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu diario. El azul"
+  },
+  {
+   "de": "ellos",
+   "texto": "El del candado"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese se perdió en la mudanza"
+  },
+  {
+   "de": "yo",
+   "texto": "Tenía doce años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues aquí está"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mamá envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí es mi letra..."
+  },
+  {
+   "de": "ellos",
+   "texto": "La última página no"
+  },
+  {
+   "de": "ellos",
+   "texto": "La última es de ayer"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá salió a regar las plantas a las siete"
+  },
+  {
+   "de": "ellos",
+   "texto": "Traía el suéter verde"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Saliste a regar?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. Con el suéter verde"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, cierra con llave"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya cerré"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay una línea más abajo"
+  },
+  {
+   "de": "yo",
+   "texto": "Léemela"
+  },
+  {
+   "de": "ellos",
+   "texto": "A las doce paso a devolverlo. Firma Tomás. Tu amigo, el que se mudó",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué Tomás tenía el diario?",
+  "siguiente": "Mañana: quién tocó a las doce"
+ },
+ "descripcion": "Perdió su diario a los doce años. Apareció en el buzón de su mamá con una página nueva que describe lo que ella hizo ayer. 📓",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#mamá",
+  "#chat"
+ ]
+}

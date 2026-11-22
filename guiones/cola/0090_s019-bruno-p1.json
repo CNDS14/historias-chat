@@ -1,0 +1,119 @@
+{
+ "id": "s019-bruno-p1",
+ "serie": "El perro que enterramos",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi hermano dice que nuestro perro volvió. Lo enterramos en marzo 🐕",
+ "gancho_voz": "Mi hermano dice que nuestro perro volvió. Lo enterramos en marzo.",
+ "hora": "22:30",
+ "contacto": {
+  "nombre": "Leo 🐾",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Sofi, Bruno está rascando la puerta"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, no es gracioso"
+  },
+  {
+   "de": "ellos",
+   "texto": "No estoy jugando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es él"
+  },
+  {
+   "de": "yo",
+   "texto": "Bruno se murió en marzo"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá lo trajo del veterinario en una caja"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé. Yo cavé el hoyo"
+  },
+  {
+   "de": "sistema",
+   "texto": "Leo envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mira la oreja"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene la cicatriz..."
+  },
+  {
+   "de": "ellos",
+   "texto": "Y trae collar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Uno rojo que nunca le compramos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mamá ya lo vio?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá no ha llegado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dijo que hoy salía tarde"
+  },
+  {
+   "de": "yo",
+   "texto": "Revisa el patio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya fui"
+  },
+  {
+   "de": "ellos",
+   "texto": "La caja sigue enterrada"
+  },
+  {
+   "de": "yo",
+   "texto": "Ábrela"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya la abrí. Está vacía. Nunca hubo nada adentro",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Dónde estuvo Bruno?",
+  "siguiente": "Mañana: lo que dice el collar rojo"
+ },
+ "descripcion": "Su mamá trajo al perro en una caja cerrada y lo enterraron en el patio. Esta noche, Bruno está rascando la puerta. 🐕",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#perros",
+  "#chat"
+ ]
+}

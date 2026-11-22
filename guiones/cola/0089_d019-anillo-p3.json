@@ -1,0 +1,111 @@
+{
+ "id": "d019-anillo-p3",
+ "serie": "El anillo de Elena",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Mi esposa es la mamá biológica de mi sobrino. Mi hermana lo crió 💍",
+ "gancho_voz": "Mi esposa es la mamá biológica de mi sobrino. Mi hermana lo crió.",
+ "hora": "22:30",
+ "contacto": {
+  "nombre": "Marta (hermana)",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya hablé con Elena"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Lo aceptó?"
+  },
+  {
+   "de": "yo",
+   "texto": "Lloró dos horas"
+  },
+  {
+   "de": "yo",
+   "texto": "Tenía diecinueve años"
+  },
+  {
+   "de": "yo",
+   "texto": "Sus papás la obligaron a darlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y cómo lo encontró?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que fue casualidad"
+  },
+  {
+   "de": "ellos",
+   "texto": "No fue casualidad"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo sabes?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Dónde la conociste?"
+  },
+  {
+   "de": "yo",
+   "texto": "En el cumpleaños de Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "El de los cinco años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo no la invité"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nadie la invitó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llegó con un regalo para él"
+  },
+  {
+   "de": "yo",
+   "texto": "Dijo que era amiga de una vecina"
+  },
+  {
+   "de": "ellos",
+   "texto": "No había ninguna vecina, hermano"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella no fue a esa fiesta a buscarte a ti. Fue a buscarlo a él",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Sigue con Elena?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo me quedaba",
+   "Yo me iba"
+  ]
+ },
+ "descripcion": "Quince años de casados. Su hermana le acaba de recordar cómo llegó Elena a su vida, y a quién buscaba en realidad. 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "s017-ninera-p1",
+ "serie": "La niñera dice que ya llegué",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "La niñera dice que acabo de llegar a casa. Sigo en la cena 👀",
+ "gancho_voz": "La niñera dice que acabo de llegar a casa. Sigo en la cena.",
+ "hora": "21:48",
+ "contacto": {
+  "nombre": "Lucía niñera",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Señora, ¿por qué subió sin saludarme?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Sigo en la cena, Lucía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Acabo de oír la puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y sus tacones en la escalera"
+  },
+  {
+   "de": "yo",
+   "texto": "No soy yo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cerraste con llave?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. La otra llave la tiene usted"
+  },
+  {
+   "de": "yo",
+   "texto": "La traigo en la bolsa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Los niños se están riendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Gritan que mami ya llegó"
+  },
+  {
+   "de": "yo",
+   "texto": "Lucía, no subas"
+  },
+  {
+   "de": "sistema",
+   "texto": "Lucía envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dejó su abrigo rojo en la silla"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese abrigo lo traigo puesto",
+   "emocion": "miedo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hasta le falta el mismo botón"
+  },
+  {
+   "de": "yo",
+   "texto": "Mete a los niños a tu cuarto"
+  },
+  {
+   "de": "ellos",
+   "texto": "No puedo. Están con ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya viene bajando. Me está diciendo que ya me puedo ir a mi casa",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién entró con esa llave?",
+  "siguiente": "Mañana: la cara de la señora"
+ },
+ "descripcion": "Ella sigue en la cena con su abrigo rojo puesto. En su casa, otra mujer con el mismo abrigo acaba de subir al cuarto de sus hijos. 👀",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#terror",
+  "#chat"
+ ]
+}

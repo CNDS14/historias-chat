@@ -1,0 +1,115 @@
+{
+ "id": "s019-bruno-p2",
+ "serie": "El perro que enterramos",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "El perro que enterramos volvió. La caja del patio estaba vacía 🐕",
+ "gancho_voz": "El perro que enterramos volvió. La caja del patio estaba vacía.",
+ "hora": "23:10",
+ "contacto": {
+  "nombre": "Leo 🐾",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "El collar trae una placa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Bruno. Y una dirección"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es a dos calles"
+  },
+  {
+   "de": "yo",
+   "texto": "No vayas solo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya estoy aquí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Bruno me trajo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sabía el camino"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, regrésate"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tocó la puerta con la pata"
+  },
+  {
+   "de": "ellos",
+   "texto": "Como en la casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién abrió?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Un señor muy mayor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le dijo hola, Bruno"
+  },
+  {
+   "de": "ellos",
+   "texto": "Luego me vio a mí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y me dijo: Leo, qué grande estás"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tiene los ojos de mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que es nuestro abuelo. El que enterramos de niños. Y que esa caja también estaba vacía",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le preguntan a mamá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le preguntaba",
+   "Yo me callaba"
+  ]
+ },
+ "descripcion": "El collar rojo llevó a su hermano a una casa a dos calles. El señor que abrió conocía a Bruno, y también a ellos. 🐕",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#perros",
+  "#chat"
+ ]
+}

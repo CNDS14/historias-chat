@@ -1,0 +1,120 @@
+{
+ "id": "s018-diario-p2",
+ "serie": "El diario que perdí de niño",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi diario de niño volvió con una página de ayer. Ya son las doce 📓",
+ "gancho_voz": "Mi diario de niño volvió con una página de ayer. Ya son las doce.",
+ "hora": "00:02",
+ "contacto": {
+  "nombre": "Mamá 💛",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya tocaron"
+  },
+  {
+   "de": "yo",
+   "texto": "No abras"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es un hombre de tu edad"
+  },
+  {
+   "de": "ellos",
+   "texto": "Muy flaco"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae flores"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Es Tomás?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que sí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que le prometiste algo"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo tenía doce, mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Se mudó sin despedirse"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que tú te quedaste con algo suyo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué cosa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Su lugar en esta casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu papá y yo lo íbamos a adoptar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Eso es cierto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí, hijo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y tú dijiste que no lo querías aquí"
+  },
+  {
+   "de": "yo",
+   "texto": "¡Era un niño!",
+   "emocion": "grito"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que lleva veinte años escribiendo en tu diario como si fuera tú. Y que ahora quiere tu cuarto",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Mamá le abre a Tomás?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le abría",
+   "Yo no abría"
+  ]
+ },
+ "descripcion": "El hombre que escribió en su diario tocó a las doce. Su mamá le acaba de confesar lo que ese niño iba a ser en la familia. 📓",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#mamá",
+  "#chat"
+ ]
+}

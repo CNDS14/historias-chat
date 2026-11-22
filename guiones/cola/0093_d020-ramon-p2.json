@@ -1,0 +1,119 @@
+{
+ "id": "d020-ramon-p2",
+ "serie": "La puerta de mamá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "El hermano de papá vive con mamá. Papá confesó por qué 😳",
+ "gancho_voz": "El hermano de papá vive con mamá. Papá confesó por qué.",
+ "hora": "10:15",
+ "contacto": {
+  "nombre": "Papá",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "No voy a ir. Dímelo por aquí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está bien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá y Ramón se querían"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él se fue a trabajar lejos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y le pidió que lo esperara"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y qué pasó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo le dije que Ramón tenía otra novia allá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Era cierto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá..."
+  },
+  {
+   "de": "ellos",
+   "texto": "Se casó conmigo llorando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ramón regresó para la boda"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y no dijo nada. Por mí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y mamá cuándo lo supo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace dos años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se lo confesé yo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Después de cuarenta años?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no podía verlos a los ojos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y mamá te perdonó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. Se casan el sábado. Y me pidió que yo la lleve al altar",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Ella va a esa boda?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo iba",
+   "Yo no iba"
+  ]
+ },
+ "descripcion": "Su papá le confesó la mentira de hace cuarenta años que separó a su mamá del hermano de él. Ahora le toca a ella decidir. 😳",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papá",
+  "#chat"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "d020-ramon-p1",
+ "serie": "La puerta de mamá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Fui a ver a mamá. Me abrió el hermano de papá en bata 😳",
+ "gancho_voz": "Fui a ver a mamá. Me abrió el hermano de papá en bata.",
+ "hora": "09:40",
+ "contacto": {
+  "nombre": "Papá",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Papá, ¿por qué tío Ramón me abrió la puerta de mamá en bata?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Buenos días, hija"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que ya sabes?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ramón vive ahí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace dos años"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Dos años?"
+  },
+  {
+   "de": "yo",
+   "texto": "Ustedes se divorciaron hace dos años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por eso se divorciaron?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No fue por eso"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá estaba en la cocina"
+  },
+  {
+   "de": "yo",
+   "texto": "Hizo como que no me vio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le da vergüenza contigo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y a ti no te duele?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya me dolió"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace mucho"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuánto es mucho?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No te lo voy a decir por aquí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá conoció a Ramón antes que a mí. Fue su novio primero",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué mamá eligió a papá?",
+  "siguiente": "Mañana: la mentira de hace 40 años"
+ },
+ "descripcion": "Fue a desayunar con su mamá y le abrió el hermano de su papá en bata. Su papá lo sabe desde hace dos años y no se sorprende. 😳",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papá",
+  "#chat"
+ ]
+}
