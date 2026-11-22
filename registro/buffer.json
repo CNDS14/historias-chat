@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0069_d015-graduacion-p2.json",
-  "fecha_utc": "2026-11-19T02:09:05",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261119-020841-d015-graduacion-p2.mp4",
-  "textos": {
-   "tiktok": "Mi hija invitó a su graduación al papá que la abandonó, no a mí 🎓\nParte 2/2 · La graduación de mi hija · la parte 1 está en el perfil\n¿Debió decírselo antes? 1: Yo se lo decía · 2: Yo me callaba\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi hija invitó a su graduación al papá que la abandonó, no a mí 🎓\n\nEl hombre que volvió después de diecinueve años le contó su versión. Su papá, el que la crió, guardaba la otra en un cajón. 🎓\n\n¿Debió decírselo antes? 👇 Comenta 1 si: Yo se lo decía · 2 si: Yo me callaba\n\nParte 2 de 2 · La graduación de mi hija\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #papá #chat",
-   "youtube": "Mi hija invitó a su graduación al papá que la abandonó, no a mí 🎓\n\nEl hombre que volvió después de diecinueve años le contó su versión. Su papá, el que la crió, guardaba la otra en un cajón. 🎓\n\n¿Debió decírselo antes? 👇 Comenta 1 si: Yo se lo decía · 2 si: Yo me callaba\n\nParte 2 de 2 · La graduación de mi hija\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #papá #chat"
-  },
-  "titulo": "Mi hija invitó a su graduación al papá que la abandonó, no a mí (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6afe5a2bb16549e9b818bb11",
-   "youtube": "6afe62c1b16549e9b81b7ef3",
-   "instagram": "6afe5a3746636f319e7dccb3"
-  },
-  "intentos": {
-   "youtube": 1
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7709698183483411764",
-   "instagram": "https://www.instagram.com/reel/Df5-TDoqzsd/",
-   "youtube": "https://www.youtube.com/shorts/njktBvjebe0"
-  },
-  "portada_ms": 22568
- },
- {
   "archivo": "0070_s014-novio-p2.json",
   "fecha_utc": "2026-11-19T19:09:11",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261119-190846-s014-novio-p2.mp4",
@@ -163,7 +138,11 @@
    "instagram": "6b024ed6024796909218b785"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7710812114432249095",
+   "instagram": "https://www.instagram.com/reel/DgBsvY3hPvU/",
+   "youtube": "https://www.youtube.com/shorts/mpJjrYgGJ1w"
+  },
   "portada_ms": 25000
  }
 ]
