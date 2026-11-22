@@ -103,5 +103,17 @@
   "#familia",
   "#abuelo",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2444981612938084",
+  "url": "https://www.facebook.com/reel/2444981612938084/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-22T02:09:36",
+  "voces": [
+   "nat:sofia",
+   "nat:grave"
+  ],
+  "fondo": "carrera/atardecer",
+  "tema": "noche"
+ }
 }
