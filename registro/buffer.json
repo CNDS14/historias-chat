@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0071_d016-cartas-p1.json",
-  "fecha_utc": "2026-11-20T02:15:38",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261120-021512-d016-cartas-p1.mp4",
-  "textos": {
-   "tiktok": "Mi abuelo le escribe cada jueves a una mujer. Lleva 42 años ✉️\nParte 1/3 · Las cartas de los jueves\n¿Quién es Inés para el abuelo? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi abuelo le escribe cada jueves a una mujer. Lleva 42 años ✉️\n\nDesde el hospital, su abuelo le pidió entregar la carta de cada jueves. La señora que abrió la puerta tenía sus mismos ojos. ✉️\n\n¿Quién es Inés para el abuelo? Te leo en los comentarios 👇\n\nParte 1 de 3 · Las cartas de los jueves\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #abuelo #chat",
-   "youtube": "Mi abuelo le escribe cada jueves a una mujer. Lleva 42 años ✉️\n\nDesde el hospital, su abuelo le pidió entregar la carta de cada jueves. La señora que abrió la puerta tenía sus mismos ojos. ✉️\n\n¿Quién es Inés para el abuelo? Te leo en los comentarios 👇\n\nParte 1 de 3 · Las cartas de los jueves\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #abuelo #chat"
-  },
-  "titulo": "Mi abuelo le escribe cada jueves a una mujer. Lleva 42 años (Parte 1/3) #shorts",
-  "posts": {
-   "tiktok": "6affad337b0a126ceb9d958f",
-   "youtube": "6b00211b3d025b9e58a2bbd9",
-   "instagram": "6affad3fd5f8acdd0d63a748"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7710071542482275585",
-   "instagram": "https://www.instagram.com/reel/Df8j1uuBK7r/",
-   "youtube": "https://www.youtube.com/shorts/V2_GWe0RRwg"
-  },
-  "portada_ms": 25000
- },
- {
   "archivo": "0072_s015-cena-p1.json",
   "fecha_utc": "2026-11-20T19:08:19",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261120-190754-s015-cena-p1.mp4",
@@ -157,11 +132,16 @@
   "titulo": "Mi suegro confesó que me quitó el trabajo de mi vida hace 10 años (Parte 1/2) #shorts",
   "posts": {
    "tiktok": "6b03a033a6de38de9eaf61d0",
-   "youtube": "6b03a03d846b0ee907d6208e",
+   "youtube": "6b03a8bad864a011051591f9",
    "instagram": "6b03a03fd5eabfb8ccf91c98"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7711183141632888084",
+   "instagram": "https://www.instagram.com/reel/DgERfeDx2pQ/"
+  },
   "portada_ms": 25000
  }
 ]
