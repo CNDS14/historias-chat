@@ -112,5 +112,17 @@
   "#familia",
   "#suegro",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1519830186677648",
+  "url": "https://www.facebook.com/reel/1519830186677648/",
+  "tiktok": null,
+  "fecha_utc": "2026-11-23T02:09:13",
+  "voces": [
+   "nat:andres",
+   "nat:grave"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "noche"
+ }
 }
