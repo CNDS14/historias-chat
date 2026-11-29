@@ -1,0 +1,111 @@
+{
+ "id": "d021-grupo-p1",
+ "serie": "El grupo sin mí",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi familia armó un grupo nuevo para la cena de Navidad. Sin mí 🎄",
+ "gancho_voz": "Mi familia armó un grupo nuevo para la cena de Navidad. Sin mí.",
+ "hora": "21:47",
+ "contacto": {
+  "nombre": "Vale 🌻",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Sofi, mamá hizo otro grupo de la familia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para la cena de Navidad"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y no estás"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que no estoy?"
+  },
+  {
+   "de": "yo",
+   "texto": "La cena siempre es en mi casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Este año es en la de la tía Marta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya hasta repartieron los platillos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y nadie pensaba decirme?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá pidió que no te dijéramos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me hagas esto"
+  },
+  {
+   "de": "yo",
+   "texto": "Vale, ¿por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que ya sabe lo de la casa de la abuela"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué sabe?"
+  },
+  {
+   "de": "sistema",
+   "texto": "Vale envió una captura"
+  },
+  {
+   "de": "ellos",
+   "texto": "Esto mandó mamá al grupo"
+  },
+  {
+   "de": "yo",
+   "texto": "No puede ser..."
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién le contó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nadie quiere sentarse con la que vendió la casa de la abuela a escondidas",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué vendió la casa?",
+  "siguiente": "Mañana: lo que le pidió la abuela"
+ },
+ "descripcion": "La cena siempre era en su casa. Este año su mamá armó un grupo nuevo sin ella, por algo que hizo con la casa de la abuela. 🎄",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#navidad",
+  "#chat"
+ ]
+}

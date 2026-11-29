@@ -1,0 +1,103 @@
+{
+ "id": "s020-flores-p1",
+ "serie": "Las flores de los martes",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mamá me pidió que deje de llevarle flores a papá. Nunca he ido 💐",
+ "gancho_voz": "Mamá me pidió que deje de llevarle flores a papá. Nunca he ido.",
+ "hora": "20:14",
+ "contacto": {
+  "nombre": "Mamá ❤️",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hijo, ya no le lleves flores a tu papá los martes"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Flores?"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, yo no voy al cementerio desde el entierro"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me mientas"
+  },
+  {
+   "de": "ellos",
+   "texto": "El guardia dice que vas cada martes a las seis"
+  },
+  {
+   "de": "yo",
+   "texto": "Los martes trabajo hasta las ocho"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que eres alto, delgado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y que llevas el abrigo gris de tu papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese abrigo lo tienes tú"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no está en el armario"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, alguien está entrando a tu casa"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mamá envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Esto estaba hoy entre las flores"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice: ya casi, campeón"
+  },
+  {
+   "de": "ellos",
+   "texto": "Así te decía tu papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa es mi letra..."
+  },
+  {
+   "de": "ellos",
+   "texto": "Es tu letra, hijo. Y tiene fecha del próximo martes",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién deja las flores?",
+  "siguiente": "Mañana: el martes a las seis"
+ },
+ "descripcion": "Cada martes aparecen flores en la tumba de su papá, con el abrigo gris que faltaba en el armario. El guardia jura que es él. 💐",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

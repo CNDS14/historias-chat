@@ -1,0 +1,123 @@
+{
+ "id": "d021-grupo-p2",
+ "serie": "El grupo sin mí",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Me sacaron de la cena de Navidad por vender la casa de la abuela 🎄",
+ "gancho_voz": "Me sacaron de la cena de Navidad por vender la casa de la abuela.",
+ "hora": "22:05",
+ "contacto": {
+  "nombre": "Vale 🌻",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya leí todo el grupo"
+  },
+  {
+   "de": "yo",
+   "texto": "Me dicen ladrona"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofi, perdón"
+  },
+  {
+   "de": "yo",
+   "texto": "Tampoco me defendiste"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá dice que la abuela confiaba en ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y que la traicionaste"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Sí la vendiste?"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí"
+  },
+  {
+   "de": "yo",
+   "texto": "Porque la abuela me lo pidió"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿La abuela?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dos meses antes de morir"
+  },
+  {
+   "de": "yo",
+   "texto": "Para pagar una deuda de la familia"
+  },
+  {
+   "de": "yo",
+   "texto": "Me hizo jurar que nadie iba a saber de quién era"
+  },
+  {
+   "de": "yo",
+   "texto": "Ni yo supe"
+  },
+  {
+   "de": "yo",
+   "texto": "Solo me dio un número de cuenta y lloró"
+  },
+  {
+   "de": "ellos",
+   "texto": "..."
+  },
+  {
+   "de": "yo",
+   "texto": "¿Vale?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofi"
+  },
+  {
+   "de": "ellos",
+   "texto": "Era mía"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y la que le contó a mamá que vendiste la casa fui yo",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Sofi va a la cena?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo iba igual",
+   "Yo me quedaba"
+  ]
+ },
+ "descripcion": "La abuela le pidió vender su casa en secreto para pagar una deuda de la familia. Nunca le dijo de quién era. Hasta esta noche. 🎄",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#navidad",
+  "#chat"
+ ]
+}

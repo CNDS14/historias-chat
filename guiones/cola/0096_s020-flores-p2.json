@@ -1,0 +1,116 @@
+{
+ "id": "s020-flores-p2",
+ "serie": "Las flores de los martes",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Alguien le lleva flores a papá cada martes. Con mi letra. Fui a ver 💐",
+ "gancho_voz": "Alguien le lleva flores a papá cada martes. Con mi letra. Fui a ver.",
+ "hora": "18:02",
+ "contacto": {
+  "nombre": "Mamá ❤️",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya estoy en el cementerio"
+  },
+  {
+   "de": "yo",
+   "texto": "Detrás del árbol, frente a la tumba"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hijo, vente a la casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por favor"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya llegó alguien"
+  },
+  {
+   "de": "yo",
+   "texto": "Trae el abrigo gris"
+  },
+  {
+   "de": "ellos",
+   "texto": "No te acerques"
+  },
+  {
+   "de": "yo",
+   "texto": "Está dejando las flores"
+  },
+  {
+   "de": "yo",
+   "texto": "Se quitó el gorro"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá..."
+  },
+  {
+   "de": "yo",
+   "texto": "Es papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "..."
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué no te sorprende?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque yo lo sé desde hace ocho años"
+  },
+  {
+   "de": "yo",
+   "texto": "¿QUÉ?",
+   "emocion": "grito"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu papá no murió. Se fue con otra familia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y yo preferí que lo lloraras a que lo esperaras"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y a quién enterramos?"
+  },
+  {
+   "de": "ellos",
+   "texto": "A nadie, hijo. Yo pagué esa tumba. Y él me prometió que nunca iba a volver",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le habla a su papá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le hablaba",
+   "Yo me iba"
+  ]
+ },
+ "descripcion": "El hombre del abrigo gris llegó el martes a las seis con flores para su propia tumba. Su mamá no se sorprendió. 💐",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}
