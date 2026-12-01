@@ -109,5 +109,17 @@
   "#misterio",
   "#amigas",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1119919937535922",
+  "url": "https://www.facebook.com/reel/1119919937535922/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-01T02:08:10",
+  "voces": [
+   "es_AR-daniela-high",
+   "es_ES-sharvard-medium:1"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "noche"
+ }
 }
