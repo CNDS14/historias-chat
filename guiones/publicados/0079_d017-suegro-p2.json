@@ -107,5 +107,17 @@
   "#familia",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1467986912175600",
+  "url": "https://www.facebook.com/reel/1467986912175600/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-01T19:08:46",
+  "voces": [
+   "nat:andres",
+   "nat:grave"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
