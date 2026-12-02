@@ -108,5 +108,17 @@
   "#familia",
   "#hija",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "41551987664399819",
+  "url": "https://www.facebook.com/reel/41551987664399819/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-02T19:09:26",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "salto/neon",
+  "tema": "noche"
+ }
 }
