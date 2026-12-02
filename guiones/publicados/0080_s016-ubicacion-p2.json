@@ -116,5 +116,17 @@
   "#misterio",
   "#amigas",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2407782079961793",
+  "url": "https://www.facebook.com/reel/2407782079961793/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-02T02:09:16",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "noche"
+ }
 }
