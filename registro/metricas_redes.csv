@@ -202,12 +202,18 @@ fecha_utc,id,serie,parte,genero,red,post_id,_actualizado,_link,averagetimewatche
 2026-11-23T02:09:13,d017-suegro-p1,Lo que hizo mi suegro,1,drama,tiktok,6b03a033a6de38de9eaf61d0,2026-12-01T01:32:36.918Z,https://www.tiktok.com/@noctexto/video/7711183141632888084?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,6.97,0,4.58,128,6,,0,23.12,131
 2026-11-23T02:09:13,d017-suegro-p1,Lo que hizo mi suegro,1,drama,youtube,6b03a03d846b0ee907d6208e,2026-11-23T02:09:01.863Z,,,0,0,,0,,,,0
 2026-11-23T02:09:13,d017-suegro-p1,Lo que hizo mi suegro,1,drama,instagram,6b03a03fd5eabfb8ccf91c98,2026-12-01T02:43:32.361Z,https://www.instagram.com/reel/DgERfeDx2pQ/,16.74,0,3.9,205,8,0,0,58.02,245
-2026-12-01T02:08:10,s016-ubicacion-p1,Mi ubicación a las 2,1,suspenso,tiktok,6b0e2bf2cc53e2ea4f3b9ca5,2026-12-02T00:33:17.218Z,https://tiktok.com/@noctexto/video/7714151534740786440,20.11,0,6.45,0,8,,0,64.68,124
-2026-12-01T02:08:10,s016-ubicacion-p1,Mi ubicación a las 2,1,suspenso,youtube,6b0e2bfd80dc8b4d7f3af861,2026-12-02T05:24:27.226Z,https://www.youtube.com/shorts/5Mf6U3Vw29U,,0,0,,0,,,,1
-2026-12-01T02:08:10,s016-ubicacion-p1,Mi ubicación a las 2,1,suspenso,instagram,6b0e2c00cc53e2ea4f3ba008,2026-12-02T02:43:42.036Z,https://www.instagram.com/reel/DgY3urTBq3O/,25.15,1,3,433,11,1,0,177.76,678
-2026-12-01T19:08:46,d017-suegro-p2,Lo que hizo mi suegro,2,drama,tiktok,6b0f1b277b49d4706188230f,2026-12-02T00:33:17.218Z,https://tiktok.com/@noctexto/video/7714414535498632466,4.63,0,0,0,0,,0,5.7,44
-2026-12-01T19:08:46,d017-suegro-p2,Lo que hizo mi suegro,2,drama,youtube,6b0f1b32710f7c470f018565,2026-12-02T05:24:27.226Z,https://www.youtube.com/shorts/_a_oOaoMmqA,,0,0,,0,,,,0
-2026-12-01T19:08:46,d017-suegro-p2,Lo que hizo mi suegro,2,drama,instagram,6b0f1b34710f7c470f0186dd,2026-12-02T02:43:42.055Z,https://www.instagram.com/reel/Dgasv4yxZ9l/,6.9,0,1.97,152,3,0,0,17.49,167
-2026-12-02T02:09:16,s016-ubicacion-p2,Mi ubicación a las 2,2,suspenso,tiktok,6b0f7db35cc14d2c86b7d159,2026-12-02T02:08:51.090Z,https://tiktok.com/@noctexto/video/7714522904515611925,0,0,0,0,0,,0,0,0
-2026-12-02T02:09:16,s016-ubicacion-p2,Mi ubicación a las 2,2,suspenso,youtube,6b0f7dbd5cc14d2c86b7d41c,2026-12-02T05:24:27.226Z,https://www.youtube.com/watch?v=RQkwjM2nQQk,,0,0,,0,,,,0
-2026-12-02T02:09:16,s016-ubicacion-p2,Mi ubicación a las 2,2,suspenso,instagram,6b0f7dc2f77e1a4f4aa0dcfd,2026-12-02T02:43:42.050Z,https://www.instagram.com/reel/Dgbcpy8KBsB/,0,0,0,0,0,0,0,0,16
+2026-12-01T02:08:10,s016-ubicacion-p1,Mi ubicación a las 2,1,suspenso,tiktok,6b0e2bf2cc53e2ea4f3b9ca5,2026-12-02T23:34:19.935Z,https://tiktok.com/@noctexto/video/7714151534740786440,20.28,0,6.45,0,8,,0,65.55,124
+2026-12-01T02:08:10,s016-ubicacion-p1,Mi ubicación a las 2,1,suspenso,youtube,6b0e2bfd80dc8b4d7f3af861,2026-12-03T06:34:18.285Z,https://www.youtube.com/shorts/5Mf6U3Vw29U,,0,0,,0,,,,1
+2026-12-01T02:08:10,s016-ubicacion-p1,Mi ubicación a las 2,1,suspenso,instagram,6b0e2c00cc53e2ea4f3ba008,2026-12-03T02:44:32.070Z,https://www.instagram.com/reel/DgY3urTBq3O/,25.19,1,2.97,437,11,1,0,179.29,682
+2026-12-01T19:08:46,d017-suegro-p2,Lo que hizo mi suegro,2,drama,tiktok,6b0f1b277b49d4706188230f,2026-12-02T23:34:19.935Z,https://tiktok.com/@noctexto/video/7714414535498632466,6.81,0,1.02,0,1,,0,19.85,98
+2026-12-01T19:08:46,d017-suegro-p2,Lo que hizo mi suegro,2,drama,youtube,6b0f1b32710f7c470f018565,2026-12-03T06:34:18.285Z,https://www.youtube.com/shorts/_a_oOaoMmqA,,0,0,,0,,,,0
+2026-12-01T19:08:46,d017-suegro-p2,Lo que hizo mi suegro,2,drama,instagram,6b0f1b34710f7c470f0186dd,2026-12-03T02:44:32.203Z,https://www.instagram.com/reel/Dgasv4yxZ9l/,6.9,0,1.97,152,3,0,0,17.49,167
+2026-12-02T02:09:16,s016-ubicacion-p2,Mi ubicación a las 2,2,suspenso,tiktok,6b0f7db35cc14d2c86b7d159,2026-12-02T23:34:19.934Z,https://tiktok.com/@noctexto/video/7714522904515611925,7.52,0,6.67,0,7,,0,20.17,105
+2026-12-02T02:09:16,s016-ubicacion-p2,Mi ubicación a las 2,2,suspenso,youtube,6b0f7dbd5cc14d2c86b7d41c,2026-12-03T06:34:18.285Z,https://www.youtube.com/watch?v=RQkwjM2nQQk,,0,0,,0,,,,3
+2026-12-02T02:09:16,s016-ubicacion-p2,Mi ubicación a las 2,2,suspenso,instagram,6b0f7dc2f77e1a4f4aa0dcfd,2026-12-03T02:44:32.099Z,https://www.instagram.com/reel/Dgbcpy8KBsB/,13.9,0,0.66,151,1,0,0,36.14,179
+2026-12-02T19:09:26,d018-beca-p1,La beca de mi hija,1,drama,tiktok,6b106cce957b31c4cf5ae2d0,2026-12-02T23:34:19.934Z,https://tiktok.com/@noctexto/video/7714785803905371413,8.78,0,7.14,0,4,,0,8.33,56
+2026-12-02T19:09:26,d018-beca-p1,La beca de mi hija,1,drama,youtube,6b106cd9441e758183ff4c62,2026-12-03T06:34:18.285Z,https://www.youtube.com/watch?v=dzX9afeAo7g,,0,0,,0,,,,2
+2026-12-02T19:09:26,d018-beca-p1,La beca de mi hija,1,drama,instagram,6b106cdc7a7414e68f0172c6,2026-12-03T02:44:32.131Z,https://www.instagram.com/reel/DgdRZrmOxQz/,20.22,0,0.61,165,1,0,0,54.26,202
+2026-12-03T02:09:03,s017-ninera-p1,La niñera dice que ya llegué,1,suspenso,tiktok,6b10cf28d3dcc50e9506e4b6,2026-12-03T02:08:40.139Z,https://tiktok.com/@noctexto/video/7714893945100127496,0,0,0,0,0,,0,0,0
+2026-12-03T02:09:03,s017-ninera-p1,La niñera dice que ya llegué,1,suspenso,youtube,6b10cf3229c7a3183cbea423,2026-12-03T06:34:18.285Z,https://www.youtube.com/shorts/YzrYdbouOJM,,0,0,,0,,,,0
+2026-12-03T02:09:03,s017-ninera-p1,La niñera dice que ya llegué,1,suspenso,instagram,6b10cf355b599d9cea9bc588,2026-12-03T02:44:32.130Z,https://www.instagram.com/reel/DgeBa3-us_M/,2.16,0,50,4,2,0,0,0.07,57
