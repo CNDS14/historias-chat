@@ -108,5 +108,17 @@
   "#misterio",
   "#terror",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1510063270996115",
+  "url": "https://www.facebook.com/reel/1510063270996115/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-03T02:09:03",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "salto/dia",
+  "tema": "noche"
+ }
 }
