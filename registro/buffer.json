@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0081_d018-beca-p1.json",
-  "fecha_utc": "2026-12-02T19:09:26",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261202-190859-d018-beca-p1.mp4",
-  "textos": {
-   "tiktok": "Mi hija rechazó la beca de su vida para cuidarme. No estoy enferma 📄\nParte 1/2 · La beca de mi hija\n¿De quién son esos estudios? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi hija rechazó la beca de su vida para cuidarme. No estoy enferma 📄\n\nEsperó dos años esa beca y la rechazó en un correo. Su papá le enseñó unos estudios médicos, pero su mamá jura que está sana. 📄\n\n¿De quién son esos estudios? Te leo en los comentarios 👇\n\nParte 1 de 2 · La beca de mi hija\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #hija #chat",
-   "youtube": "Mi hija rechazó la beca de su vida para cuidarme. No estoy enferma 📄\n\nEsperó dos años esa beca y la rechazó en un correo. Su papá le enseñó unos estudios médicos, pero su mamá jura que está sana. 📄\n\n¿De quién son esos estudios? Te leo en los comentarios 👇\n\nParte 1 de 2 · La beca de mi hija\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #hija #chat"
-  },
-  "titulo": "Mi hija rechazó la beca de su vida para cuidarme. No estoy enferma (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b106cce957b31c4cf5ae2d0",
-   "youtube": "6b106cd9441e758183ff4c62",
-   "instagram": "6b106cdc7a7414e68f0172c6"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7714785803905371413",
-   "instagram": "https://www.instagram.com/reel/DgdRZrmOxQz/",
-   "youtube": "https://www.youtube.com/watch?v=dzX9afeAo7g"
-  },
-  "portada_ms": 25000
- },
- {
   "archivo": "0082_s017-ninera-p1.json",
   "fecha_utc": "2026-12-03T02:09:03",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261203-020838-s017-ninera-p1.mp4",
@@ -153,7 +130,11 @@
    "instagram": "6b14613b8f3fff7d727d6194"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7715898924065656084",
+   "instagram": "https://www.instagram.com/reel/Dgk_uLOgDSU/",
+   "youtube": "https://www.youtube.com/shorts/kPnuGoT_F9k"
+  },
   "portada_ms": 25000
  }
 ]
