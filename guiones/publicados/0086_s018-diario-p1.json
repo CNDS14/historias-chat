@@ -115,5 +115,17 @@
   "#misterio",
   "#mamá",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1812788886657454",
+  "url": "https://www.facebook.com/reel/1812788886657454/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-05T02:08:23",
+  "voces": [
+   "nat:andres",
+   "nat:madura"
+  ],
+  "fondo": "salto/nieve",
+  "tema": "noche"
+ }
 }
