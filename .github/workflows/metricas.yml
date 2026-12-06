@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  actions: read     # para sumar los minutos del mes (herramientas/minutos_actions.py)
+  issues: write     # para avisar con un issue si el cupo se va a agotar
 
 jobs:
   metricas:
@@ -14,17 +16,39 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 40
+      - name: ¿Ya se leyeron hoy?
+        # Supabase lo dispara a las 13:30 y el cron de GitHub es respaldo (llega horas tarde): no repetir.
+        id: hoy
+        run: |
+          if git log --since="10 hours ago" --grep="Métricas del día" --format=%h | grep -q .; then
+            echo "repetida=1" >> "$GITHUB_OUTPUT"; echo "Las métricas ya se leyeron hace menos de 10 h."
+          else
+            echo "repetida=0" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v6
+        if: steps.hoy.outputs.repetida == '0'
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+        if: steps.hoy.outputs.repetida == '0'
       - name: Leer métricas de Facebook
+        if: steps.hoy.outputs.repetida == '0'
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python ejecutar.py --metricas
+      - name: Vigilar minutos de Actions
+        if: steps.hoy.outputs.repetida == '0'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python herramientas/minutos_actions.py
       - name: Guardar
+        if: steps.hoy.outputs.repetida == '0'
         run: |
           git config user.name "historias-bot"
           git config user.email "historias-bot@users.noreply.github.com"

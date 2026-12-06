@@ -2,14 +2,16 @@ name: Preparar voces
 
 # Genera con anticipación las voces naturales de los próximos guiones (Chatterbox tarda en CPU).
 # Publicar solo lee lo que deja este flujo; si algo falta, ese video sale con Piper.
+# Ahorro de minutos (en noviembre se agotaron los 2,000 gratis y Actions se bloqueó del 23/11 al 01/12):
+# corre una vez al día y prepara 6 guiones (3 días de cola); si los 6 ya tienen voz, termina en segundos sin instalar nada.
 on:
   schedule:
-    - cron: "40 */6 * * *"
+    - cron: "40 7 * * *"
   workflow_dispatch:
     inputs:
       cuantos:
         description: "Guiones de la cola a preparar"
-        default: "4"
+        default: "6"
 
 concurrency:
   group: preparar-voces
@@ -21,38 +23,54 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-          cache: pip
-      - name: Instalar ffmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Instalar dependencias
-        run: |
-          pip install -r requirements.txt
-          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
-          pip install --no-deps chatterbox-tts
-          pip install -r requirements-voz.txt
-      - name: Modelo de voz en caché
-        uses: actions/cache@v5
-        with:
-          path: ~/.cache/huggingface
-          key: chatterbox-mtl-v1
-      - name: Voces piper en caché
-        uses: actions/cache@v5
-        with:
-          path: voces
-          key: voces-piper-v1
       - name: Voces ya preparadas
         uses: actions/cache/restore@v5
         with:
           path: cache_voz
           key: voz-nat-ninguna
           restore-keys: voz-nat-
+      - name: ¿Hay guiones sin voz?
+        id: revisar
+        run: |
+          faltan=0
+          for f in $(ls guiones/cola/*.json | sort | head -n "${{ inputs.cuantos || '6' }}"); do
+            h=$(md5sum "$f" | cut -c1-32)
+            [ -f "cache_voz/listos/$h.ok" ] || { echo "falta voz: $f"; faltan=$((faltan+1)); }
+          done
+          echo "faltan=$faltan" >> "$GITHUB_OUTPUT"
+          [ "$faltan" = 0 ] && echo "Todo listo: no se instala el modelo." || true
+      - uses: actions/setup-python@v6
+        if: steps.revisar.outputs.faltan != '0'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar ffmpeg
+        if: steps.revisar.outputs.faltan != '0'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Instalar dependencias
+        if: steps.revisar.outputs.faltan != '0'
+        run: |
+          pip install -r requirements.txt
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+          pip install --no-deps chatterbox-tts
+          pip install -r requirements-voz.txt
+      - name: Modelo de voz en caché
+        if: steps.revisar.outputs.faltan != '0'
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-mtl-v1
+      - name: Voces piper en caché
+        if: steps.revisar.outputs.faltan != '0'
+        uses: actions/cache@v5
+        with:
+          path: voces
+          key: voces-piper-v1
       - name: Preparar
-        run: python herramientas/preparar_voces.py "${{ inputs.cuantos || '4' }}"
+        if: steps.revisar.outputs.faltan != '0'
+        run: python herramientas/preparar_voces.py "${{ inputs.cuantos || '6' }}"
       - name: Guardar voces
-        if: always()
+        if: always() && steps.revisar.outputs.faltan != '0'
         uses: actions/cache/save@v5
         with:
           path: cache_voz
