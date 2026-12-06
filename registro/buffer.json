@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0082_s017-ninera-p1.json",
-  "fecha_utc": "2026-12-03T02:09:03",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261203-020838-s017-ninera-p1.mp4",
-  "textos": {
-   "tiktok": "La niñera dice que acabo de llegar a casa. Sigo en la cena 👀\nParte 1/2 · La niñera dice que ya llegué\n¿Quién entró con esa llave? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "La niñera dice que acabo de llegar a casa. Sigo en la cena 👀\n\nElla sigue en la cena con su abrigo rojo puesto. En su casa, otra mujer con el mismo abrigo acaba de subir al cuarto de sus hijos. 👀\n\n¿Quién entró con esa llave? Te leo en los comentarios 👇\n\nParte 1 de 2 · La niñera dice que ya llegué\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #terror #chat",
-   "youtube": "La niñera dice que acabo de llegar a casa. Sigo en la cena 👀\n\nElla sigue en la cena con su abrigo rojo puesto. En su casa, otra mujer con el mismo abrigo acaba de subir al cuarto de sus hijos. 👀\n\n¿Quién entró con esa llave? Te leo en los comentarios 👇\n\nParte 1 de 2 · La niñera dice que ya llegué\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #terror #chat"
-  },
-  "titulo": "La niñera dice que acabo de llegar a casa. Sigo en la cena (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b10cf28d3dcc50e9506e4b6",
-   "youtube": "6b10cf3229c7a3183cbea423",
-   "instagram": "6b10cf355b599d9cea9bc588"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7714893945100127496",
-   "instagram": "https://www.instagram.com/reel/DgeBa3-us_M/",
-   "youtube": "https://www.youtube.com/shorts/YzrYdbouOJM"
-  },
-  "portada_ms": 25000
- },
- {
   "archivo": "0083_d018-beca-p2.json",
   "fecha_utc": "2026-12-03T19:07:54",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261203-190728-d018-beca-p2.mp4",
@@ -153,7 +130,11 @@
    "instagram": "6b14c3736f7991d6c5030ae4"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7716006880589532424",
+   "instagram": "https://www.instagram.com/reel/DglvrlLskxo/",
+   "youtube": "https://www.youtube.com/shorts/Wv3G2XFhs1k"
+  },
   "portada_ms": 23348
  }
 ]
