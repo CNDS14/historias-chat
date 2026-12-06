@@ -1,0 +1,112 @@
+{
+ "id": "s022-tablet-p1",
+ "serie": "La tablet de la cocina",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi tablet perdida sube fotos de mi casa. Mi esposa está sola 📷",
+ "gancho_voz": "Mi tablet perdida sube fotos de mi casa. Mi esposa está sola.",
+ "hora": "01:40",
+ "contacto": {
+  "nombre": "Marta 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué hay fotos de nuestra cocina en tu álbum?"
+  },
+  {
+   "de": "ellos",
+   "texto": "De hace diez minutos"
+  },
+  {
+   "de": "yo",
+   "texto": "Estoy en el hotel, Marta"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuál álbum?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El que compartimos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Las sube \"Tablet de la cocina\""
+  },
+  {
+   "de": "yo",
+   "texto": "Esa tablet se perdió"
+  },
+  {
+   "de": "yo",
+   "texto": "Hace años"
+  },
+  {
+   "de": "sistema",
+   "texto": "Marta envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "La cocina, con la luz prendida"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo apagué todo a las once"
+  },
+  {
+   "de": "yo",
+   "texto": "Sal de la casa"
+  },
+  {
+   "de": "yo",
+   "texto": "Ahora"
+  },
+  {
+   "de": "ellos",
+   "texto": "Espera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Subió otra"
+  },
+  {
+   "de": "yo",
+   "texto": "¿De dónde?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Del pasillo. La puerta del cuarto está abierta",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Marta, ¿dónde estás?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Salgo en la foto. Escribiéndote esto. Es desde atrás",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién tiene la tablet?",
+  "siguiente": "Mañana: quién estaba en el pasillo"
+ },
+ "descripcion": "Él está de viaje. A la una de la mañana, una tablet que se perdió hace años empezó a subir fotos de su casa, con su esposa adentro. 📷",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#terror",
+  "#chat"
+ ]
+}

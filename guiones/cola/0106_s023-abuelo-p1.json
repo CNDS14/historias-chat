@@ -1,0 +1,109 @@
+{
+ "id": "s023-abuelo-p1",
+ "serie": "La luz en casa del abuelo",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "La casa del abuelo lleva un año cerrada. Hoy hay luz en la cocina 🕯️",
+ "gancho_voz": "La casa del abuelo lleva un año cerrada. Hoy hay luz en la cocina.",
+ "hora": "22:50",
+ "contacto": {
+  "nombre": "Pablo 🔧",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Quién prendió la luz en la casa del abuelo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Nadie"
+  },
+  {
+   "de": "yo",
+   "texto": "Las únicas llaves las tenemos tú y yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues estoy enfrente"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y está prendida la de la cocina"
+  },
+  {
+   "de": "yo",
+   "texto": "Pablo, está cerrada desde que murió"
+  },
+  {
+   "de": "ellos",
+   "texto": "La vecina dice que viene una señora"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cada noche, desde hace un mes"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Una señora?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Entra con llave"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y se va antes de que amanezca"
+  },
+  {
+   "de": "yo",
+   "texto": "No entres solo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya estoy en la ventana"
+  },
+  {
+   "de": "sistema",
+   "texto": "Pablo envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está sentada en el sillón del abuelo"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá está aquí conmigo viendo la tele"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se volteó hacia la ventana",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Ana, tiene la cara de mamá",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es la mujer del sillón?",
+  "siguiente": "Mañana: Pablo toca la puerta"
+ },
+ "descripcion": "La casa del abuelo lleva un año cerrada, pero cada noche una señora entra con llave y se sienta en su sillón. Su hermano acaba de verle la cara. 🕯️",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ],
+ "avance": 18
+}

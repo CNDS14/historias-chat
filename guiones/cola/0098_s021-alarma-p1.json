@@ -1,0 +1,108 @@
+{
+ "id": "s021-alarma-p1",
+ "serie": "La alarma de mamá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "La alarma de mamá dice que yo la apago cada noche. Ni sé el código 🚨",
+ "gancho_voz": "La alarma de mamá dice que yo la apago cada noche. Ni sé el código.",
+ "hora": "06:12",
+ "contacto": {
+  "nombre": "Dani 🧢",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué apagas la alarma de mamá cada noche?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo ni sé el código"
+  },
+  {
+   "de": "ellos",
+   "texto": "La app dice \"Lucía desactivó\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Toda la semana. Siempre a las 3:10"
+  },
+  {
+   "de": "sistema",
+   "texto": "Dani envió una captura"
+  },
+  {
+   "de": "yo",
+   "texto": "Dani, a esa hora estoy dormida"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No contesta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy viendo la cámara de la entrada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Su auto no está"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que no está?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Espera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Acaba de llegar alguien en su auto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae capucha. Está poniendo tu código",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dani, contesta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es mamá. Trae el uniforme de limpieza de mi oficina",
+   "emocion": "duda"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué hace mamá cada noche?",
+  "siguiente": "Mañana: la oficina a las tres"
+ },
+ "descripcion": "Cada noche a las 3:10 alguien apaga la alarma de su mamá con el código de ella. La cámara de la entrada acaba de mostrar quién vuelve en el auto. 🚨",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

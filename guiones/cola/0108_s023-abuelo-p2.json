@@ -1,0 +1,112 @@
+{
+ "id": "s023-abuelo-p2",
+ "serie": "La luz en casa del abuelo",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Una mujer con la cara de mamá entra cada noche a la casa del abuelo 🕯️",
+ "gancho_voz": "Una mujer con la cara de mamá entra cada noche a la casa del abuelo.",
+ "hora": "23:04",
+ "contacto": {
+  "nombre": "Pablo 🔧",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya me abrió"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Entraste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy en la cocina con ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me hizo café"
+  },
+  {
+   "de": "yo",
+   "texto": "Pablo, ¿quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se llama Rosa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tiene una llave que le dio el abuelo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuándo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace un año. En el hospital"
+  },
+  {
+   "de": "yo",
+   "texto": "El abuelo no recibía visitas"
+  },
+  {
+   "de": "ellos",
+   "texto": "A ella sí"
+  },
+  {
+   "de": "sistema",
+   "texto": "Pablo envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es una carta del abuelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice \"a mi primera hija\""
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá es su primera hija"
+  },
+  {
+   "de": "ellos",
+   "texto": "No. Rosa nació cinco años antes. Nunca la reconoció",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá está aquí. Leyendo tus mensajes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dile que Rosa solo quiere sentarse donde él se sentaba",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Rosa debe quedarse con la casa?",
+  "accion": "comentar",
+  "opciones": [
+   "Que se quede",
+   "Que la devuelva"
+  ]
+ },
+ "descripcion": "La mujer que entra cada noche a la casa del abuelo tiene una llave, una carta de él y la cara de su mamá. Nadie en la familia sabía de ella. 🕯️",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

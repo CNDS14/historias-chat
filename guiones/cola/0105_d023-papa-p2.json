@@ -1,0 +1,108 @@
+{
+ "id": "d023-papa-p2",
+ "serie": "Papá se fue de la casa",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá dejó a mamá a los 70 y le dijo que hay otra. Mintió 🧳",
+ "gancho_voz": "Papá dejó a mamá a los 70 y le dijo que hay otra. Mintió.",
+ "hora": "21:40",
+ "contacto": {
+  "nombre": "Papá 👓",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya hablé con mi tía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te pedí que no"
+  },
+  {
+   "de": "yo",
+   "texto": "Me dijo lo que escuchaste"
+  },
+  {
+   "de": "yo",
+   "texto": "Que mamá se quedó por nosotros"
+  },
+  {
+   "de": "yo",
+   "texto": "Y que ya no sabe por qué sigue ahí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Treinta y ocho años, hijo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y ella siempre quiso vivir junto al mar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por eso inventaste a otra?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Si me voy yo, ella no carga la culpa"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá, mamá ya leyó tu carta"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y?"
+  },
+  {
+   "de": "yo",
+   "texto": "No lloró"
+  },
+  {
+   "de": "yo",
+   "texto": "Está empacando"
+  },
+  {
+   "de": "sistema",
+   "texto": "Enviaste una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Encontró una casita en la costa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le voy a decir la verdad",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "No, hijo. Mírala sonreír en esa foto. Ese es mi regalo",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le dice la verdad a mamá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le contaba",
+   "Yo me callaba"
+  ]
+ },
+ "descripcion": "Su papá inventó una amante para que su mamá pudiera irse sin culpa después de 38 años. Ella ya está empacando para vivir junto al mar. 🧳",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papa",
+  "#chat"
+ ]
+}

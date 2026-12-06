@@ -1,0 +1,116 @@
+{
+ "id": "d024-viernes-p2",
+ "serie": "Los viernes de Mario",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi mejor amigo lleva a mi papá al hospital cada viernes. Yo no sabía 🤐",
+ "gancho_voz": "Mi mejor amigo lleva a mi papá al hospital cada viernes. Yo no sabía.",
+ "hora": "09:20",
+ "contacto": {
+  "nombre": "Mario ⚽",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya estoy en el hospital"
+  },
+  {
+   "de": "yo",
+   "texto": "¿En qué piso están?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés, no subas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu papá no quiere verte así"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Así cómo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Enojado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llevan tres años sin hablarse"
+  },
+  {
+   "de": "yo",
+   "texto": "Por él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por los dos"
+  },
+  {
+   "de": "yo",
+   "texto": "Él me dijo que no volviera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y tú le dijiste cosas peores"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué a ti sí te llamó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque creyó que tú no le ibas a contestar"
+  },
+  {
+   "de": "yo",
+   "texto": "Tenía razón"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya estoy en el piso cuatro",
+   "eliminar": true
+  },
+  {
+   "de": "sistema",
+   "texto": "Mario envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mira lo que tiene junto a la cama"
+  },
+  {
+   "de": "yo",
+   "texto": "Es mi foto de graduación"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cada viernes me pregunta si ya le contestaste",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Andrés debe entrar al cuarto?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo entraba",
+   "Yo me iba"
+  ]
+ },
+ "descripcion": "Su papá lo llamó a él y no a su hijo, porque llevan tres años sin hablarse. Junto a la cama del hospital tiene su foto de graduación. 🤐",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#amistad",
+  "#papa",
+  "#chat"
+ ]
+}

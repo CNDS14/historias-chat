@@ -1,0 +1,112 @@
+{
+ "id": "s021-alarma-p2",
+ "serie": "La alarma de mamá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Cada noche, mamá sale a limpiar la oficina donde trabajo. Tiene 64 🚨",
+ "gancho_voz": "Cada noche, mamá sale a limpiar la oficina donde trabajo. Tiene 64.",
+ "hora": "03:41",
+ "contacto": {
+  "nombre": "Dani 🧢",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya la seguí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Entró por la puerta de atrás de mi edificio"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y qué hace ahí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Limpia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Piso por piso"
+  },
+  {
+   "de": "yo",
+   "texto": "Dani, mamá tiene 64 años"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El guardia dice que desde marzo"
+  },
+  {
+   "de": "yo",
+   "texto": "En marzo el banco te perdonó la deuda"
+  },
+  {
+   "de": "yo",
+   "texto": "¿O no?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso me dijeron"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nadie perdona tanto dinero, Lucía",
+   "eliminar": true
+  },
+  {
+   "de": "sistema",
+   "texto": "Dani envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está en mi piso"
+  },
+  {
+   "de": "ellos",
+   "texto": "En mi escritorio"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué está haciendo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dejó un café junto a mi teclado"
+  },
+  {
+   "de": "ellos",
+   "texto": "El que encuentro cada mañana desde marzo. Creí que era de una compañera",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Dani debe decirle que ya sabe?",
+  "accion": "comentar",
+  "opciones": [
+   "Se lo digo hoy",
+   "Finjo no saber"
+  ]
+ },
+ "descripcion": "Su mamá de 64 años sale cada noche a limpiar el edificio donde trabaja su hijo. Empezó en marzo, el mes en que alguien pagó la deuda de él. 🚨",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#familia",
+  "#mama",
+  "#chat"
+ ]
+}

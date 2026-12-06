@@ -1,0 +1,107 @@
+{
+ "id": "d022-mama-p1",
+ "serie": "La mamá de Diego",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi esposo me dijo que su mamá murió. Hoy me escribió a mí 🎂",
+ "gancho_voz": "Mi esposo me dijo que su mamá murió. Hoy me escribió a mí.",
+ "hora": "19:30",
+ "contacto": {
+  "nombre": "Diego ❤️",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Diego, ¿por qué tu mamá me está escribiendo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mi mamá murió, Laura"
+  },
+  {
+   "de": "yo",
+   "texto": "Pues dice que es ella"
+  },
+  {
+   "de": "yo",
+   "texto": "Y que mañana cumples 38"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso lo sabe cualquiera"
+  },
+  {
+   "de": "yo",
+   "texto": "Sabe de la cicatriz de tu ceja"
+  },
+  {
+   "de": "yo",
+   "texto": "Y que le tienes miedo a los perros"
+  },
+  {
+   "de": "ellos",
+   "texto": "Bloquéala"
+  },
+  {
+   "de": "sistema",
+   "texto": "Laura envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Me mandó esto"
+  },
+  {
+   "de": "yo",
+   "texto": "Eres tú de niño. Con ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Laura, por favor"
+  },
+  {
+   "de": "yo",
+   "texto": "Diego, ¿tu mamá está viva?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para mí no"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Me mentiste ocho años?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella se fue cuando yo tenía siete. No vuelvas a hablarle",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Ya la invité. Viene el sábado a tu cumpleaños"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué mintió Diego?",
+  "siguiente": "Mañana: su mamá toca la puerta"
+ },
+ "descripcion": "Ocho años de casados y él siempre dijo que su mamá había muerto. Hoy esa mujer le escribió a su esposa con una foto de él de niño. 🎂",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#pareja",
+  "#chat"
+ ]
+}

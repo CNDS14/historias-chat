@@ -1,0 +1,112 @@
+{
+ "id": "d023-papa-p1",
+ "serie": "Papá se fue de la casa",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá me escribió: ya me fui de la casa, no me busques. Tiene 70 años 🧳",
+ "gancho_voz": "Papá me escribió: ya me fui de la casa, no me busques. Tiene 70 años.",
+ "hora": "08:15",
+ "contacto": {
+  "nombre": "Papá 👓",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hijo, ya me fui de la casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me busques"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá, ¿dónde estás?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En un cuarto que renté. Estoy bien"
+  },
+  {
+   "de": "yo",
+   "texto": "Tienes 70 años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso. Ya no hay tiempo que perder"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué pasó con mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nada. Por eso me fui"
+  },
+  {
+   "de": "yo",
+   "texto": "No entiendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le dejé una carta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que hay otra mujer"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Hay otra?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Entonces por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La escuché hablando con tu tía el domingo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Déjala creer que soy el malo. Así no va a sentir culpa",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué escuchó papá?",
+  "siguiente": "Mañana: lo que dijo mamá"
+ },
+ "descripcion": "A los 70 años su papá se fue de la casa y le dejó a su mamá una carta sobre otra mujer que no existe. Todo por algo que escuchó el domingo. 🧳",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papa",
+  "#chat"
+ ]
+}

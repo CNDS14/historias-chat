@@ -1,0 +1,120 @@
+{
+ "id": "s022-tablet-p2",
+ "serie": "La tablet de la cocina",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi tablet perdida fotografió a mi esposa por detrás. Estoy lejos 📷",
+ "gancho_voz": "Mi tablet perdida fotografió a mi esposa por detrás. Estoy lejos.",
+ "hora": "01:52",
+ "contacto": {
+  "nombre": "Marta 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya salí. Estoy en el auto"
+  },
+  {
+   "de": "yo",
+   "texto": "Pon los seguros"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés, dime la verdad"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Dónde está esa tablet?"
+  },
+  {
+   "de": "yo",
+   "texto": "No se perdió"
+  },
+  {
+   "de": "yo",
+   "texto": "Se la quedó Clara"
+  },
+  {
+   "de": "yo",
+   "texto": "Cuando se fue de esta casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Tu ex?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vive en otra ciudad"
+  },
+  {
+   "de": "yo",
+   "texto": "Eso me dijo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y cómo entró?"
+  },
+  {
+   "de": "yo",
+   "texto": "Cambié la cerradura de enfrente"
+  },
+  {
+   "de": "yo",
+   "texto": "La del garaje no"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Por qué no?"
+  },
+  {
+   "de": "yo",
+   "texto": "Nunca pensé que volvería"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Sigues hablando con ella?",
+   "eliminar": true
+  },
+  {
+   "de": "sistema",
+   "texto": "Marta envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se prendió la luz de la casa de al lado"
+  },
+  {
+   "de": "ellos",
+   "texto": "La que rentaron en marzo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay una mujer en la ventana. Tiene tu tablet en la mano",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Marta debe seguir en esa casa?",
+  "accion": "comentar",
+  "opciones": [
+   "Nos mudamos",
+   "Yo me quedo"
+  ]
+ },
+ "descripcion": "La tablet no se perdió: se la quedó su ex, que dijo haberse ido a otra ciudad. La cerradura del garaje nunca se cambió. 📷",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#pareja",
+  "#chat"
+ ]
+}

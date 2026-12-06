@@ -1,0 +1,108 @@
+{
+ "id": "d022-mama-p2",
+ "serie": "La mamá de Diego",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi esposo dijo que su mamá había muerto. Hoy llegó a su cumpleaños 🎂",
+ "gancho_voz": "Mi esposo dijo que su mamá había muerto. Hoy llegó a su cumpleaños.",
+ "hora": "20:55",
+ "contacto": {
+  "nombre": "Diego ❤️",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya llegó"
+  },
+  {
+   "de": "yo",
+   "texto": "Está en la puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "No le abras"
+  },
+  {
+   "de": "ellos",
+   "texto": "Voy para allá"
+  },
+  {
+   "de": "yo",
+   "texto": "Diego, trae una caja"
+  },
+  {
+   "de": "yo",
+   "texto": "Llena de regalos envueltos"
+  },
+  {
+   "de": "ellos",
+   "texto": "No me importa"
+  },
+  {
+   "de": "yo",
+   "texto": "Tienen etiquetas"
+  },
+  {
+   "de": "yo",
+   "texto": "\"Para Diego, 8 años\". \"9 años\". \"10 años\""
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Uno por cada cumpleaños"
+  },
+  {
+   "de": "yo",
+   "texto": "Todos traen un sello de devuelto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mi abuela me juró que ella nunca preguntó por mí",
+   "eliminar": true
+  },
+  {
+   "de": "sistema",
+   "texto": "Laura envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Es la letra de tu abuela, ¿verdad?"
+  },
+  {
+   "de": "yo",
+   "texto": "\"No vuelvas. El niño ya te olvidó\""
+  },
+  {
+   "de": "ellos",
+   "texto": "Treinta años creyendo que nunca me buscó",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Diego debe abrirle la puerta?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le abría",
+   "Yo no abría"
+  ]
+ },
+ "descripcion": "Llegó con una caja de regalos devueltos, uno por cada cumpleaños, y una nota con la letra de la abuela que lo crió. 🎂",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#mama",
+  "#chat"
+ ]
+}

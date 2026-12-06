@@ -1,0 +1,110 @@
+{
+ "id": "d024-viernes-p1",
+ "serie": "Los viernes de Mario",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi mejor amigo me pidió mentirle a su esposa por él. Siete veces 🤐",
+ "gancho_voz": "Mi mejor amigo me pidió mentirle a su esposa por él. Siete veces.",
+ "hora": "23:05",
+ "contacto": {
+  "nombre": "Mario ⚽",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Si Julia te pregunta, el viernes estuve contigo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Viendo el partido en tu casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo no te vi el viernes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso te aviso"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Dónde estuviste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No preguntes"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario, Julia también es mi amiga"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por favor. Es la última vez"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cuántas van?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Siete viernes"
+  },
+  {
+   "de": "yo",
+   "texto": "Julia me escribió hace una hora"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y qué le dijiste?"
+  },
+  {
+   "de": "yo",
+   "texto": "La verdad"
+  },
+  {
+   "de": "ellos",
+   "texto": "¡¿Por qué?!",
+   "emocion": "grito"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estuve en el hospital con tu papá",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué borraste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él me pidió que no te dijera",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué tiene el papá de Andrés?",
+  "siguiente": "Mañana: el cuarto del piso cuatro"
+ },
+ "descripcion": "Siete viernes seguidos su mejor amigo le pidió que lo cubriera con su esposa. El mensaje que borró dice dónde estaba de verdad. 🤐",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#amistad",
+  "#papa",
+  "#chat"
+ ],
+ "avance": 16
+}
