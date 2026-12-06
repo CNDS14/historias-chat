@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0083_d018-beca-p2.json",
-  "fecha_utc": "2026-12-03T19:07:54",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261203-190728-d018-beca-p2.mp4",
-  "textos": {
-   "tiktok": "Mi hija dejó su beca para cuidarme. Los estudios no eran míos 📄\nParte 2/2 · La beca de mi hija · la parte 1 está en el perfil\n¿Caro debe tomar la beca? 1: Yo me iba · 2: Yo me quedaba\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi hija dejó su beca para cuidarme. Los estudios no eran míos 📄\n\nLa hija por fin leyó el nombre en los estudios. Su papá les mintió a las dos para que ella no se fuera de casa. 📄\n\n¿Caro debe tomar la beca? 👇 Comenta 1 si: Yo me iba · 2 si: Yo me quedaba\n\nParte 2 de 2 · La beca de mi hija\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #hija #chat",
-   "youtube": "Mi hija dejó su beca para cuidarme. Los estudios no eran míos 📄\n\nLa hija por fin leyó el nombre en los estudios. Su papá les mintió a las dos para que ella no se fuera de casa. 📄\n\n¿Caro debe tomar la beca? 👇 Comenta 1 si: Yo me iba · 2 si: Yo me quedaba\n\nParte 2 de 2 · La beca de mi hija\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #hija #chat"
-  },
-  "titulo": "Mi hija dejó su beca para cuidarme. Los estudios no eran míos (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b11bdf2ebe07c47ff157c75",
-   "youtube": "6b11bdfd53f671874506bd6b",
-   "instagram": "6b11be0053f671874506be5a"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7715156493808586036",
-   "instagram": "https://www.instagram.com/reel/Dgf2O2ZB1DJ/",
-   "youtube": "https://www.youtube.com/shorts/zZmnLLNFiB8"
-  },
-  "portada_ms": 22445
- },
- {
   "archivo": "0084_s017-ninera-p2.json",
   "fecha_utc": "2026-12-04T02:08:47",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261204-020821-s017-ninera-p2.mp4",
@@ -153,7 +130,11 @@
    "instagram": "6b15b27fb623788d98ce568e"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7716269722332892436",
+   "instagram": "https://www.instagram.com/reel/Dgnkdsmt0Rd/",
+   "youtube": "https://www.youtube.com/shorts/lWvCcKAV-dg"
+  },
   "portada_ms": 23237
  }
 ]
