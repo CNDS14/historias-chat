@@ -115,5 +115,17 @@
   "#misterio",
   "#perros",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1104516269255928",
+  "url": "https://www.facebook.com/reel/1104516269255928/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-07T02:08:55",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "salto/neon",
+  "tema": "claro"
+ }
 }
