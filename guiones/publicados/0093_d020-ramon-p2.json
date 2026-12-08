@@ -115,5 +115,17 @@
   "#familia",
   "#papá",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1155057503926442",
+  "url": "https://www.facebook.com/reel/1155057503926442/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-08T19:09:34",
+  "voces": [
+   "nat:sofia",
+   "nat:grave"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "noche"
+ }
 }
