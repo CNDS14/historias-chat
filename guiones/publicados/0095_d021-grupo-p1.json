@@ -107,5 +107,17 @@
   "#familia",
   "#navidad",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1181014204867654",
+  "url": "https://www.facebook.com/reel/1181014204867654/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-09T19:09:19",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
