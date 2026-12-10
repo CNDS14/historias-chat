@@ -112,5 +112,17 @@
   "#misterio",
   "#familia",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1688697236117785",
+  "url": "https://www.facebook.com/reel/1688697236117785/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-10T02:08:31",
+  "voces": [
+   "nat:andres",
+   "nat:madura"
+  ],
+  "fondo": "carrera/dia",
+  "tema": "verde"
+ }
 }
