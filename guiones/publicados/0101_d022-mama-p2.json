@@ -104,5 +104,17 @@
   "#familia",
   "#mama",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1525939462716461",
+  "url": "https://www.facebook.com/reel/1525939462716461/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-12T19:08:43",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "carrera/dia",
+  "tema": "rosa"
+ }
 }
