@@ -108,5 +108,17 @@
   "#familia",
   "#papa",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2090656094922091",
+  "url": "https://www.facebook.com/reel/2090656094922091/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-13T19:08:16",
+  "voces": [
+   "nat:andres",
+   "nat:grave"
+  ],
+  "fondo": "carrera/atardecer",
+  "tema": "rosa"
+ }
 }
