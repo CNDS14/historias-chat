@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0097_d021-grupo-p2.json",
-  "fecha_utc": "2026-12-10T19:08:56",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261210-190829-d021-grupo-p2.mp4",
-  "textos": {
-   "tiktok": "Me sacaron de la cena de Navidad por vender la casa de la abuela 🎄\nParte 2/2 · El grupo sin mí · la parte 1 está en el perfil\n¿Sofi va a la cena? 1: Yo iba igual · 2: Yo me quedaba\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Me sacaron de la cena de Navidad por vender la casa de la abuela 🎄\n\nLa abuela le pidió vender su casa en secreto para pagar una deuda de la familia. Nunca le dijo de quién era. Hasta esta noche. 🎄\n\n¿Sofi va a la cena? 👇 Comenta 1 si: Yo iba igual · 2 si: Yo me quedaba\n\nParte 2 de 2 · El grupo sin mí\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #navidad #chat",
-   "youtube": "Me sacaron de la cena de Navidad por vender la casa de la abuela 🎄\n\nLa abuela le pidió vender su casa en secreto para pagar una deuda de la familia. Nunca le dijo de quién era. Hasta esta noche. 🎄\n\n¿Sofi va a la cena? 👇 Comenta 1 si: Yo iba igual · 2 si: Yo me quedaba\n\nParte 2 de 2 · El grupo sin mí\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #navidad #chat"
-  },
-  "titulo": "Me sacaron de la cena de Navidad por vender la casa de la abuela (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b1af8b0d77daad409d1af8f",
-   "youtube": "6b1af8bbf45da9b16e725679",
-   "instagram": "6b1af8be852692b83d007a0f"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7717754347437788423",
-   "instagram": "https://www.instagram.com/reel/Dgx308_hgMR/",
-   "youtube": "https://www.youtube.com/shorts/UbQdZ8guFDU"
-  },
-  "portada_ms": 24955
- },
- {
   "archivo": "0098_s021-alarma-p1.json",
   "fecha_utc": "2026-12-11T02:08:05",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261211-020740-s021-alarma-p1.mp4",
@@ -155,11 +132,16 @@
   "titulo": "Papá me escribió: ya me fui de la casa, no me busques. Tiene 70 años (Parte 1/2) #shorts",
   "posts": {
    "tiktok": "6b1eed095f81751efe25122e",
-   "youtube": "6b1eed145f81751efe25128f",
+   "youtube": "6b1ef5c9bee0e9daaefe08d5",
    "instagram": "6b1eed165f81751efe2512b9"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7718867448342138132",
+   "instagram": "https://www.instagram.com/reel/Dg5mAkHhVWK/"
+  },
   "portada_ms": 23320
  }
 ]
