@@ -3,6 +3,8 @@
 python herramientas/minutos_actions.py
 Necesita GITHUB_TOKEN y GITHUB_REPOSITORY (los pone Actions). Opcional: TELEGRAM_TOKEN y TELEGRAM_CHAT_ID.
 
+Si el repositorio es público, termina sin hacer nada: ahí GitHub no cobra minutos (desde el 14/12/2026).
+
 Qué pasó: en noviembre de 2026 el repositorio (privado) gastó ~2,140 minutos, más que los 2,000 gratis del plan.
 Del 23/11 al 30/11 GitHub dejó de arrancar los jobs ("recent account payments have failed or your spending
 limit needs to be increased") y no se publicó nada hasta que el cupo se renovó el 01/12.
@@ -71,6 +73,10 @@ def avisar(repo, texto, titulo):
 def main():
     repo = os.environ["GITHUB_REPOSITORY"]
     hoy = dt.datetime.now(dt.timezone.utc)
+    if gh(f"/repos/{repo}").get("private") is False:
+        # En un repositorio público los runners estándar de GitHub no gastan minutos: no hay cupo que vigilar.
+        print("Repositorio público: GitHub Actions no cobra minutos. No hay nada que vigilar.")
+        return
     dias_mes = calendar.monthrange(hoy.year, hoy.month)[1]
     usados, por_flujo = minutos_del_mes(repo, hoy)
     transcurrido = max(1.0, hoy.day - 1 + hoy.hour / 24)

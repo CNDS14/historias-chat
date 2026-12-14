@@ -2,9 +2,8 @@ name: Revisar Buffer
 
 on:
   schedule:
-    # 40 min después de cada publicación (19:05 y 02:05 UTC) y una revisión extra en la mañana.
-    - cron: "45 19 * * *"
-    - cron: "45 2 * * *"
+    # El reloj principal es Supabase: lo dispara a las 02:45, 14:00 y 19:45 UTC.
+    # Los cron de GitHub llegaban horas tarde y duplicaban cada revisión; queda uno solo de respaldo.
     - cron: "0 14 * * *"
   workflow_dispatch:
 
