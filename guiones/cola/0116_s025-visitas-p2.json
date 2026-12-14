@@ -1,0 +1,108 @@
+{
+ "id": "s025-visitas-p2",
+ "serie": "Las visitas de los martes",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Un hombre con mi cara visita a mi papá cada martes. Ya lo vimos 📋",
+ "gancho_voz": "Un hombre con mi cara visita a mi papá cada martes. Ya lo vimos.",
+ "hora": "18:34",
+ "contacto": {
+  "nombre": "Marta 🌷",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya le hablé"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se puso pálido"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me dijo: tú debes ser Marta"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Sabe cómo te llamas?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sabe todo. Lo del perro, lo de la casa de la abuela"
+  },
+  {
+   "de": "yo",
+   "texto": "Pregúntale cómo se llama"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya le pregunté"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se llama Andrés"
+  },
+  {
+   "de": "yo",
+   "texto": "No puede ser"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se fue corriendo y se le cayó la cartera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tengo su identificación en la mano"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dice?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés. Con nuestros apellidos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nació el 4 de marzo",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Ese es mi cumpleaños"
+  },
+  {
+   "de": "ellos",
+   "texto": "En el mismo hospital que tú"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y papá acaba de preguntar si ya llegaron sus dos niños",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es el otro Andrés?",
+  "siguiente": "Mañana: papá cuenta la verdad"
+ },
+ "descripcion": "El hombre que visita a su papá cada martes se llama igual que él, tiene sus apellidos y nació el mismo día. Su papá pregunta por sus dos niños. 📋",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

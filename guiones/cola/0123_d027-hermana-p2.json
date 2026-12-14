@@ -1,0 +1,104 @@
+{
+ "id": "d027-hermana-p2",
+ "serie": "Mi hermana se casa con él",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hermana se casa con mi ex. Estaban juntos antes de mi boda 💍",
+ "gancho_voz": "Mi hermana se casa con mi ex. Estaban juntos antes de mi boda.",
+ "hora": "13:40",
+ "contacto": {
+  "nombre": "Mamá ❤️",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya vi las fotos"
+  },
+  {
+   "de": "yo",
+   "texto": "Son de mi despedida de soltera"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario y Valeria en la cocina de tu casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija, ya hablé con ella"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y qué te dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que empezó un mes antes de tu boda"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que Mario quería contártelo todo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y ella le pidió que no"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Que me dejara sin decirme por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para que tú no la odiaras a ella"
+  },
+  {
+   "de": "yo",
+   "texto": "Pues ya la odio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está embarazada",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Valeria está embarazada. De cinco meses"
+  },
+  {
+   "de": "yo",
+   "texto": "Por eso la boda es en marzo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me pidió que te preguntara si vas a ir"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que si tú no vas, no se casa",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Debe ir a la boda de su hermana?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo iba",
+   "Yo no iba"
+  ]
+ },
+ "descripcion": "Su hermana y su exnovio empezaron un mes antes de su boda, y fue la hermana quien le pidió que la dejara sin explicarle. Ahora está embarazada y no se casa sin ella. 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#pareja",
+  "#chat"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "s025-visitas-p1",
+ "serie": "Las visitas de los martes",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Firmo cada martes la visita a mi papá. Vivo en otra ciudad 📋",
+ "gancho_voz": "Firmo cada martes la visita a mi papá. Vivo en otra ciudad.",
+ "hora": "18:20",
+ "contacto": {
+  "nombre": "Marta 🌷",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Andrés, ¿por qué firmas cada martes en la residencia de papá?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "No voy desde agosto"
+  },
+  {
+   "de": "ellos",
+   "texto": "El libro de visitas tiene tu nombre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Todos los martes. Desde hace un año"
+  },
+  {
+   "de": "yo",
+   "texto": "Alguien está usando mi nombre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es tu firma. La conozco"
+  },
+  {
+   "de": "ellos",
+   "texto": "La enfermera dice que eres muy cariñoso"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que le lees el periódico"
+  },
+  {
+   "de": "yo",
+   "texto": "Marta, yo no he ido"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y acaba de firmar"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Lo estás viendo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy en el pasillo"
+  },
+  {
+   "de": "sistema",
+   "texto": "Marta envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está sentado junto a papá"
+  },
+  {
+   "de": "yo",
+   "texto": "No se le ve la cara"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se acaba de voltear",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés, tiene tu cara. Hasta la cicatriz de la ceja",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién visita al papá de Andrés?",
+  "siguiente": "Mañana: Marta habla con él"
+ },
+ "descripcion": "Cada martes alguien firma con su nombre en la residencia de su papá y le lee el periódico. Su hermana acaba de verle la cara. 📋",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

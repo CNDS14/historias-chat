@@ -1,0 +1,112 @@
+{
+ "id": "d025-cumple-p1",
+ "serie": "El otro cumpleaños de Daniel",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Un niño le dice papá a mi esposo en una foto de cumpleaños 🎂",
+ "gancho_voz": "Un niño le dice papá a mi esposo en una foto de cumpleaños.",
+ "hora": "21:40",
+ "contacto": {
+  "nombre": "Lucía 💅",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Vale, ¿Daniel no estaba de viaje?"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí, regresa el lunes"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Una amiga subió fotos de una fiesta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Un cumpleaños de niño"
+  },
+  {
+   "de": "sistema",
+   "texto": "Lucía envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Ese no es Daniel?"
+  },
+  {
+   "de": "yo",
+   "texto": "Se parece"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero es imposible"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae la camisa que le regalaste"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está cortando el pastel con un niño"
+  },
+  {
+   "de": "yo",
+   "texto": "Será un sobrino de alguien"
+  },
+  {
+   "de": "ellos",
+   "texto": "El pastel dice: Feliz 7, Mateo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y abajo: te amamos, papá y mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Llevamos seis años casados, Lucía"
+  },
+  {
+   "de": "yo",
+   "texto": "Le estoy marcando y no contesta"
+  },
+  {
+   "de": "ellos",
+   "texto": "La conoces",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Vale, ya amplié la foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "La mamá del niño es tu prima Marta",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es Mateo para Daniel?",
+  "siguiente": "Mañana: Lucía habla con Marta"
+ },
+ "descripcion": "Su esposo dijo que estaba de viaje, pero aparece cortando el pastel de un niño de 7 que le dice papá. La mamá del niño es de su familia. 🎂",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ]
+}

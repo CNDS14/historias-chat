@@ -1,0 +1,100 @@
+{
+ "id": "s026-piso9-p2",
+ "serie": "El esposo del piso 9",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Cada noche entra a mi casa alguien con el abrigo de mi esposo muerto 🌙",
+ "gancho_voz": "Cada noche entra a mi casa alguien con el abrigo de mi esposo muerto.",
+ "hora": "01:16",
+ "contacto": {
+  "nombre": "Don Julio 🏢",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "madura"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya salí al pasillo"
+  },
+  {
+   "de": "yo",
+   "texto": "Está en el cuarto de Daniel"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya prendí la luz"
+  },
+  {
+   "de": "yo",
+   "texto": "Es Daniel. Es mi hijo"
+  },
+  {
+   "de": "yo",
+   "texto": "Trae el abrigo de su papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Está dormido en su cama de niño"
+  },
+  {
+   "de": "ellos",
+   "texto": "Señora, ya hablé con él una vez"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué le dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que desde el entierro no puede dormir en su casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que aquí todavía huele a su papá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué no me tocó la puerta?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que usted no le habla desde el entierro",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que la última vez usted le dijo que no quería verlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pero antes de dormirse entra a su cuarto"
+  },
+  {
+   "de": "ellos",
+   "texto": "A revisar que usted siga respirando. Como hacía su papá",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Elena debe despertar a Daniel?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo despertaba",
+   "Lo dejaba dormir"
+  ]
+ },
+ "descripcion": "El hombre que entra cada noche con el abrigo de su esposo es su hijo, al que no le habla desde el entierro. Antes de dormir, la cuida. 🌙",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

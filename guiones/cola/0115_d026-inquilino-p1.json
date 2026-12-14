@@ -1,0 +1,108 @@
+{
+ "id": "d026-inquilino-p1",
+ "serie": "El inquilino de mamá",
+ "parte": 1,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "El inquilino de mamá guarda fotos de ella embarazada de otro bebé 🏠",
+ "gancho_voz": "El inquilino de mamá guarda fotos de ella embarazada de otro bebé.",
+ "hora": "16:10",
+ "contacto": {
+  "nombre": "Elena 🌻",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Dani, ¿por qué el inquilino de mamá tiene fotos de ella embarazada?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Leo?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué hacías en su cuarto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá me pidió que le dejara toallas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tiene una caja abierta en el escritorio"
+  },
+  {
+   "de": "sistema",
+   "texto": "Elena envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Es mamá de joven"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con panza de siete u ocho meses"
+  },
+  {
+   "de": "ellos",
+   "texto": "Atrás tiene la fecha"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué fecha?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cinco años antes de que tú nacieras"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero yo soy el mayor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Exacto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay una pulsera de hospital"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice: bebé de Lucía. El nombre de mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya llegó Leo",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay una carta sin enviar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá, ya vivo en tu casa y todavía no me reconoces",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es Leo para su mamá?",
+  "siguiente": "Mañana: Elena lo enfrenta"
+ },
+ "descripcion": "El joven que le renta un cuarto a su mamá guarda fotos de ella embarazada de un bebé que nadie conoce. Y una carta que no se atreve a darle. 🏠",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

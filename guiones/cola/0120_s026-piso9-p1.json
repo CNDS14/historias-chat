@@ -1,0 +1,108 @@
+{
+ "id": "s026-piso9-p1",
+ "serie": "El esposo del piso 9",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "El portero dice que mi esposo sube cada noche. Murió hace un año 🌙",
+ "gancho_voz": "El portero dice que mi esposo sube cada noche. Murió hace un año.",
+ "hora": "01:12",
+ "contacto": {
+  "nombre": "Don Julio 🏢",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "madura"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Señora Elena, ¿su esposo ya volvió de viaje?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo dice?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Don Mario. Acaba de subir"
+  },
+  {
+   "de": "yo",
+   "texto": "Don Julio, mi esposo murió hace un año"
+  },
+  {
+   "de": "ellos",
+   "texto": "Señora, yo soy nuevo. Llevo un mes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cada noche sube a la una"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con su abrigo café y su sombrero"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese abrigo está en mi clóset"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae llave. Nunca me saluda"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y se va antes de las cinco"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Al noveno?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Al 9B. El suyo"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo estoy aquí sola"
+  },
+  {
+   "de": "sistema",
+   "texto": "Don Julio envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es la cámara del elevador. De hace un minuto"
+  },
+  {
+   "de": "yo",
+   "texto": "No se le ve la cara"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya salió del elevador",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Señora, está abriendo su puerta",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién entra con la llave de Mario?",
+  "siguiente": "Mañana: Elena sale a ver quién es"
+ },
+ "descripcion": "Cada noche alguien entra a su casa con el abrigo de su esposo, que murió hace un año. El portero acaba de verlo abrir la puerta. 🌙",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

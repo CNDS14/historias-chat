@@ -1,0 +1,108 @@
+{
+ "id": "d025-cumple-p2",
+ "serie": "El otro cumpleaños de Daniel",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi esposo tiene un hijo de 7 con mi prima. Llevamos 6 años casados 🎂",
+ "gancho_voz": "Mi esposo tiene un hijo de 7 con mi prima. Llevamos 6 años casados.",
+ "hora": "22:15",
+ "contacto": {
+  "nombre": "Lucía 💅",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya hablé con Marta"
+  },
+  {
+   "de": "yo",
+   "texto": "Dímelo todo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mateo es de Daniel"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nació un año antes de su boda"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y él lo sabía cuando se casó conmigo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo va a ver cada vez que dice que viaja"
+  },
+  {
+   "de": "ellos",
+   "texto": "Marta dice que él quería decírtelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que alguien no lo dejó"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu mamá lo sabe desde antes de la boda"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mi mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella le pidió a Marta que se fuera lejos"
+  },
+  {
+   "de": "yo",
+   "texto": "Marta vive a dos calles de mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Volvió hace un año. Mateo quería conocer a su familia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vale, tu mamá le paga la renta desde que nació Mateo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para que tú nunca te enteraras",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Vale debe perdonar a Daniel?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo perdonaba",
+   "Yo me iba"
+  ]
+ },
+ "descripcion": "Su esposo tiene un hijo con su prima desde antes de la boda, y la persona que pagó por el silencio fue su propia mamá. 🎂",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ]
+}

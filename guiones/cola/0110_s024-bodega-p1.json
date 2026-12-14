@@ -1,0 +1,104 @@
+{
+ "id": "s024-bodega-p1",
+ "serie": "La bodega a mi nombre",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Pago una bodega a mi nombre desde hace un año. Nunca he ido 🔑",
+ "gancho_voz": "Pago una bodega a mi nombre desde hace un año. Nunca he ido.",
+ "hora": "23:15",
+ "contacto": {
+  "nombre": "Vale 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué pagas una bodega desde hace un año?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué bodega?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llegó el recibo a casa de mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "A tu nombre. Con tu firma"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo no he rentado nada, Vale"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues aquí dice que entras cada noche"
+  },
+  {
+   "de": "yo",
+   "texto": "A esa hora estoy dormida"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya estoy en la puerta de la bodega"
+  },
+  {
+   "de": "yo",
+   "texto": "Espera, no abras sola"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya abrí"
+  },
+  {
+   "de": "sistema",
+   "texto": "Vale envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Son tus cosas de niña"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu bicicleta, tus cuadernos, tu cama"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá dijo que había tirado todo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay ropa de hombre doblada en una silla",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Y el café todavía está caliente"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofi... hay alguien dormido en tu cama",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién duerme en esa bodega?",
+  "siguiente": "Mañana: Vale le ve la cara"
+ },
+ "descripcion": "Alguien entra cada noche a una bodega pagada a su nombre, llena de sus cosas de niña. Su hermana acaba de abrir la puerta. 🔑",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

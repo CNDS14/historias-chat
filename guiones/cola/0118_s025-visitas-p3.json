@@ -1,0 +1,100 @@
+{
+ "id": "s025-visitas-p3",
+ "serie": "Las visitas de los martes",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "suspenso",
+ "gancho": "Tengo un gemelo con mi mismo nombre. Mi papá lo supo siempre 📋",
+ "gancho_voz": "Tengo un gemelo con mi mismo nombre. Mi papá lo supo siempre.",
+ "hora": "20:05",
+ "contacto": {
+  "nombre": "Marta 🌷",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya hablé con papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nacieron dos. Tú y él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá estaba muy enferma y no había dinero"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Lo regalaron?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se lo dieron a una prima de papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con la promesa de no buscarlo nunca"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué tiene mi nombre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá ya los había registrado a los dos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él se enteró hace un año, cuando murió su mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué me buscó a papá y no a mí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque tú nunca vas",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que quería conocer primero al que lo dejó ir"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá le pide perdón cada martes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés, papá dice que le dieron a elegir cuál se quedaba"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y te eligió a ti porque llorabas menos",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Andrés debe buscar a su gemelo?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo buscaba",
+   "Yo no lo busco"
+  ]
+ },
+ "descripcion": "Su papá tuvo gemelos y regaló a uno. Ese hijo lo visita cada martes con el mismo nombre de su hermano. Hoy supo por qué lo eligieron. 📋",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

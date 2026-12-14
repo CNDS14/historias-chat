@@ -1,0 +1,112 @@
+{
+ "id": "d026-inquilino-p3",
+ "serie": "El inquilino de mamá",
+ "parte": 3,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "Papá dio en adopción a su primer hijo. Hoy le renta un cuarto a mamá 🏠",
+ "gancho_voz": "Papá dio en adopción a su primer hijo. Hoy le renta un cuarto a mamá.",
+ "hora": "20:30",
+ "contacto": {
+  "nombre": "Elena 🌻",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya hablé con papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué dijo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Se quedó callado mucho rato"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá tenía diecisiete"
+  },
+  {
+   "de": "yo",
+   "texto": "El bebé nació muy enfermo"
+  },
+  {
+   "de": "yo",
+   "texto": "Les dijeron que no iba a pasar la noche"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y?"
+  },
+  {
+   "de": "yo",
+   "texto": "Pasó la noche"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá firmó la adopción mientras mamá dormía"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y a mamá qué le dijo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Que el bebé había muerto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cuarenta años creyendo eso"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá me pidió que no le digamos"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que nunca lo va a perdonar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya lo sabe",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Dani..."
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá acaba de decirme que Leo le recuerda a alguien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que tiene los ojos del bebé que perdió",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le dicen la verdad a mamá?",
+  "accion": "comentar",
+  "opciones": [
+   "Se lo decía hoy",
+   "Me lo callaba"
+  ]
+ },
+ "descripcion": "Su papá firmó la adopción de su primer hijo mientras su mamá dormía y le dijo que había muerto. Hoy ese hijo vive en su casa. 🏠",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

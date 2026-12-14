@@ -1,0 +1,108 @@
+{
+ "id": "d027-hermana-p1",
+ "serie": "Mi hermana se casa con él",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi hermana se casa con el hombre que me dejó antes de mi boda 💍",
+ "gancho_voz": "Mi hermana se casa con el hombre que me dejó antes de mi boda.",
+ "hora": "13:05",
+ "contacto": {
+  "nombre": "Mamá ❤️",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hija, antes de que lo veas en el grupo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu hermana se casa en marzo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Valeria? ¿Con quién?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Prométeme que no vas a gritar"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, ¿con quién?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con Mario"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mi Mario?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿El que me dejó dos semanas antes de la boda?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya pasaron tres años, hija"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo están juntos?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde hace poco, dice ella"
+  },
+  {
+   "de": "yo",
+   "texto": "Él me dijo que no estaba listo para casarse"
+  },
+  {
+   "de": "yo",
+   "texto": "Que no era yo, que era él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Va a usar tu vestido",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija..."
+  },
+  {
+   "de": "ellos",
+   "texto": "Estaba buscando fotos para la boda"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y encontré unas de ellos dos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Son de antes de tu boda",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Desde cuándo están juntos?",
+  "siguiente": "Mañana: lo que dicen las fotos"
+ },
+ "descripcion": "Su hermana se casa en marzo con el hombre que la dejó dos semanas antes del altar. Su mamá acaba de encontrar fotos de ellos dos de antes de esa boda. 💍",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#pareja",
+  "#chat"
+ ]
+}

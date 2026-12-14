@@ -1,0 +1,112 @@
+{
+ "id": "d026-inquilino-p2",
+ "serie": "El inquilino de mamá",
+ "parte": 2,
+ "de_partes": 3,
+ "genero": "drama",
+ "gancho": "El chico que le renta un cuarto a mamá es el hijo que ella perdió 🏠",
+ "gancho_voz": "El chico que le renta un cuarto a mamá es el hijo que ella perdió.",
+ "hora": "16:45",
+ "contacto": {
+  "nombre": "Elena 🌻",
+  "voz": "f",
+  "timbre": "sofia",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya hablé con Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué te dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que la buscó durante dos años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que rentó el cuarto para conocerla sin asustarla"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No sabe nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cree que es un estudiante"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay que decirle hoy"
+  },
+  {
+   "de": "ellos",
+   "texto": "Espera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Leo me enseñó su acta de nacimiento"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La mamá es Lucía. Nuestra mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y en el papá..."
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Papá y mamá se conocieron después"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso nos contaron"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dani, no es medio hermano"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es hijo de papá y mamá. Y lo dejaron en el hospital",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué lo dejaron?",
+  "siguiente": "Mañana: papá confiesa todo"
+ },
+ "descripcion": "El inquilino de su mamá es su hermano mayor, hijo de sus dos papás. Nadie en la familia sabía que existía. 🏠",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

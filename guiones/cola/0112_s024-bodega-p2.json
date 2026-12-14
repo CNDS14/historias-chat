@@ -1,0 +1,104 @@
+{
+ "id": "s024-bodega-p2",
+ "serie": "La bodega a mi nombre",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Alguien vive en una bodega a mi nombre, entre mis cosas de niña 🔑",
+ "gancho_voz": "Alguien vive en una bodega a mi nombre, entre mis cosas de niña.",
+ "hora": "23:31",
+ "contacto": {
+  "nombre": "Vale 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya se despertó"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es Leo"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo vive en el extranjero"
+  },
+  {
+   "de": "yo",
+   "texto": "Ayer estaba en su oficina"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues trae puesta tu sudadera vieja"
+  },
+  {
+   "de": "ellos",
+   "texto": "Perdió el trabajo hace un año"
+  },
+  {
+   "de": "ellos",
+   "texto": "La oficina de las fotos era de un amigo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué no volvió a la casa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá le dijo que si se iba, no volviera"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué la bodega está a mi nombre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá lo sabe desde el principio",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá le trae comida cada noche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te puso a ti para que papá no viera el recibo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Leo dice que no quería que lo vieras así"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que tú eras la única que todavía lo admiraba",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Sofi debe contárselo a papá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo se lo decía",
+   "Yo me callaba"
+  ]
+ },
+ "descripcion": "Su hermano mayor no vive en el extranjero: lleva un año escondido en una bodega con sus cosas de niña. Y su mamá lo sabía. 🔑",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}
