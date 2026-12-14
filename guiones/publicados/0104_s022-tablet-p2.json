@@ -116,5 +116,17 @@
   "#misterio",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2279666176227446",
+  "url": "https://www.facebook.com/reel/2279666176227446/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-14T02:08:36",
+  "voces": [
+   "nat:andres",
+   "nat:joven_f"
+  ],
+  "fondo": "salto/dia",
+  "tema": "verde"
+ }
 }
