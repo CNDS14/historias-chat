@@ -1,28 +1,5 @@
 [
  {
-  "archivo": "0099_d022-mama-p1.json",
-  "fecha_utc": "2026-12-11T19:08:59",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261211-190834-d022-mama-p1.mp4",
-  "textos": {
-   "tiktok": "Mi esposo me dijo que su mamá murió. Hoy me escribió a mí 🎂\nParte 1/2 · La mamá de Diego\n¿Por qué mintió Diego? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi esposo me dijo que su mamá murió. Hoy me escribió a mí 🎂\n\nOcho años de casados y él siempre dijo que su mamá había muerto. Hoy esa mujer le escribió a su esposa con una foto de él de niño. 🎂\n\n¿Por qué mintió Diego? Te leo en los comentarios 👇\n\nParte 1 de 2 · La mamá de Diego\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #pareja #chat",
-   "youtube": "Mi esposo me dijo que su mamá murió. Hoy me escribió a mí 🎂\n\nOcho años de casados y él siempre dijo que su mamá había muerto. Hoy esa mujer le escribió a su esposa con una foto de él de niño. 🎂\n\n¿Por qué mintió Diego? Te leo en los comentarios 👇\n\nParte 1 de 2 · La mamá de Diego\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #pareja #chat"
-  },
-  "titulo": "Mi esposo me dijo que su mamá murió. Hoy me escribió a mí (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b1c4a33493a6639d48e6849",
-   "youtube": "6b1c4a3e8f298016c659dcf0",
-   "instagram": "6b1c4a412db604a50899524a"
-  },
-  "intentos": {},
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7718125434461850888",
-   "instagram": "https://www.instagram.com/reel/Dg0csxYh8Uz/",
-   "youtube": "https://www.youtube.com/shorts/2uP5dm_OnUg"
-  },
-  "portada_ms": 22695
- },
- {
   "archivo": "0100_s021-alarma-p2.json",
   "fecha_utc": "2026-12-12T02:07:55",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261212-020731-s021-alarma-p2.mp4",
@@ -161,7 +138,11 @@
    "instagram": "6b203e9022b5db086d4049e4"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7719238481884548353",
+   "instagram": "https://www.instagram.com/reel/Dg8LHzDBlW7/",
+   "youtube": "https://www.youtube.com/shorts/vj5uqe0U9lU"
+  },
   "portada_ms": 21058
  }
 ]
