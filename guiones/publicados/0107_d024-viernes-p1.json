@@ -106,5 +106,17 @@
   "#papa",
   "#chat"
  ],
- "avance": 16
+ "avance": 16,
+ "_publicacion": {
+  "video_id": "2077950559423997",
+  "url": "https://www.facebook.com/reel/2077950559423997/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-15T19:07:58",
+  "voces": [
+   "nat:andres",
+   "nat:joven_m"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
