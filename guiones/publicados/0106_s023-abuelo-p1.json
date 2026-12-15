@@ -105,5 +105,17 @@
   "#familia",
   "#chat"
  ],
- "avance": 18
+ "avance": 18,
+ "_publicacion": {
+  "video_id": "1180506861157242",
+  "url": "https://www.facebook.com/reel/1180506861157242/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-15T02:08:46",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "carrera/dia",
+  "tema": "claro"
+ }
 }
