@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0103_d023-papa-p1.json",
-  "fecha_utc": "2026-12-13T19:08:16",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261213-190751-d023-papa-p1.mp4",
-  "textos": {
-   "tiktok": "Papá me escribió: ya me fui de la casa, no me busques. Tiene 70 años 🧳\nParte 1/2 · Papá se fue de la casa\n¿Qué escuchó papá? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Papá me escribió: ya me fui de la casa, no me busques. Tiene 70 años 🧳\n\nA los 70 años su papá se fue de la casa y le dejó a su mamá una carta sobre otra mujer que no existe. Todo por algo que escuchó el domingo. 🧳\n\n¿Qué escuchó papá? Te leo en los comentarios 👇\n\nParte 1 de 2 · Papá se fue de la casa\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #papa #chat",
-   "youtube": "Papá me escribió: ya me fui de la casa, no me busques. Tiene 70 años 🧳\n\nA los 70 años su papá se fue de la casa y le dejó a su mamá una carta sobre otra mujer que no existe. Todo por algo que escuchó el domingo. 🧳\n\n¿Qué escuchó papá? Te leo en los comentarios 👇\n\nParte 1 de 2 · Papá se fue de la casa\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #papa #chat"
-  },
-  "titulo": "Papá me escribió: ya me fui de la casa, no me busques. Tiene 70 años (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b1eed095f81751efe25122e",
-   "youtube": "6b1f58404e5641fbccfca230",
-   "instagram": "6b1eed165f81751efe2512b9"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7718867448342138132",
-   "instagram": "https://www.instagram.com/reel/Dg5mAkHhVWK/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 23320
- },
- {
   "archivo": "0104_s022-tablet-p2.json",
   "fecha_utc": "2026-12-14T02:08:36",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261214-020809-s022-tablet-p2.mp4",
@@ -155,11 +130,16 @@
   "titulo": "Mi mejor amigo lleva a mi papá al hospital cada viernes. Yo no sabía (Parte 2/2) #shorts",
   "posts": {
    "tiktok": "6b22e17f1ec38a1df234aa2d",
-   "youtube": "6b22e18ac1701d64949f2eb3",
+   "youtube": "6b22ea486cc3958aef07026d",
    "instagram": "6b22e18c1ec38a1df234b02e"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7719980631555312948",
+   "instagram": "https://www.instagram.com/reel/DhBUvz7BPAd/"
+  },
   "portada_ms": 20643
  }
 ]
