@@ -112,5 +112,17 @@
   "#amistad",
   "#papa",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1484425849732529",
+  "url": "https://www.facebook.com/reel/1484425849732529/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-16T19:08:06",
+  "voces": [
+   "nat:andres",
+   "nat:joven_m"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
