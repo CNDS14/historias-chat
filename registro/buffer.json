@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0107_d024-viernes-p1.json",
-  "fecha_utc": "2026-12-15T19:07:58",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261215-190732-d024-viernes-p1.mp4",
-  "textos": {
-   "tiktok": "Mi mejor amigo me pidió mentirle a su esposa por él. Siete veces 🤐\nParte 1/2 · Los viernes de Mario\n¿Qué tiene el papá de Andrés? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi mejor amigo me pidió mentirle a su esposa por él. Siete veces 🤐\n\nSiete viernes seguidos su mejor amigo le pidió que lo cubriera con su esposa. El mensaje que borró dice dónde estaba de verdad. 🤐\n\n¿Qué tiene el papá de Andrés? Te leo en los comentarios 👇\n\nParte 1 de 2 · Los viernes de Mario\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #amistad #papa #chat",
-   "youtube": "Mi mejor amigo me pidió mentirle a su esposa por él. Siete veces 🤐\n\nSiete viernes seguidos su mejor amigo le pidió que lo cubriera con su esposa. El mensaje que borró dice dónde estaba de verdad. 🤐\n\n¿Qué tiene el papá de Andrés? Te leo en los comentarios 👇\n\nParte 1 de 2 · Los viernes de Mario\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #amistad #papa #chat"
-  },
-  "titulo": "Mi mejor amigo me pidió mentirle a su esposa por él. Siete veces (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b218ff6701e6e971ebe380c",
-   "youtube": "6b21fb415737ad86445f8c4d",
-   "instagram": "6b21900493c5b5ab8e48da05"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7719609513132756242",
-   "instagram": "https://www.instagram.com/reel/Dg-v3ChBcIb/",
-   "youtube": "https://www.youtube.com/shorts/QgHxLlKguTg"
-  },
-  "portada_ms": 20302
- },
- {
   "archivo": "0108_s023-abuelo-p2.json",
   "fecha_utc": "2026-12-16T02:07:53",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261216-020727-s023-abuelo-p2.mp4",
@@ -164,7 +139,11 @@
    "instagram": "6b25848d81f4f96425e3344c"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7720722818253475124",
+   "instagram": "https://www.instagram.com/reel/DhGeMcxPs9f/",
+   "youtube": "https://www.youtube.com/shorts/wyAMYsNCmJk"
+  },
   "portada_ms": 20420
  }
 ]
