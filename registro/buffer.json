@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0109_d024-viernes-p2.json",
-  "fecha_utc": "2026-12-16T19:08:06",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261216-190741-d024-viernes-p2.mp4",
-  "textos": {
-   "tiktok": "Mi mejor amigo lleva a mi papá al hospital cada viernes. Yo no sabía 🤐\nParte 2/2 · Los viernes de Mario · la parte 1 está en el perfil\n¿Andrés debe entrar al cuarto? 1: Yo entraba · 2: Yo me iba\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Mi mejor amigo lleva a mi papá al hospital cada viernes. Yo no sabía 🤐\n\nSu papá lo llamó a él y no a su hijo, porque llevan tres años sin hablarse. Junto a la cama del hospital tiene su foto de graduación. 🤐\n\n¿Andrés debe entrar al cuarto? 👇 Comenta 1 si: Yo entraba · 2 si: Yo me iba\n\nParte 2 de 2 · Los viernes de Mario\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #amistad #papa #chat",
-   "youtube": "Mi mejor amigo lleva a mi papá al hospital cada viernes. Yo no sabía 🤐\n\nSu papá lo llamó a él y no a su hijo, porque llevan tres años sin hablarse. Junto a la cama del hospital tiene su foto de graduación. 🤐\n\n¿Andrés debe entrar al cuarto? 👇 Comenta 1 si: Yo entraba · 2 si: Yo me iba\n\nParte 2 de 2 · Los viernes de Mario\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #amistad #papa #chat"
-  },
-  "titulo": "Mi mejor amigo lleva a mi papá al hospital cada viernes. Yo no sabía (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b22e17f1ec38a1df234aa2d",
-   "youtube": "6b2309a11025fd7c73c1c112",
-   "instagram": "6b22e18c1ec38a1df234b02e"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7719980631555312948",
-   "instagram": "https://www.instagram.com/reel/DhBUvz7BPAd/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 20643
- },
- {
   "archivo": "0110_s024-bodega-p1.json",
   "fecha_utc": "2026-12-17T02:08:17",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261217-020753-s024-bodega-p1.mp4",
@@ -162,7 +137,11 @@
    "instagram": "6b26d617ba690c34a1f2adc2"
   },
   "intentos": {},
-  "listo": {},
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7721093927037586709",
+   "instagram": "https://www.instagram.com/reel/DhJC4L6h2UJ/",
+   "youtube": "https://www.youtube.com/shorts/QERoDrg0aAA"
+  },
   "portada_ms": 24731
  }
 ]
