@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0108_s023-abuelo-p2.json",
-  "fecha_utc": "2026-12-16T02:07:53",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261216-020727-s023-abuelo-p2.mp4",
-  "textos": {
-   "tiktok": "Una mujer con la cara de mamá entra cada noche a la casa del abuelo 🕯️\nParte 2/2 · La luz en casa del abuelo · la parte 1 está en el perfil\n¿Rosa debe quedarse con la casa? 1: Que se quede · 2: Que la devuelva\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Una mujer con la cara de mamá entra cada noche a la casa del abuelo 🕯️\n\nLa mujer que entra cada noche a la casa del abuelo tiene una llave, una carta de él y la cara de su mamá. Nadie en la familia sabía de ella. 🕯️\n\n¿Rosa debe quedarse con la casa? 👇 Comenta 1 si: Que se quede · 2 si: Que la devuelva\n\nParte 2 de 2 · La luz en casa del abuelo\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #familia #secretos #chat",
-   "youtube": "Una mujer con la cara de mamá entra cada noche a la casa del abuelo 🕯️\n\nLa mujer que entra cada noche a la casa del abuelo tiene una llave, una carta de él y la cara de su mamá. Nadie en la familia sabía de ella. 🕯️\n\n¿Rosa debe quedarse con la casa? 👇 Comenta 1 si: Que se quede · 2 si: Que la devuelva\n\nParte 2 de 2 · La luz en casa del abuelo\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #familia #secretos #chat"
-  },
-  "titulo": "Una mujer con la cara de mamá entra cada noche a la casa del abuelo (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b21f2613bd148c2c9a0fb72",
-   "youtube": "6b22350eff6a69206475c2ee",
-   "instagram": "6b21f26e3bd148c2c9a0fde6"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7719717714561912071",
-   "instagram": "https://www.instagram.com/reel/Dg_fn2RRWuC/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 20162
- },
- {
   "archivo": "0109_d024-viernes-p2.json",
   "fecha_utc": "2026-12-16T19:08:06",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261216-190741-d024-viernes-p2.mp4",
@@ -160,8 +135,13 @@
    "tiktok": "6b25e7112b6ec5ec4952ae0b",
    "instagram": "6b25e71c47b676a50643e0f5"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7720831169884851508",
+   "instagram": "https://www.instagram.com/reel/DhHOF_FzWXk/"
+  },
   "portada_ms": 25000
  }
 ]
