@@ -104,5 +104,17 @@
   "#familia",
   "#secretos",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1574202025769276",
+  "url": "https://www.facebook.com/reel/1574202025769276/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-19T19:08:17",
+  "voces": [
+   "nat:andres",
+   "nat:sofia"
+  ],
+  "fondo": "carrera/dia",
+  "tema": "rosa"
+ }
 }
