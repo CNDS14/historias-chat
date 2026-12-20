@@ -1,29 +1,5 @@
 [
  {
-  "archivo": "0111_d025-cumple-p1.json",
-  "fecha_utc": "2026-12-17T19:08:39",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261217-190814-d025-cumple-p1.mp4",
-  "textos": {
-   "tiktok": "Un niño le dice papá a mi esposo en una foto de cumpleaños 🎂\nParte 1/2 · El otro cumpleaños de Daniel\n¿Quién es Mateo para Daniel? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Un niño le dice papá a mi esposo en una foto de cumpleaños 🎂\n\nSu esposo dijo que estaba de viaje, pero aparece cortando el pastel de un niño de 7 que le dice papá. La mamá del niño es de su familia. 🎂\n\n¿Quién es Mateo para Daniel? Te leo en los comentarios 👇\n\nParte 1 de 2 · El otro cumpleaños de Daniel\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #chisme #chat",
-   "youtube": "Un niño le dice papá a mi esposo en una foto de cumpleaños 🎂\n\nSu esposo dijo que estaba de viaje, pero aparece cortando el pastel de un niño de 7 que le dice papá. La mamá del niño es de su familia. 🎂\n\n¿Quién es Mateo para Daniel? Te leo en los comentarios 👇\n\nParte 1 de 2 · El otro cumpleaños de Daniel\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #chisme #chat"
-  },
-  "titulo": "Un niño le dice papá a mi esposo en una foto de cumpleaños (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b2433211ce4b2a369c3773e",
-   "instagram": "6b24332c311b9dd075e00264"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7720351852910464264",
-   "instagram": "https://www.instagram.com/reel/DhD5XcpiGTo/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 24650
- },
- {
   "archivo": "0112_s024-bodega-p2.json",
   "fecha_utc": "2026-12-18T02:08:01",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261218-020738-s024-bodega-p2.mp4",
@@ -156,11 +132,16 @@
   "titulo": "El chico que le renta un cuarto a mamá es el hijo que ella perdió (Parte 2/3) #shorts",
   "posts": {
    "tiktok": "6b2827811ade8fa540b8edbb",
-   "youtube": "6b28278cf2c012c1b7755c07",
+   "youtube": "6b283048c7a6e541bd5db4e9",
    "instagram": "6b28278e0a2e7b2b428da419"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7721464967530040596",
+   "instagram": "https://www.instagram.com/reel/DhLnqGThkT8/"
+  },
   "portada_ms": 23824
  }
 ]
