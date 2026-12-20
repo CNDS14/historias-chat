@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0110_s024-bodega-p1.json",
-  "fecha_utc": "2026-12-17T02:08:17",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261217-020753-s024-bodega-p1.mp4",
-  "textos": {
-   "tiktok": "Pago una bodega a mi nombre desde hace un año. Nunca he ido 🔑\nParte 1/2 · La bodega a mi nombre\n¿Quién duerme en esa bodega? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Pago una bodega a mi nombre desde hace un año. Nunca he ido 🔑\n\nAlguien entra cada noche a una bodega pagada a su nombre, llena de sus cosas de niña. Su hermana acaba de abrir la puerta. 🔑\n\n¿Quién duerme en esa bodega? Te leo en los comentarios 👇\n\nParte 1 de 2 · La bodega a mi nombre\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #familia #chat",
-   "youtube": "Pago una bodega a mi nombre desde hace un año. Nunca he ido 🔑\n\nAlguien entra cada noche a una bodega pagada a su nombre, llena de sus cosas de niña. Su hermana acaba de abrir la puerta. 🔑\n\n¿Quién duerme en esa bodega? Te leo en los comentarios 👇\n\nParte 1 de 2 · La bodega a mi nombre\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #familia #chat"
-  },
-  "titulo": "Pago una bodega a mi nombre desde hace un año. Nunca he ido (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b2343fb4de1011d29eda2aa",
-   "youtube": "6b23eb011bb34f9258956972",
-   "instagram": "6b2344077f34d5a51fcb5064"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7720088822100331784",
-   "instagram": "https://www.instagram.com/reel/DhCEhaRzvRJ/",
-   "youtube": "https://www.youtube.com/shorts/W45hsDFUrNk"
-  },
-  "portada_ms": 22280
- },
- {
   "archivo": "0111_d025-cumple-p1.json",
   "fecha_utc": "2026-12-17T19:08:39",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261217-190814-d025-cumple-p1.mp4",
@@ -158,8 +133,13 @@
    "tiktok": "6b273885cdca2b4c2a529f24",
    "instagram": "6b273890425e7504c474abb1"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7721202205327478022",
+   "instagram": "https://www.instagram.com/reel/DhJy7dGBkhn/"
+  },
   "portada_ms": 24771
  }
 ]
