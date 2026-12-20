@@ -104,5 +104,17 @@
   "#misterio",
   "#familia",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1544323360844861",
+  "url": "https://www.facebook.com/reel/1544323360844861/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-20T02:08:27",
+  "voces": [
+   "nat:andres",
+   "nat:madura"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "noche"
+ }
 }
