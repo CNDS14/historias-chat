@@ -1,0 +1,108 @@
+{
+ "id": "d030-domingos-p1",
+ "serie": "Los domingos de papá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá me escribe cada domingo. Hoy supe que no sabe leer 📚",
+ "gancho_voz": "Papá me escribe cada domingo. Hoy supe que no sabe leer.",
+ "hora": "20:15",
+ "contacto": {
+  "nombre": "Daniel 📚",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Elena, papá no sabe leer"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dices?"
+  },
+  {
+   "de": "yo",
+   "texto": "Me escribe cada domingo desde hace diez años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hoy le pedí que firmara un papel del banco"
+  },
+  {
+   "de": "ellos",
+   "texto": "Puso una cruz"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y me pidió que se lo leyera yo"
+  },
+  {
+   "de": "yo",
+   "texto": "Daniel, me manda mensajes largos"
+  },
+  {
+   "de": "yo",
+   "texto": "Sin una falta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se los escribía mamá"
+  },
+  {
+   "de": "sistema",
+   "texto": "Daniel envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Encontré su cuaderno en el cajón"
+  },
+  {
+   "de": "ellos",
+   "texto": "Están todos tus domingos. Con su letra"
+  },
+  {
+   "de": "yo",
+   "texto": "Entonces era ella la que me escribía"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y los últimos dos años?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso es lo que no entiendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "El cuaderno sigue después de que murió",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Las últimas páginas tienen la letra de mamá. Pero temblorosa",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién escribe los domingos?",
+  "siguiente": "Mañana: Daniel le pregunta a papá"
+ },
+ "descripcion": "Su papá le escribe cada domingo, pero no sabe leer. Los mensajes los escribía su mamá… y siguieron llegando después de que murió. 📚",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "s028-derrame-p1",
+ "serie": "Mamá no puede hablar",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mamá no habla desde su derrame. Hoy me escribió: no le creas a Lucía 🌷",
+ "gancho_voz": "Mamá no habla desde su derrame. Hoy me escribió: no le creas a Lucía.",
+ "hora": "03:21",
+ "contacto": {
+  "nombre": "Mamá 🌷",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Sofi, no le digas a Lucía que te escribí"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mamá?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién tiene tu teléfono?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo. Con la mano izquierda"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llevo meses practicando de noche"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué nadie lo sabe?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque Lucía cree que ya no entiendo nada"
+  },
+  {
+   "de": "yo",
+   "texto": "¿De qué habla?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Vendió la casa de la costa con mi huella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y cada viernes le da dinero a un señor"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, ¿estás segura?"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mamá envió una foto"
+  },
+  {
+   "de": "ellos",
+   "texto": "El contrato. Lo dejó en mi mesa de noche"
+  },
+  {
+   "de": "yo",
+   "texto": "Mañana voy para allá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya se despertó",
+   "eliminar": true,
+   "emocion": "miedo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Prendió la luz del pasillo",
+   "emocion": "miedo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya entró. Está buscando mi teléfono",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué le está haciendo Lucía a mamá?",
+  "siguiente": "Mañana: Sofi llega a la casa"
+ },
+ "descripcion": "Su mamá no habla desde el derrame, pero aprendió a escribir a escondidas para avisarle que su hermana vendió la casa de la costa. Y la acaban de oír. 🌷",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

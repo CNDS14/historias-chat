@@ -1,0 +1,108 @@
+{
+ "id": "d029-casa-p1",
+ "serie": "La casa de mamá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mamá le dejó su casa a la vecina. Dice que mi esposa se la pidió 🏡",
+ "gancho_voz": "Mamá le dejó su casa a la vecina. Dice que mi esposa se la pidió.",
+ "hora": "16:20",
+ "contacto": {
+  "nombre": "Mamá 🏡",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Andrés, ya firmé. La casa es de Marta"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué Marta?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La vecina de enfrente"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, ¿estás bromeando?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Fui ayer con el notario"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mamá envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Le dejaste la casa a la vecina?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y a mí qué me dejas?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Marta me trae la comida cada día"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me llevó al doctor cuando me caí"
+  },
+  {
+   "de": "yo",
+   "texto": "Yo te llamo cada domingo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me llamas. No vienes"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, vivo a seis horas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu esposa sí vino"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Paola fue a verte? ¿Cuándo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En agosto. Sola"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me pidió que pusiera la casa a su nombre",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Me dijo que tú ya no querías verme. Que solo querías la casa",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué Paola fue a ver a mamá?",
+  "siguiente": "Mañana: Andrés habla con Paola"
+ },
+ "descripcion": "Su mamá le dejó la casa a la vecina. Dice que su esposa fue a verla a escondidas y le dijo que él ya no quería verla. 🏡",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ]
+}

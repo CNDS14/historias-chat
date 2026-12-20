@@ -1,0 +1,109 @@
+{
+ "id": "d028-nochebuena-p1",
+ "serie": "La Nochebuena de papá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá trabaja cada Nochebuena. Hoy lo vi cenando con otra familia 🎄",
+ "gancho_voz": "Papá trabaja cada Nochebuena. Hoy lo vi cenando con otra familia.",
+ "hora": "21:40",
+ "contacto": {
+  "nombre": "Papá 🎄",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Papá, ¿no que estabas trabajando?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí, hija. Turno de noche, como cada año"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi prima acaba de subir esta foto"
+  },
+  {
+   "de": "sistema",
+   "texto": "Elena envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Estás sentado en la cena de otra familia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Elena, déjame explicarte mañana"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay una señora tomándote la mano"
+  },
+  {
+   "de": "yo",
+   "texto": "Y un muchacho que te abraza como a un papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "No es lo que piensas"
+  },
+  {
+   "de": "yo",
+   "texto": "Llevas veinte Nochebuenas sin cenar con nosotras"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá sirve tu plato cada año"
+  },
+  {
+   "de": "yo",
+   "texto": "Por si llegas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo sé"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quiénes son?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Son mi otra familia",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Lo alcancé a leer"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Tu otra familia?",
+   "emocion": "grito"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija, ese muchacho me dice papá desde los cuatro años",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es la otra familia de papá?",
+  "siguiente": "Mañana: por qué cena con ellos"
+ },
+ "descripcion": "Durante veinte años, su papá dijo que trabajaba cada Nochebuena. Una foto lo muestra cenando con una señora y un muchacho que le dice papá. 🎄",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ]
+}

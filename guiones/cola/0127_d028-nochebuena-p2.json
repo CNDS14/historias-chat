@@ -1,0 +1,110 @@
+{
+ "id": "d028-nochebuena-p2",
+ "serie": "La Nochebuena de papá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá pasa cada Nochebuena con otra familia. Ya me dijo por qué 🎄",
+ "gancho_voz": "Papá pasa cada Nochebuena con otra familia. Ya me dijo por qué.",
+ "hora": "11:15",
+ "contacto": {
+  "nombre": "Papá 🎄",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya hablé con mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que ella siempre lo supo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le pedí que no te lo contara"
+  },
+  {
+   "de": "yo",
+   "texto": "Entonces dímelo tú"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace veinte años yo manejaba un autobús"
+  },
+  {
+   "de": "ellos",
+   "texto": "Era Nochebuena. Llovía"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mario era mi compañero. Iba a mi lado"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué pasó?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me dormí cinco segundos",
+   "emocion": "triste"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo salí caminando. Él no"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá…"
+  },
+  {
+   "de": "ellos",
+   "texto": "La señora de la foto es Rosa, su esposa"
+  },
+  {
+   "de": "ellos",
+   "texto": "El muchacho es su hijo. Tenía cuatro años"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por eso cenas con ellos?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le prometí que a ese niño no le faltaría un papá en Navidad"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y a nosotras sí?",
+   "emocion": "triste"
+  },
+  {
+   "de": "ellos",
+   "texto": "Este año Rosa quiere venir a darles las gracias por prestarme",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Deben invitarlos a su mesa?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo los invitaba",
+   "Yo no podía"
+  ]
+ },
+ "descripcion": "Su papá cena cada Nochebuena con la familia del compañero que murió en el autobús que él manejaba. Ahora esa familia quiere sentarse en su mesa. 🎄",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ],
+ "avance": 15
+}

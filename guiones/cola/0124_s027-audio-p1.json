@@ -1,0 +1,114 @@
+{
+ "id": "s027-audio-p1",
+ "serie": "El audio de papá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi hermano dice que papá le pidió ayuda llorando. Está conmigo 📞",
+ "gancho_voz": "Mi hermano dice que papá le pidió ayuda llorando. Está conmigo.",
+ "hora": "23:48",
+ "contacto": {
+  "nombre": "Leo 🧢",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "¿Por qué papá me mandó un audio llorando?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá está aquí conmigo. Cenando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que lo subieron a un auto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que le lleve 85 mil antes de la una"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo, es una estafa"
+  },
+  {
+   "de": "yo",
+   "texto": "Están imitando su voz"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me dijo Leíto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nadie me dice así más que él"
+  },
+  {
+   "de": "sistema",
+   "texto": "Sofi envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Míralo. Está comiendo pan"
+  },
+  {
+   "de": "ellos",
+   "texto": "Esa foto puede ser de cualquier día"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya saqué el dinero"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Estás loco? No vayas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sabe lo de la ventana que rompí a los doce"
+  },
+  {
+   "de": "ellos",
+   "texto": "Eso solo lo sabe papá",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofi, ¿papá sigue a tu lado?",
+   "emocion": "miedo"
+  },
+  {
+   "de": "yo",
+   "texto": "Se levantó al baño hace diez minutos",
+   "emocion": "miedo"
+  },
+  {
+   "de": "yo",
+   "texto": "Y no ha vuelto",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Dónde está el papá de Sofi?",
+  "siguiente": "Mañana: Sofi va a buscarlo"
+ },
+ "descripcion": "Alguien imita la voz de su papá para pedirle dinero a su hermano. Ella jura que papá está a su lado… hasta que se levanta de la mesa. 📞",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

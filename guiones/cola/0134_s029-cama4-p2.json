@@ -1,0 +1,113 @@
+{
+ "id": "s029-cama4-p2",
+ "serie": "El paciente de la cama 4",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Un paciente me dijo Lulú, como papá. Mamá jura que no es él 🏥",
+ "gancho_voz": "Un paciente me dijo Lulú, como papá. Mamá jura que no es él.",
+ "hora": "05:10",
+ "contacto": {
+  "nombre": "Marta 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya le vi el brazo"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene el tatuaje de las dos golondrinas"
+  },
+  {
+   "de": "ellos",
+   "texto": "El de papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Valeria, mamá me mintió"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué te dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que sí es él. Que lo negó para que no te acercaras"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero si nos dejó sin despedirse"
+  },
+  {
+   "de": "ellos",
+   "texto": "No fue así"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá lo corrió por sus deudas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y le prohibió buscarnos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y la foto de mi graduación?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se la mandó ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cada año le mandaba una foto de las dos",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "Marta, ya no se acuerda de nada"
+  },
+  {
+   "de": "yo",
+   "texto": "Le pregunté mi nombre y no lo supo"
+  },
+  {
+   "de": "yo",
+   "texto": "Solo dice Lulú"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá ya viene para el hospital"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que necesita que la reconozca. Aunque sea una vez",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Perdonaría a su mamá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la perdonaba",
+   "Yo no podía"
+  ]
+ },
+ "descripcion": "El paciente de la cama 4 es su papá. Su mamá lo corrió hace veinte años, le prohibió buscarlas y aun así le mandaba sus fotos cada año. 🏥",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ],
+ "avance": 4
+}

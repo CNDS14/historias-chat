@@ -1,0 +1,112 @@
+{
+ "id": "s028-derrame-p2",
+ "serie": "Mamá no puede hablar",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mamá no habla desde su derrame. Me escribió que mi hermana le roba 🌷",
+ "gancho_voz": "Mamá no habla desde su derrame. Me escribió que mi hermana le roba.",
+ "hora": "18:05",
+ "contacto": {
+  "nombre": "Mamá 🌷",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya estoy afuera"
+  },
+  {
+   "de": "yo",
+   "texto": "Lucía no me abre"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está en la cocina con el señor de los viernes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Entra por el patio. La llave sigue en la maceta"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya entré"
+  },
+  {
+   "de": "yo",
+   "texto": "Los estoy oyendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Grábalos"
+  },
+  {
+   "de": "yo",
+   "texto": "El señor es de la clínica de tu terapia"
+  },
+  {
+   "de": "yo",
+   "texto": "Viene a cobrar"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué terapia?"
+  },
+  {
+   "de": "yo",
+   "texto": "La de tu mano. Tres veces por semana"
+  },
+  {
+   "de": "yo",
+   "texto": "La paga con lo de la costa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella me dijo que el seguro la pagaba",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "No hay seguro, mamá. Nunca hubo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y por qué no me lo dijo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Se lo acaba de decir a él"
+  },
+  {
+   "de": "yo",
+   "texto": "Que si te enterabas, ibas a dejar la terapia"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y yo creyendo que me estaba robando",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Debió Lucía mentirle a mamá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo le mentía",
+   "Yo le decía todo"
+  ]
+ },
+ "descripcion": "Su hermana vendió la casa de la costa a escondidas para pagar la terapia que le devolvió la mano a su mamá. Su mamá creía que le estaba robando. 🌷",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

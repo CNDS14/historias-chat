@@ -1,0 +1,110 @@
+{
+ "id": "d030-domingos-p2",
+ "serie": "Los domingos de papá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá no sabe leer, pero me escribe cada domingo. Ya sé cómo 📚",
+ "gancho_voz": "Papá no sabe leer, pero me escribe cada domingo. Ya sé cómo.",
+ "hora": "21:30",
+ "contacto": {
+  "nombre": "Daniel 📚",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya le pregunté"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Al principio se quedó callado"
+  },
+  {
+   "de": "ellos",
+   "texto": "Luego me enseñó una libreta de la escuela nocturna"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Papá va a la escuela?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde que murió mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dos veces por semana"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y la letra temblorosa?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es la suya"
+  },
+  {
+   "de": "ellos",
+   "texto": "Copia la letra de mamá del cuaderno"
+  },
+  {
+   "de": "ellos",
+   "texto": "Letra por letra"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Para qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Para que no notaras que ella ya no estaba en tus domingos",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que tú nunca le contestas largo"
+  },
+  {
+   "de": "yo",
+   "texto": "Le pongo que estoy ocupada…",
+   "emocion": "triste"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que tarda toda la semana en escribir cada mensaje",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Debe volver a casa con papá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo volvía",
+   "Yo no podía"
+  ]
+ },
+ "descripcion": "Su papá aprendió a escribir copiando la letra de su mamá para que los mensajes de cada domingo nunca se acabaran. Ella le contestaba que estaba ocupada. 📚",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ],
+ "avance": 10
+}

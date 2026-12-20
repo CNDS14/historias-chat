@@ -1,0 +1,118 @@
+{
+ "id": "s027-audio-p2",
+ "serie": "El audio de papá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Alguien imitó la voz de papá para pedirle dinero a mi hermano 📞",
+ "gancho_voz": "Alguien imitó la voz de papá para pedirle dinero a mi hermano.",
+ "hora": "00:41",
+ "contacto": {
+  "nombre": "Leo 🧢",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya llegué al estacionamiento"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá no contesta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy en el lugar que me dijeron"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay un auto gris con las luces prendidas"
+  },
+  {
+   "de": "yo",
+   "texto": "No te bajes, Leo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sofi"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá está ahí. Parado junto al auto",
+   "emocion": "miedo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué? ¿Lo tienen?"
+  },
+  {
+   "de": "ellos",
+   "texto": "No. Trae una bolsa en la mano"
+  },
+  {
+   "de": "ellos",
+   "texto": "A él le llegó un audio mío llorando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le pidieron lo mismo. Por mí"
+  },
+  {
+   "de": "yo",
+   "texto": "Nos engañaron a los dos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se bajó alguien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo conozco",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Quién es?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es Mario. Nuestro primo"
+  },
+  {
+   "de": "yo",
+   "texto": "No puede ser"
+  },
+  {
+   "de": "ellos",
+   "texto": "Papá le está dando la bolsa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que si denunciamos a Mario, lo denunciemos a él",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Deben denunciar a Mario?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo denunciaba",
+   "Yo lo perdonaba"
+  ]
+ },
+ "descripcion": "El que imitó la voz de papá y la de su hermano era su primo Mario. Papá llegó con el dinero y no piensa dejar que lo denuncien. 📞",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ],
+ "avance": 7
+}

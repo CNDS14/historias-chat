@@ -1,0 +1,113 @@
+{
+ "id": "d029-casa-p2",
+ "serie": "La casa de mamá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mamá le dejó su casa a la vecina porque mi esposa le dijo algo 🏡",
+ "gancho_voz": "Mamá le dejó su casa a la vecina porque mi esposa le dijo algo.",
+ "hora": "21:05",
+ "contacto": {
+  "nombre": "Mamá 🏡",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya hablé con Paola"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí fue a verte en agosto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te lo dije"
+  },
+  {
+   "de": "yo",
+   "texto": "Fue porque perdí el trabajo, mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "En junio. No te lo conté"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y por qué no me lo dijiste tú?"
+  },
+  {
+   "de": "yo",
+   "texto": "Porque me daba vergüenza verte así"
+  },
+  {
+   "de": "yo",
+   "texto": "Por eso no iba"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ella me dijo que no querías verme"
+  },
+  {
+   "de": "yo",
+   "texto": "Se lo dije a ella. No a ti"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés, ¿dónde estás?"
+  },
+  {
+   "de": "yo",
+   "texto": "A una hora de tu casa"
+  },
+  {
+   "de": "yo",
+   "texto": "Voy a hablar con Marta. Y con el notario"
+  },
+  {
+   "de": "ellos",
+   "texto": "No hace falta"
+  },
+  {
+   "de": "ellos",
+   "texto": "No hay ningún papel",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que no hace falta?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hijo, no firmé nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Solo quería saber si venías por mí o por la casa",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Hizo bien su mamá en mentir?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo hacía",
+   "Yo jamás"
+  ]
+ },
+ "descripcion": "Su esposa fue a pedir ayuda porque él perdió el trabajo y no se atrevía a ver a su mamá. Y su mamá nunca le dejó la casa a la vecina. 🏡",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ],
+ "avance": 9
+}

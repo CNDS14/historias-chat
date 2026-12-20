@@ -1,0 +1,112 @@
+{
+ "id": "s029-cama4-p1",
+ "serie": "El paciente de la cama 4",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Un paciente me dijo Lulú, como papá. Papá se fue hace 20 años 🏥",
+ "gancho_voz": "Un paciente me dijo Lulú, como papá. Papá se fue hace 20 años.",
+ "hora": "03:40",
+ "contacto": {
+  "nombre": "Marta 🌙",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Marta, el paciente de la cama 4 me dijo Lulú"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Lulú?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Así solo te decía papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "yo",
+   "texto": "Llegó sin papeles. Lo encontraron en la terminal"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cuántos años tiene?"
+  },
+  {
+   "de": "yo",
+   "texto": "Como setenta. Tiene una cicatriz en la ceja"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿En la izquierda?"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí"
+  },
+  {
+   "de": "yo",
+   "texto": "Me pidió que no le dijera a mamá que está aquí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Valeria, no te acerques"
+  },
+  {
+   "de": "yo",
+   "texto": "Trae una foto en la cartera"
+  },
+  {
+   "de": "sistema",
+   "texto": "Valeria envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Soy yo. En mi graduación de enfermera"
+  },
+  {
+   "de": "ellos",
+   "texto": "Esa foto nunca la subiste"
+  },
+  {
+   "de": "yo",
+   "texto": "No. Estaba en el cuarto de mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mamá dice que salgas de ahí",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya hablé con ella"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que ese hombre no es papá",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién es el de la cama 4?",
+  "siguiente": "Mañana: lo que trae en el brazo"
+ },
+ "descripcion": "Un paciente sin papeles le dice Lulú, como su papá, que se fue hace veinte años. Trae su foto de graduación. Su mamá jura que no es él. 🏥",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}
