@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0112_s024-bodega-p2.json",
-  "fecha_utc": "2026-12-18T02:08:01",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261218-020738-s024-bodega-p2.mp4",
-  "textos": {
-   "tiktok": "Alguien vive en una bodega a mi nombre, entre mis cosas de niña 🔑\nParte 2/2 · La bodega a mi nombre · la parte 1 está en el perfil\n¿Sofi debe contárselo a papá? 1: Yo se lo decía · 2: Yo me callaba\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Alguien vive en una bodega a mi nombre, entre mis cosas de niña 🔑\n\nSu hermano mayor no vive en el extranjero: lleva un año escondido en una bodega con sus cosas de niña. Y su mamá lo sabía. 🔑\n\n¿Sofi debe contárselo a papá? 👇 Comenta 1 si: Yo se lo decía · 2 si: Yo me callaba\n\nParte 2 de 2 · La bodega a mi nombre\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #misterio #familia #chat",
-   "youtube": "Alguien vive en una bodega a mi nombre, entre mis cosas de niña 🔑\n\nSu hermano mayor no vive en el extranjero: lleva un año escondido en una bodega con sus cosas de niña. Y su mamá lo sabía. 🔑\n\n¿Sofi debe contárselo a papá? 👇 Comenta 1 si: Yo se lo decía · 2 si: Yo me callaba\n\nParte 2 de 2 · La bodega a mi nombre\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #misterio #familia #chat"
-  },
-  "titulo": "Alguien vive en una bodega a mi nombre, entre mis cosas de niña (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b24956b4487d8c96916adaf",
-   "instagram": "6b24957751188606e6094ded",
-   "youtube": "6b253c71f27a1a04fe4abbe8"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7720459915806002453",
-   "instagram": "https://www.instagram.com/reel/DhEpR-pA9FN/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 23653
- },
- {
   "archivo": "0113_d025-cumple-p2.json",
   "fecha_utc": "2026-12-18T19:08:07",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261218-190742-d025-cumple-p2.mp4",
@@ -140,7 +115,8 @@
   },
   "listo": {
    "tiktok": "https://tiktok.com/@noctexto/video/7721464967530040596",
-   "instagram": "https://www.instagram.com/reel/DhLnqGThkT8/"
+   "instagram": "https://www.instagram.com/reel/DhLnqGThkT8/",
+   "youtube": "https://www.youtube.com/shorts/RWKttx8g9Ls"
   },
   "portada_ms": 23824
  },
@@ -158,8 +134,13 @@
    "tiktok": "6b288a01e5e3a1422b41fe58",
    "instagram": "6b288a0c0a2e7b2b42b1867c"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7721573238773468434",
+   "instagram": "https://www.instagram.com/reel/DhMXqd4TayC/"
+  },
   "portada_ms": 23409
  }
 ]
