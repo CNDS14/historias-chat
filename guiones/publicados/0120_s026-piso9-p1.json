@@ -104,5 +104,17 @@
   "#misterio",
   "#familia",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1945331163489869",
+  "url": "https://www.facebook.com/reel/1945331163489869/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-22T02:08:10",
+  "voces": [
+   "nat:madura",
+   "nat:grave"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "claro"
+ }
 }
