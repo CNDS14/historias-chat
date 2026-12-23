@@ -100,5 +100,17 @@
   "#familia",
   "#pareja",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2384011945695148",
+  "url": "https://www.facebook.com/reel/2384011945695148/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-23T19:10:29",
+  "voces": [
+   "nat:sofia",
+   "nat:madura"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
