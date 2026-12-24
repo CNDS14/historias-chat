@@ -110,5 +110,17 @@
   "#misterio",
   "#familia",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1810944160202154",
+  "url": "https://www.facebook.com/reel/1810944160202154/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-24T02:08:26",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "carrera/atardecer",
+  "tema": "noche"
+ }
 }
