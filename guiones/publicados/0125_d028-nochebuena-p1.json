@@ -105,5 +105,17 @@
   "#familia",
   "#chisme",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "935785979561800",
+  "url": "https://www.facebook.com/reel/935785979561800/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-24T19:08:07",
+  "voces": [
+   "nat:sofia",
+   "nat:grave"
+  ],
+  "fondo": "carrera/atardecer",
+  "tema": "noche"
+ }
 }
