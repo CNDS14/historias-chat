@@ -114,5 +114,17 @@
   "#familia",
   "#chat"
  ],
- "avance": 7
+ "avance": 7,
+ "_publicacion": {
+  "video_id": "2173153553329633",
+  "url": "https://www.facebook.com/reel/2173153553329633/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-25T02:07:54",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "salto/nieve",
+  "tema": "noche"
+ }
 }
