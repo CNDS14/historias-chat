@@ -104,5 +104,17 @@
   "#familia",
   "#chisme",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1494513928770648",
+  "url": "https://www.facebook.com/reel/1494513928770648/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-26T19:08:29",
+  "voces": [
+   "nat:andres",
+   "nat:madura"
+  ],
+  "fondo": "carrera/nieve",
+  "tema": "noche"
+ }
 }
