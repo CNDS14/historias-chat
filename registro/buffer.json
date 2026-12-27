@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0124_s027-audio-p1.json",
-  "fecha_utc": "2026-12-24T02:08:26",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261224-020801-s027-audio-p1.mp4",
-  "textos": {
-   "tiktok": "Mi hermano dice que papá le pidió ayuda llorando. Está conmigo 📞\nParte 1/2 · El audio de papá\n¿Dónde está el papá de Sofi? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Mi hermano dice que papá le pidió ayuda llorando. Está conmigo 📞\n\nAlguien imita la voz de su papá para pedirle dinero a su hermano. Ella jura que papá está a su lado… hasta que se levanta de la mesa. 📞\n\n¿Dónde está el papá de Sofi? Te leo en los comentarios 👇\n\nParte 1 de 2 · El audio de papá\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #familia #chat",
-   "youtube": "Mi hermano dice que papá le pidió ayuda llorando. Está conmigo 📞\n\nAlguien imita la voz de su papá para pedirle dinero a su hermano. Ella jura que papá está a su lado… hasta que se levanta de la mesa. 📞\n\n¿Dónde está el papá de Sofi? Te leo en los comentarios 👇\n\nParte 1 de 2 · El audio de papá\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #suspenso #misterio #familia #chat"
-  },
-  "titulo": "Mi hermano dice que papá le pidió ayuda llorando. Está conmigo (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b2c7e84b187c1e57c90b922",
-   "instagram": "6b2c7e8fcf4001168b49ff00",
-   "youtube": "6b2d25732880381f195e9a9b"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7722686525326085397",
-   "instagram": "https://www.instagram.com/reel/DhUGCnGuljw/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 21425
- },
- {
   "archivo": "0125_d028-nochebuena-p1.json",
   "fecha_utc": "2026-12-24T19:08:07",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261224-190739-d028-nochebuena-p1.mp4",
@@ -144,7 +119,8 @@
   },
   "listo": {
    "tiktok": "https://tiktok.com/@noctexto/video/7723691583501077766",
-   "instagram": "https://www.instagram.com/reel/DhbEgq9BZtY/"
+   "instagram": "https://www.instagram.com/reel/DhbEgq9BZtY/",
+   "youtube": "https://www.youtube.com/shorts/LcThf8zQ1qU"
   },
   "portada_ms": 24984
  },
@@ -162,8 +138,13 @@
    "tiktok": "6b307307eecc05c0d3c4d419",
    "instagram": "6b307312e8ca6160c70fda49"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7723799711143972103",
+   "instagram": "https://www.instagram.com/reel/Dhb0bxFBwNE/"
+  },
   "portada_ms": 25000
  }
 ]
