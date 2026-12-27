@@ -109,5 +109,17 @@
   "#chisme",
   "#chat"
  ],
- "avance": 9
+ "avance": 9,
+ "_publicacion": {
+  "video_id": "1519270396839998",
+  "url": "https://www.facebook.com/reel/1519270396839998/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-27T19:07:49",
+  "voces": [
+   "nat:andres",
+   "nat:madura"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "noche"
+ }
 }
