@@ -1,0 +1,116 @@
+{
+ "id": "d033-oficina-p1",
+ "serie": "Papá en mi oficina",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá está jubilado. Hoy lo vi limpiando el piso de mi oficina 🧹",
+ "gancho_voz": "Papá está jubilado. Hoy lo vi limpiando el piso de mi oficina.",
+ "hora": "22:40",
+ "contacto": {
+  "nombre": "Papá 👓",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Papá, ¿dónde estás?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En la casa, hija. Viendo el partido"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Seguro?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. Tu mamá ya se durmió"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá, estoy en el piso seis de mi oficina"
+  },
+  {
+   "de": "yo",
+   "texto": "Me quedé tarde"
+  },
+  {
+   "de": "yo",
+   "texto": "Y te acabo de ver con el carrito de limpieza"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te confundiste"
+  },
+  {
+   "de": "sistema",
+   "texto": "Sofía envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Traes el reloj que te regalé"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija, no subas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por favor"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo trabajas aquí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde enero"
+  },
+  {
+   "de": "yo",
+   "texto": "Tienes 68 años. Te operaron de la espalda"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Mamá sabe?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cree que voy al dominó con mis amigos"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué, papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es por tu boda",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Es por algo que te prometí el día que naciste",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Qué le prometió papá a Sofía?",
+  "siguiente": "Mañana: papá le dice la verdad"
+ },
+ "descripcion": "El papá de Sofía tiene 68 años, está jubilado y operado de la espalda. Esta noche lo vio limpiando su oficina. 🧹",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papa",
+  "#chat"
+ ]
+}

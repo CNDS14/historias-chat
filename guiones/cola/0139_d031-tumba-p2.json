@@ -1,0 +1,119 @@
+{
+ "id": "d031-tumba-p2",
+ "serie": "La tumba de mamá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá me dijo que mamá murió. Hoy tocó a su puerta 🕯️",
+ "gancho_voz": "Papá me dijo que mamá murió. Hoy tocó a su puerta.",
+ "hora": "00:15",
+ "contacto": {
+  "nombre": "Papá",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya llegué"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay una señora sentada en la entrada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Es ella"
+  },
+  {
+   "de": "yo",
+   "texto": "Tiene mis ojos, papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya lo sé"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que no se fue"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que tú la corriste"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Es cierto?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estuvo enferma mucho tiempo. Muy triste"
+  },
+  {
+   "de": "ellos",
+   "texto": "No salía del cuarto"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le dije que se fuera a curar y no volviera"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y volvió?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Al año. Ya bien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le cerré la puerta"
+  },
+  {
+   "de": "sistema",
+   "texto": "Lucía envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Me trajo una caja. Son fotos mías"
+  },
+  {
+   "de": "yo",
+   "texto": "De la escuela, de mi graduación"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo se las mandaba. Cada año"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Le mandabas fotos y no la dejabas verme?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija, perdóname. Yo nunca la dejé de querer",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Lucía debe perdonar a su papá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo perdonaba",
+   "Yo no podía"
+  ]
+ },
+ "descripcion": "La mamá que Lucía creyó muerta 25 años tocó la puerta con una caja de fotos. Las fotos se las mandaba su papá. 🕯️",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

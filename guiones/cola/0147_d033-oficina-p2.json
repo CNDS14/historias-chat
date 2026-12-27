@@ -1,0 +1,115 @@
+{
+ "id": "d033-oficina-p2",
+ "serie": "Papá en mi oficina",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá, jubilado y operado, limpia mi oficina de noche. Ya sé por qué 🧹",
+ "gancho_voz": "Papá, jubilado y operado, limpia mi oficina de noche. Ya sé por qué.",
+ "hora": "23:05",
+ "contacto": {
+  "nombre": "Papá 👓",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya voy para allá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija, no bajes"
+  },
+  {
+   "de": "yo",
+   "texto": "Dime qué me prometiste"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que ibas a tener la boda que tu mamá y yo no tuvimos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nos casamos con dos testigos y un pastel"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá, te dije que no importaba"
+  },
+  {
+   "de": "yo",
+   "texto": "Que algo sencillo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te vi llorando con las fotos del salón"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Me viste?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En la cocina, en noviembre"
+  },
+  {
+   "de": "ellos",
+   "texto": "El salón ya está pagado. La mitad"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Con qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con esto. Y vendí mi herramienta"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá..."
+  },
+  {
+   "de": "yo",
+   "texto": "Ya te vi. Estás sentado en la escalera"
+  },
+  {
+   "de": "ellos",
+   "texto": "No le digas a tu mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le estoy guardando un vestido"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué vestido?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ese día ella también se casa. Conmigo. Otra vez",
+   "emocion": "alegre"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Sofía acepta la boda que paga?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo la aceptaba",
+   "Yo la cancelaba"
+  ]
+ },
+ "descripcion": "El papá de Sofía limpia oficinas de noche a escondidas. Lo hace por una promesa, y por una sorpresa para su mamá. 🧹",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#papa",
+  "#chat"
+ ]
+}

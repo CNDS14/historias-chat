@@ -1,0 +1,112 @@
+{
+ "id": "d032-deposito-p1",
+ "serie": "El dinero de cada mes",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mamá me agradeció el dinero de cada mes. Nunca le he mandado nada 💸",
+ "gancho_voz": "Mamá me agradeció el dinero de cada mes. Nunca le he mandado nada.",
+ "hora": "13:05",
+ "contacto": {
+  "nombre": "Mamá 💛",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hija, ya me llegó lo de este mes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Gracias. Siempre tan puntual"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Lo de qué, mamá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El depósito. Como cada día primero"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, yo no te he mandado nada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ay, Elena. No te hagas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Llevas tres años mandándome"
+  },
+  {
+   "de": "yo",
+   "texto": "En serio. No soy yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues dice tu nombre"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mamá envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa no es mi cuenta"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, esa cuenta es de Andrés"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Tu exesposo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Empezó el mes que firmamos el divorcio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ese muchacho nunca me dejó de hablar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me llama cada domingo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me pidió que no te dijera",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cada domingo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hija, hoy viene a comer. Ya está tocando la puerta",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué Andrés le manda dinero?",
+  "siguiente": "Mañana: lo que Andrés prometió"
+ },
+ "descripcion": "Desde el divorcio, alguien le deposita a la mamá de Elena cada mes con el nombre de Elena. Es su exesposo, y hoy viene a comer. 💸",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ]
+}

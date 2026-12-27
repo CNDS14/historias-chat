@@ -1,0 +1,107 @@
+{
+ "id": "s030-leo-p2",
+ "serie": "El abuelo de Leo",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Un señor con el abrigo de mi papá muerto recogió a mi hijo 🎒",
+ "gancho_voz": "Un señor con el abrigo de mi papá muerto recogió a mi hijo.",
+ "hora": "14:32",
+ "contacto": {
+  "nombre": "Maestra Marta 🎒",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya los vi. Están en una banca del parque"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo estoy junto a la fuente"
+  },
+  {
+   "de": "ellos",
+   "texto": "No se han movido"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya le vi la cara"
+  },
+  {
+   "de": "yo",
+   "texto": "No es papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Gracias a Dios"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero trae su abrigo"
+  },
+  {
+   "de": "yo",
+   "texto": "Y en la bolsa estaba la credencial de Leo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿La de la escuela?"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá la guardaba ahí. Se nos olvidó sacarla"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Por eso sabía su nombre?"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y por qué vino por él?"
+  },
+  {
+   "de": "yo",
+   "texto": "Su hija acaba de llegar corriendo"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que él perdió la memoria hace un año"
+  },
+  {
+   "de": "yo",
+   "texto": "Y que a su nieto se lo llevaron lejos"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo le está pidiendo que vuelva el viernes"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me dijo que solo quería a alguien a quien recoger a la salida",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Lo dejarías volver a ver a Leo?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo dejaba",
+   "Yo no podía"
+  ]
+ },
+ "descripcion": "El señor que recogió a Leo con el abrigo de su abuelo muerto no es un fantasma. La verdad es más triste. 🎒",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

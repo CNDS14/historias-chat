@@ -1,0 +1,112 @@
+{
+ "id": "s033-auto-p1",
+ "serie": "El auto de papá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mi hermano vio pasar el auto de papá. Lo vendimos en su funeral 🚗",
+ "gancho_voz": "Mi hermano vio pasar el auto de papá. Lo vendimos en su funeral.",
+ "hora": "01:50",
+ "contacto": {
+  "nombre": "Mario 🚗",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Paula, acaba de pasar el auto de papá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El gris. Con el rosario colgado del espejo"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo vendimos hace un año, Mario"
+  },
+  {
+   "de": "yo",
+   "texto": "A un señor de otra ciudad"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues va aquí adelante de mí"
+  },
+  {
+   "de": "ellos",
+   "texto": "Rumbo a la montaña"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Lo estás siguiendo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí. Va despacio. Como papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Mario, regrésate. Es de noche"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se detuvo en el mirador"
+  },
+  {
+   "de": "ellos",
+   "texto": "Donde papá nos llevaba los domingos"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya, no me asustes"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mario envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Solo se ven las luces"
+  },
+  {
+   "de": "ellos",
+   "texto": "Alguien se bajó"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae la bufanda roja de papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa bufanda la enterramos con él",
+   "emocion": "miedo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Viene caminando hacia mi auto",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién maneja el auto de papá?",
+  "siguiente": "Mañana: Mario ve quién es"
+ },
+ "descripcion": "Un año después del funeral, el auto que vendieron de su papá pasó frente a Mario. Quien lo maneja trae la bufanda con la que lo enterraron. 🚗",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

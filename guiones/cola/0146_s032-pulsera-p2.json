@@ -1,0 +1,111 @@
+{
+ "id": "s032-pulsera-p2",
+ "serie": "La pulsera de papá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "La pulsera de papá llegó a mi puerta. En su cama había almohadas 📍",
+ "gancho_voz": "La pulsera de papá llegó a mi puerta. En su cama había almohadas.",
+ "hora": "03:26",
+ "contacto": {
+  "nombre": "Sofi 📍",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya abrí"
+  },
+  {
+   "de": "yo",
+   "texto": "Es papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Papá? ¿Solo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Mojado. Con su bastón y su abrigo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Cómo salió?"
+  },
+  {
+   "de": "yo",
+   "texto": "Por la ventana. Tiene una silla abajo"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Desde cuándo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que desde marzo"
+  },
+  {
+   "de": "yo",
+   "texto": "Todas las noches"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se puede caer en ese puente"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya sé"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Qué hace ahí?"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que ahí le pidió matrimonio a mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y el cementerio?"
+  },
+  {
+   "de": "yo",
+   "texto": "Primero pasa por ella"
+  },
+  {
+   "de": "yo",
+   "texto": "Trae su foto en la bolsa del abrigo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ay, papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que a las tres, la hora en que se fue, no la quiere dejar sola",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le cierran la ventana a papá?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo se la cerraba",
+   "Yo lo acompañaba"
+  ]
+ },
+ "descripcion": "Cada noche, la pulsera de papá marca el cementerio y el puente del río. Andrés por fin supo a dónde va su papá a las 3 de la mañana. 📍",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "s030-leo-p1",
+ "serie": "El abuelo de Leo",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "La maestra dice que el abuelo recogió a mi hijo. Murió en mayo 🎒",
+ "gancho_voz": "La maestra dice que el abuelo recogió a mi hijo. Murió en mayo.",
+ "hora": "14:10",
+ "contacto": {
+  "nombre": "Maestra Marta 🎒",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Señora Valeria, el abuelo de Leo ya pasó por él"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué abuelo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Don Mario. Leo corrió a abrazarlo"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi papá murió en mayo"
+  },
+  {
+   "de": "yo",
+   "texto": "Usted fue al funeral"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por eso me quedé helada"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pero Leo le dijo abuelo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y el señor sabía su nombre completo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Dónde están?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Caminando hacia el parque"
+  },
+  {
+   "de": "yo",
+   "texto": "Deténgalos, por favor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya voy detrás de ellos"
+  },
+  {
+   "de": "sistema",
+   "texto": "Marta envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Ese es el abrigo de papá"
+  },
+  {
+   "de": "yo",
+   "texto": "Lo donamos en junio"
+  },
+  {
+   "de": "ellos",
+   "texto": "Leo le está enseñando su dibujo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le pidió que no le dijera a usted",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Y le acaba de decir: ya nos vamos a casa, campeón",
+   "emocion": "miedo"
+  },
+  {
+   "de": "yo",
+   "texto": "Así le decía papá",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién se llevó a Leo?",
+  "siguiente": "Mañana: Valeria los alcanza"
+ },
+ "descripcion": "La maestra jura que el abuelo de Leo pasó por él a la escuela. El abuelo murió en mayo, y el señor trae puesto su abrigo. 🎒",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

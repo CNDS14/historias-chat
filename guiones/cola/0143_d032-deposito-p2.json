@@ -1,0 +1,107 @@
+{
+ "id": "d032-deposito-p2",
+ "serie": "El dinero de cada mes",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mi ex le manda dinero a mamá cada mes con mi nombre. Ya sé por qué 💸",
+ "gancho_voz": "Mi ex le manda dinero a mamá cada mes con mi nombre. Ya sé por qué.",
+ "hora": "13:40",
+ "contacto": {
+  "nombre": "Mamá 💛",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya está sentado en la mesa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le serví su sopa, como siempre"
+  },
+  {
+   "de": "yo",
+   "texto": "Pregúntale. Por favor"
+  },
+  {
+   "de": "ellos",
+   "texto": "Le enseñé la foto del depósito"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se puso rojo"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que se lo prometió a tu papá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿A papá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "En el hospital, la última semana"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu papá le pidió que no me dejara sola"
+  },
+  {
+   "de": "ellos",
+   "texto": "No sabía que ustedes se iban a separar"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá, Andrés no tiene dinero ni para él"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya lo sé. Trae los zapatos rotos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y la próxima semana vende su auto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por mí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Por tu papá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que una promesa no se divorcia",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Mamá debe aceptar el dinero?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo aceptaba",
+   "Se lo regresaba"
+  ]
+ },
+ "descripcion": "El exesposo de Elena lleva tres años mandándole dinero a su mamá con el nombre de Elena. Hoy explicó por qué. 💸",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#chisme",
+  "#chat"
+ ]
+}

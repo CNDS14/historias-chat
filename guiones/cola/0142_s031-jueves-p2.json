@@ -1,0 +1,115 @@
+{
+ "id": "s031-jueves-p2",
+ "serie": "La comida de los jueves",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Mamá manda comida a la casa donde se perdió mi hermano. Ya entré 🛒",
+ "gancho_voz": "Mamá manda comida a la casa donde se perdió mi hermano. Ya entré.",
+ "hora": "19:48",
+ "contacto": {
+  "nombre": "Mario 🛒",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Ya estoy en la casa azul"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sigo aquí afuera. La luz no se ha apagado"
+  },
+  {
+   "de": "yo",
+   "texto": "La puerta de atrás está abierta"
+  },
+  {
+   "de": "ellos",
+   "texto": "No entre solo, joven"
+  },
+  {
+   "de": "yo",
+   "texto": "Hay alguien sentado en la cocina"
+  },
+  {
+   "de": "yo",
+   "texto": "Es Gabriel"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Su hermano?"
+  },
+  {
+   "de": "yo",
+   "texto": "Flaco. Con barba"
+  },
+  {
+   "de": "yo",
+   "texto": "Pero es él"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que mamá lo sabe desde el primer año"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Y nunca les dijo?"
+  },
+  {
+   "de": "yo",
+   "texto": "Él se lo pidió"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Por qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Perdió la casa de los abuelos en un negocio"
+  },
+  {
+   "de": "yo",
+   "texto": "Todos lo culparon"
+  },
+  {
+   "de": "yo",
+   "texto": "Y no volvió por vergüenza"
+  },
+  {
+   "de": "ellos",
+   "texto": "Joven, su mamá acaba de llegar en taxi"
+  },
+  {
+   "de": "ellos",
+   "texto": "Trae otra bolsa"
+  },
+  {
+   "de": "yo",
+   "texto": "Y Gabriel dice que se va hoy si le cuento a la familia",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Daniel debe contarlo?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo contaba",
+   "Me lo callaba"
+  ]
+ },
+ "descripcion": "En la casa cerrada donde su mamá manda comida cada jueves, Daniel encontró a su hermano desaparecido hace ocho años. 🛒",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

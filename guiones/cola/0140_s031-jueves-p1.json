@@ -1,0 +1,100 @@
+{
+ "id": "s031-jueves-p1",
+ "serie": "La comida de los jueves",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "El repartidor dice que mamá manda comida a la casa vieja. Está vacía 🛒",
+ "gancho_voz": "El repartidor dice que mamá manda comida a la casa vieja. Está vacía.",
+ "hora": "19:20",
+ "contacto": {
+  "nombre": "Mario 🛒",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Joven Daniel, ¿dejo las compras en la casa vieja?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué casa vieja?"
+  },
+  {
+   "de": "ellos",
+   "texto": "La azul, la de la calle del mercado"
+  },
+  {
+   "de": "yo",
+   "texto": "Esa casa está cerrada desde hace ocho años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues cada jueves me paga por dejar ahí las bolsas"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y quién las recibe?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nadie. Las dejo en la ventana de atrás"
+  },
+  {
+   "de": "ellos",
+   "texto": "Al otro día ya no están"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá ni siquiera tiene llave de esa casa"
+  },
+  {
+   "de": "ellos",
+   "texto": "Me asomé por la ventana"
+  },
+  {
+   "de": "sistema",
+   "texto": "Mario envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Es un plato con comida"
+  },
+  {
+   "de": "yo",
+   "texto": "Y una cobija en el piso"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y una libreta con un nombre: Gabriel"
+  },
+  {
+   "de": "yo",
+   "texto": "Mi hermano desapareció hace ocho años",
+   "emocion": "miedo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Joven... alguien acaba de prender la luz del cuarto",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién vive en la casa azul?",
+  "siguiente": "Mañana: Daniel entra a la casa"
+ },
+ "descripcion": "Cada jueves, la mamá de Daniel paga para que dejen comida en una casa cerrada desde hace ocho años. Ahí hay una libreta con el nombre de su hermano. 🛒",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

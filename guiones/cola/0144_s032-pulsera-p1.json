@@ -1,0 +1,108 @@
+{
+ "id": "s032-pulsera-p1",
+ "serie": "La pulsera de papá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "La pulsera de papá dice que está en el puente. Está dormido aquí 📍",
+ "gancho_voz": "La pulsera de papá dice que está en el puente. Está dormido aquí.",
+ "hora": "03:12",
+ "contacto": {
+  "nombre": "Sofi 📍",
+  "voz": "f",
+  "timbre": "joven_f",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Andrés, ¿por qué papá está en el puente?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué puente?"
+  },
+  {
+   "de": "ellos",
+   "texto": "El del río. Su pulsera lo marca ahí"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá está dormido. Lo estoy viendo desde la puerta"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hace una hora estaba en el cementerio"
+  },
+  {
+   "de": "yo",
+   "texto": "Sofi, se le habrá caído"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá no sale de noche. Ni camina bien"
+  },
+  {
+   "de": "ellos",
+   "texto": "Entonces alguien más la trae"
+  },
+  {
+   "de": "ellos",
+   "texto": "Y se está moviendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Va hacia tu casa"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cómo que hacia acá?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya va en la avenida"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya dio vuelta en la panadería"
+  },
+  {
+   "de": "yo",
+   "texto": "Ya cerré con llave"
+  },
+  {
+   "de": "ellos",
+   "texto": "Andrés, destapa a papá. Por favor"
+  },
+  {
+   "de": "yo",
+   "texto": "Sofi"
+  },
+  {
+   "de": "yo",
+   "texto": "Debajo de la cobija hay almohadas",
+   "emocion": "miedo"
+  },
+  {
+   "de": "ellos",
+   "texto": "La pulsera está en tu puerta de atrás",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Quién trae la pulsera de papá?",
+  "siguiente": "Mañana: Andrés abre la puerta"
+ },
+ "descripcion": "A las 3 de la mañana, la pulsera de papá marca el puente del río y luego la casa. En su cama solo hay almohadas. 📍",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "d034-canta-p1",
+ "serie": "Mamá canta de noche",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Mamá dice que se duerme a las nueve. Mi amigo la vio cantando a la 1 🎤",
+ "gancho_voz": "Mamá dice que se duerme a las nueve. Mi amigo la vio cantando a la una.",
+ "hora": "01:20",
+ "contacto": {
+  "nombre": "Mamá 🌹",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "yo",
+   "texto": "Mamá, ¿estás despierta?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya estaba dormida, hijo. ¿Qué pasó?"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Dormida en tu cama?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Sí, ¿por qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Leo está en un bar del centro"
+  },
+  {
+   "de": "yo",
+   "texto": "Dice que estás cantando en el escenario"
+  },
+  {
+   "de": "ellos",
+   "texto": "Leo ya no ve bien de noche"
+  },
+  {
+   "de": "sistema",
+   "texto": "Daniel envió una foto"
+  },
+  {
+   "de": "yo",
+   "texto": "Es tu vestido azul"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hay muchos vestidos azules"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá. El presentador dijo tu nombre"
+  },
+  {
+   "de": "ellos",
+   "texto": "..."
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Desde que murió tu papá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Cantas en un bar a los 64 años?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cantaba antes de conocerlo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tu papá me pidió que lo dejara el día de la boda",
+   "eliminar": true
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Hijo, me llaman. Voy a cantar la que tu papá me prohibió",
+   "emocion": "alegre"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué papá no la dejaba cantar?",
+  "siguiente": "Mañana: lo que pasó esa noche"
+ },
+ "descripcion": "La mamá de Daniel dice que se duerme a las nueve. A la una de la mañana está en un escenario, cantando lo que su esposo le prohibió. 🎤",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

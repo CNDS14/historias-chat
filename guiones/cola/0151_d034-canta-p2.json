@@ -1,0 +1,115 @@
+{
+ "id": "d034-canta-p2",
+ "serie": "Mamá canta de noche",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá le prohibió cantar a mamá. Desde que murió, ella canta de noche 🎤",
+ "gancho_voz": "Papá le prohibió cantar a mamá. Desde que murió, ella canta de noche.",
+ "hora": "01:55",
+ "contacto": {
+  "nombre": "Mamá 🌹",
+  "voz": "f",
+  "timbre": "madura",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "m",
+  "timbre": "andres"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya terminé"
+  },
+  {
+   "de": "ellos",
+   "texto": "¿Leo te mandó el video?"
+  },
+  {
+   "de": "yo",
+   "texto": "Sí. La gente se paró a aplaudir"
+  },
+  {
+   "de": "yo",
+   "texto": "Nunca te había oído cantar, mamá"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya lo sé"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué papá no te dejaba?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Lo conocí en un bar como este"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo cantaba. Él tocaba la guitarra"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Papá tocaba?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Mejor que nadie"
+  },
+  {
+   "de": "ellos",
+   "texto": "Una noche a mí me ofrecieron grabar. Sola"
+  },
+  {
+   "de": "ellos",
+   "texto": "Él dijo que no le importaba"
+  },
+  {
+   "de": "ellos",
+   "texto": "Esa noche rompió su guitarra"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y tú?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dejé de cantar para que él no se sintiera menos"
+  },
+  {
+   "de": "ellos",
+   "texto": "Cuarenta años"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué ahora?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Encontré una carta en su cajón"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice: perdóname por callarte. Canta cuando yo no esté",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Perdonas a papá por callarla?",
+  "accion": "comentar",
+  "opciones": [
+   "Yo lo perdonaba",
+   "Yo no podía"
+  ]
+ },
+ "descripcion": "La mamá de Daniel dejó de cantar 40 años para que su esposo no se sintiera menos. Tras su muerte, encontró una carta suya. 🎤",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "s033-auto-p2",
+ "serie": "El auto de papá",
+ "parte": 2,
+ "de_partes": 2,
+ "genero": "suspenso",
+ "gancho": "Vendimos el auto de papá. Anoche alguien lo llevó a su mirador 🚗",
+ "gancho_voz": "Vendimos el auto de papá. Anoche alguien lo llevó a su mirador.",
+ "hora": "02:04",
+ "contacto": {
+  "nombre": "Mario 🚗",
+  "voz": "m",
+  "timbre": "joven_m",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Ya la vi"
+  },
+  {
+   "de": "yo",
+   "texto": "¿La?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Paula, es mamá"
+  },
+  {
+   "de": "yo",
+   "texto": "Mamá no sabe manejar"
+  },
+  {
+   "de": "ellos",
+   "texto": "Pues acaba de estacionarse sola"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué hace ahí?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está llorando"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que le compró el auto de vuelta al señor"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Con qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Con lo que le dejó papá"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y la bufanda?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Nunca la puso en el ataúd"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se la quedó"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Desde cuándo maneja?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Tomó clases. A escondidas"
+  },
+  {
+   "de": "ellos",
+   "texto": "Viene cada noche"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué no nos dijo?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Dice que vendimos el auto sin preguntarle"
+  },
+  {
+   "de": "ellos",
+   "texto": "Que era lo último que olía a él",
+   "emocion": "triste"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Le quitan las llaves a mamá?",
+  "accion": "comentar",
+  "opciones": [
+   "Se las quitaba",
+   "Yo la dejaba"
+  ]
+ },
+ "descripcion": "El auto de papá que vendieron tras su funeral sube cada noche al mirador. Mario por fin vio quién lo maneja. 🚗",
+ "hashtags": [
+  "#historias",
+  "#suspenso",
+  "#misterio",
+  "#familia",
+  "#chat"
+ ]
+}

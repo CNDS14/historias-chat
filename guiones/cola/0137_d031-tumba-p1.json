@@ -1,0 +1,113 @@
+{
+ "id": "d031-tumba-p1",
+ "serie": "La tumba de mamá",
+ "parte": 1,
+ "de_partes": 2,
+ "genero": "drama",
+ "gancho": "Papá me escribió: tu mamá no murió. Le llevo flores cada año 🕯️",
+ "gancho_voz": "Papá me escribió: tu mamá no murió. Le llevo flores cada año.",
+ "hora": "23:48",
+ "contacto": {
+  "nombre": "Papá",
+  "voz": "m",
+  "timbre": "grave",
+  "estado": "en línea"
+ },
+ "yo": {
+  "voz": "f",
+  "timbre": "sofia"
+ },
+ "mensajes": [
+  {
+   "de": "ellos",
+   "texto": "Hija, tu mamá no murió"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Qué?"
+  },
+  {
+   "de": "yo",
+   "texto": "Papá, ¿estás bien?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Estoy en la cocina. No puedo dormir"
+  },
+  {
+   "de": "ellos",
+   "texto": "Ya no puedo seguir con esto"
+  },
+  {
+   "de": "yo",
+   "texto": "Le llevo flores cada año"
+  },
+  {
+   "de": "yo",
+   "texto": "Le hablo en su cumpleaños"
+  },
+  {
+   "de": "ellos",
+   "texto": "Esa tumba la compré yo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Está vacía",
+   "emocion": "triste"
+  },
+  {
+   "de": "yo",
+   "texto": "Estás mintiendo"
+  },
+  {
+   "de": "ellos",
+   "texto": "Se fue cuando tenías tres años"
+  },
+  {
+   "de": "ellos",
+   "texto": "Yo te dije que había muerto"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Por qué?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque era más fácil que decirte que se fue"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y dónde está?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Te escribió cada año. Yo nunca te di las cartas",
+   "eliminar": true
+  },
+  {
+   "de": "ellos",
+   "texto": "Veinticinco años, Lucía"
+  },
+  {
+   "de": "yo",
+   "texto": "¿Y por qué me lo dices hoy?"
+  },
+  {
+   "de": "ellos",
+   "texto": "Porque está aquí afuera. Pregunta por ti",
+   "emocion": "miedo"
+  }
+ ],
+ "final": {
+  "pregunta": "¿Por qué se fue la mamá de Lucía?",
+  "siguiente": "Mañana: Lucía le abre la puerta"
+ },
+ "descripcion": "Durante 25 años, Lucía le llevó flores a la tumba de su mamá. Hoy su papá le confesó que está vacía, y que ella está tocando la puerta. 🕯️",
+ "hashtags": [
+  "#historias",
+  "#drama",
+  "#familia",
+  "#secretos",
+  "#chat"
+ ]
+}
