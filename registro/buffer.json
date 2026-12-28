@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0127_d028-nochebuena-p2.json",
-  "fecha_utc": "2026-12-25T19:08:32",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261225-190805-d028-nochebuena-p2.mp4",
-  "textos": {
-   "tiktok": "Papá pasa cada Nochebuena con otra familia. Ya me dijo por qué 🎄\nParte 2/2 · La Nochebuena de papá · la parte 1 está en el perfil\n¿Deben invitarlos a su mesa? 1: Yo los invitaba · 2: Yo no podía\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Papá pasa cada Nochebuena con otra familia. Ya me dijo por qué 🎄\n\nSu papá cena cada Nochebuena con la familia del compañero que murió en el autobús que él manejaba. Ahora esa familia quiere sentarse en su mesa. 🎄\n\n¿Deben invitarlos a su mesa? 👇 Comenta 1 si: Yo los invitaba · 2 si: Yo no podía\n\nParte 2 de 2 · La Nochebuena de papá\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #chisme #chat",
-   "youtube": "Papá pasa cada Nochebuena con otra familia. Ya me dijo por qué 🎄\n\nSu papá cena cada Nochebuena con la familia del compañero que murió en el autobús que él manejaba. Ahora esa familia quiere sentarse en su mesa. 🎄\n\n¿Deben invitarlos a su mesa? 👇 Comenta 1 si: Yo los invitaba · 2 si: Yo no podía\n\nParte 2 de 2 · La Nochebuena de papá\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #chisme #chat"
-  },
-  "titulo": "Papá pasa cada Nochebuena con otra familia. Ya me dijo por qué (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b2ebf193b7750b7eaabb54b",
-   "youtube": "6b2ec44f20526577bb7838ca",
-   "instagram": "6b2ebf259150bd720a5d35f2"
-  },
-  "intentos": {
-   "youtube": 1
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7723320502114159879",
-   "instagram": "https://www.instagram.com/reel/DhYfqe_iRsE/",
-   "youtube": "https://www.youtube.com/shorts/DFWrqqlip54"
-  },
-  "portada_ms": 24750
- },
- {
   "archivo": "0128_s028-derrame-p1.json",
   "fecha_utc": "2026-12-26T02:08:12",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261226-020749-s028-derrame-p1.mp4",
@@ -144,7 +119,8 @@
   },
   "listo": {
    "tiktok": "https://tiktok.com/@noctexto/video/7724170940229225749",
-   "instagram": "https://www.instagram.com/reel/DheZOxiBytZ/"
+   "instagram": "https://www.instagram.com/reel/DheZOxiBytZ/",
+   "youtube": "fallo"
   },
   "portada_ms": 25000
  },
@@ -163,8 +139,13 @@
    "youtube": "6b32b39abea3262700fb331f",
    "instagram": "6b32b39c26472f34b878cac0"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7724433724326022421",
+   "instagram": "https://www.instagram.com/reel/DhgOd_ssSyW/"
+  },
   "portada_ms": 23170
  }
 ]
