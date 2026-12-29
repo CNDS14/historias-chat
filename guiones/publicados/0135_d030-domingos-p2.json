@@ -106,5 +106,17 @@
   "#chisme",
   "#chat"
  ],
- "avance": 10
+ "avance": 10,
+ "_publicacion": {
+  "video_id": "1671280134286415",
+  "url": "https://www.facebook.com/reel/1671280134286415/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-29T19:15:51",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_m"
+  ],
+  "fondo": "salto/atardecer",
+  "tema": "noche"
+ }
 }
