@@ -109,5 +109,17 @@
   "#familia",
   "#chat"
  ],
- "avance": 4
+ "avance": 4,
+ "_publicacion": {
+  "video_id": "2715145882261631",
+  "url": "https://www.facebook.com/reel/2715145882261631/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-29T02:08:19",
+  "voces": [
+   "nat:sofia",
+   "nat:joven_f"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "verde"
+ }
 }
