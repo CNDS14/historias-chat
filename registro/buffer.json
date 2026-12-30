@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0130_s028-derrame-p2.json",
-  "fecha_utc": "2026-12-27T02:08:28",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261227-020805-s028-derrame-p2.mp4",
-  "textos": {
-   "tiktok": "Mamá no habla desde su derrame. Me escribió que mi hermana le roba 🌷\nParte 2/2 · Mamá no puede hablar · la parte 1 está en el perfil\n¿Debió Lucía mentirle a mamá? 1: Yo le mentía · 2: Yo le decía todo\n#noctexto #historiasdechat #historias #suspenso #terror",
-   "instagram": "Mamá no habla desde su derrame. Me escribió que mi hermana le roba 🌷\n\nSu hermana vendió la casa de la costa a escondidas para pagar la terapia que le devolvió la mano a su mamá. Su mamá creía que le estaba robando. 🌷\n\n¿Debió Lucía mentirle a mamá? 👇 Comenta 1 si: Yo le mentía · 2 si: Yo le decía todo\n\nParte 2 de 2 · Mamá no puede hablar\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #misterio #familia #chat",
-   "youtube": "Mamá no habla desde su derrame. Me escribió que mi hermana le roba 🌷\n\nSu hermana vendió la casa de la costa a escondidas para pagar la terapia que le devolvió la mano a su mamá. Su mamá creía que le estaba robando. 🌷\n\n¿Debió Lucía mentirle a mamá? 👇 Comenta 1 si: Yo le mentía · 2 si: Yo le decía todo\n\nParte 2 de 2 · Mamá no puede hablar\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #suspenso #misterio #familia #chat"
-  },
-  "titulo": "Mamá no habla desde su derrame. Me escribió que mi hermana le roba (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b307307eecc05c0d3c4d419",
-   "instagram": "6b307312e8ca6160c70fda49",
-   "youtube": "6b3119f27b4f623d9272c621"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7723799711143972103",
-   "instagram": "https://www.instagram.com/reel/Dhb0bxFBwNE/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 25000
- },
- {
   "archivo": "0131_d029-casa-p2.json",
   "fecha_utc": "2026-12-27T19:07:49",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261227-190724-d029-casa-p2.mp4",
@@ -142,7 +117,8 @@
   },
   "listo": {
    "tiktok": "https://tiktok.com/@noctexto/video/7724806665261894919",
-   "instagram": "https://www.instagram.com/reel/DhizutICubE/"
+   "instagram": "https://www.instagram.com/reel/DhizutICubE/",
+   "youtube": "fallo"
   },
   "portada_ms": 19944
  },
@@ -160,8 +136,13 @@
    "tiktok": "6b346774f825697b228b37a3",
    "instagram": "6b34677e2a68e87cc6a2b7c6"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7724913021155364102",
+   "instagram": "https://www.instagram.com/reel/Dhjix88B1tg/"
+  },
   "portada_ms": 24672
  }
 ]
