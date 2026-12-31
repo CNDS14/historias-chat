@@ -1,30 +1,5 @@
 [
  {
-  "archivo": "0133_d030-domingos-p1.json",
-  "fecha_utc": "2026-12-28T19:08:23",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261228-190755-d030-domingos-p1.mp4",
-  "textos": {
-   "tiktok": "Papá me escribe cada domingo. Hoy supe que no sabe leer 📚\nParte 1/2 · Los domingos de papá\n¿Quién escribe los domingos? La parte 2 sale mañana.\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Papá me escribe cada domingo. Hoy supe que no sabe leer 📚\n\nSu papá le escribe cada domingo, pero no sabe leer. Los mensajes los escribía su mamá… y siguieron llegando después de que murió. 📚\n\n¿Quién escribe los domingos? Te leo en los comentarios 👇\n\nParte 1 de 2 · Los domingos de papá\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #chisme #chat",
-   "youtube": "Papá me escribe cada domingo. Hoy supe que no sabe leer 📚\n\nSu papá le escribe cada domingo, pero no sabe leer. Los mensajes los escribía su mamá… y siguieron llegando después de que murió. 📚\n\n¿Quién escribe los domingos? Te leo en los comentarios 👇\n\nParte 1 de 2 · Los domingos de papá\n👉 La parte 2 sale mañana a esta misma hora. Sigue a @noctexto para no perdértela.\n\n#noctexto #historias #drama #familia #chisme #chat"
-  },
-  "titulo": "Papá me escribe cada domingo. Hoy supe que no sabe leer (Parte 1/2) #shorts",
-  "posts": {
-   "tiktok": "6b32b38f61da62bb5d280507",
-   "youtube": "6b32b39abea3262700fb331f",
-   "instagram": "6b32b39c26472f34b878cac0"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7724433724326022421",
-   "instagram": "https://www.instagram.com/reel/DhgOd_ssSyW/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 23170
- },
- {
   "archivo": "0134_s029-cama4-p2.json",
   "fecha_utc": "2026-12-29T02:08:19",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261229-020754-s029-cama4-p2.mp4",
@@ -139,7 +114,8 @@
   },
   "listo": {
    "tiktok": "https://tiktok.com/@noctexto/video/7725283996296318229",
-   "instagram": "https://www.instagram.com/reel/DhmHjwOuY_7/"
+   "instagram": "https://www.instagram.com/reel/DhmHjwOuY_7/",
+   "youtube": "fallo"
   },
   "portada_ms": 25000
  },
@@ -157,8 +133,13 @@
    "tiktok": "6b36a7f457624d7ef759b35a",
    "instagram": "6b36a7fe2d966fc1e35a3163"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7725546868033277190",
+   "instagram": "https://www.instagram.com/reel/Dhn8h73OLXR/"
+  },
   "portada_ms": 23386
  }
 ]
