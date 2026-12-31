@@ -103,5 +103,17 @@
   "#misterio",
   "#familia",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "1526151919415754",
+  "url": "https://www.facebook.com/reel/1526151919415754/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-31T02:07:52",
+  "voces": [
+   "nat:sofia",
+   "nat:madura"
+  ],
+  "fondo": "salto/dia",
+  "tema": "claro"
+ }
 }
