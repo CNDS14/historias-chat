@@ -115,5 +115,17 @@
   "#familia",
   "#secretos",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "4216490885315321",
+  "url": "https://www.facebook.com/reel/4216490885315321/",
+  "tiktok": null,
+  "fecha_utc": "2026-12-31T19:07:53",
+  "voces": [
+   "nat:sofia",
+   "nat:grave"
+  ],
+  "fondo": "carrera/neon",
+  "tema": "noche"
+ }
 }
