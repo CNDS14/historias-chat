@@ -1,29 +1,5 @@
 [
  {
-  "archivo": "0135_d030-domingos-p2.json",
-  "fecha_utc": "2026-12-29T19:15:51",
-  "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261229-191526-d030-domingos-p2.mp4",
-  "textos": {
-   "tiktok": "Papá no sabe leer, pero me escribe cada domingo. Ya sé cómo 📚\nParte 2/2 · Los domingos de papá · la parte 1 está en el perfil\n¿Debe volver a casa con papá? 1: Yo volvía · 2: Yo no podía\n#noctexto #historiasdechat #historias #drama #chisme",
-   "instagram": "Papá no sabe leer, pero me escribe cada domingo. Ya sé cómo 📚\n\nSu papá aprendió a escribir copiando la letra de su mamá para que los mensajes de cada domingo nunca se acabaran. Ella le contestaba que estaba ocupada. 📚\n\n¿Debe volver a casa con papá? 👇 Comenta 1 si: Yo volvía · 2 si: Yo no podía\n\nParte 2 de 2 · Los domingos de papá\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #chisme #chat",
-   "youtube": "Papá no sabe leer, pero me escribe cada domingo. Ya sé cómo 📚\n\nSu papá aprendió a escribir copiando la letra de su mamá para que los mensajes de cada domingo nunca se acabaran. Ella le contestaba que estaba ocupada. 📚\n\n¿Debe volver a casa con papá? 👇 Comenta 1 si: Yo volvía · 2 si: Yo no podía\n\nParte 2 de 2 · Los domingos de papá\n📌 ¿Llegaste a la mitad? La parte 1 está en el perfil.\n\n#noctexto #historias #drama #familia #chisme #chat"
-  },
-  "titulo": "Papá no sabe leer, pero me escribe cada domingo. Ya sé cómo (Parte 2/2) #shorts",
-  "posts": {
-   "tiktok": "6b3406d0929979eff7664b85",
-   "instagram": "6b3406dc2a68e87cc67b21ca"
-  },
-  "intentos": {
-   "youtube": 2
-  },
-  "listo": {
-   "tiktok": "https://tiktok.com/@noctexto/video/7724806665261894919",
-   "instagram": "https://www.instagram.com/reel/DhizutICubE/",
-   "youtube": "fallo"
-  },
-  "portada_ms": 19944
- },
- {
   "archivo": "0136_s030-leo-p1.json",
   "fecha_utc": "2026-12-30T02:08:08",
   "url_video": "https://jdhjgbasounugtdjuptl.supabase.co/storage/v1/object/public/videos/20261230-020745-s030-leo-p1.mp4",
@@ -138,7 +114,8 @@
   },
   "listo": {
    "tiktok": "https://tiktok.com/@noctexto/video/7725655227289931028",
-   "instagram": "https://www.instagram.com/reel/DhosZSRsA8H/"
+   "instagram": "https://www.instagram.com/reel/DhosZSRsA8H/",
+   "youtube": "fallo"
   },
   "portada_ms": 22942
  },
@@ -156,8 +133,13 @@
    "tiktok": "6b37f99e392b2fb2d3dc2fd5",
    "instagram": "6b37f9a95491fab3504e3690"
   },
-  "intentos": {},
-  "listo": {},
+  "intentos": {
+   "youtube": 1
+  },
+  "listo": {
+   "tiktok": "https://tiktok.com/@noctexto/video/7725918157067537685",
+   "instagram": "https://www.instagram.com/reel/DhqhjeQhHOy/"
+  },
   "portada_ms": 25000
  }
 ]
