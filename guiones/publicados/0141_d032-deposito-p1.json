@@ -108,5 +108,17 @@
   "#familia",
   "#chisme",
   "#chat"
- ]
+ ],
+ "_publicacion": {
+  "video_id": "2230613360900677",
+  "url": "https://www.facebook.com/reel/2230613360900677/",
+  "tiktok": null,
+  "fecha_utc": "2027-01-01T19:08:36",
+  "voces": [
+   "nat:sofia",
+   "nat:madura"
+  ],
+  "fondo": "salto/dia",
+  "tema": "rosa"
+ }
 }
